@@ -1,0 +1,1581 @@
+id_order,tanggal,hari,jam,layanan,area_jemput,jarak_km,durasi_menit,waktu_tunggu_menit,tarif,tip,cara_bayar,cuaca,rating
+OK00001,2025-10-01,Rab,6,Food,Kotagede,2.8,27,2,11500,5000,E-Wallet,Cerah,5
+OK00002,2025-10-01,Rab,7,Food,Kotagede,5.8,35,5,22500,0,E-Wallet,Cerah,5
+OK00003,2025-10-01,Rab,8,Ride,Malioboro,2.3,9,6,11500,0,Tunai,Cerah,5
+OK00004,2025-10-01,Rab,8,Ride,Bandara YIA,32.5,105,6,98000,2000,E-Wallet,Cerah,5
+OK00005,2025-10-01,Rab,8,Ride,Jalan Kaliurang,6.2,24,10,22500,0,Tunai,Cerah,4
+OK00006,2025-10-01,Rab,9,Ride,Kampus UGM,5.7,18,5,18000,3000,E-Wallet,Cerah,5
+OK00007,2025-10-01,Rab,9,Send,Kotagede,6.9,19,2,23500,0,E-Wallet,Cerah,5
+OK00008,2025-10-01,Rab,10,Food,Malioboro,2.8,23,4,11500,2000,E-Wallet,Cerah,5
+OK00009,2025-10-01,Rab,10,Ride,Malioboro,6.2,22,3,19500,0,E-Wallet,Cerah,5
+OK00010,2025-10-01,Rab,10,Food,Bandara YIA,10.9,46,3,33500,0,Tunai,Cerah,5
+OK00011,2025-10-01,Rab,10,Ride,Jalan Kaliurang,4.7,17,9,16000,0,Tunai,Cerah,4
+OK00012,2025-10-01,Rab,11,Food,Kampus UGM,4.2,30,2,15500,0,E-Wallet,Cerah,5
+OK00013,2025-10-01,Rab,12,Food,Bandara YIA,10.0,48,9,35500,0,E-Wallet,Cerah,4
+OK00014,2025-10-01,Rab,12,Food,Jalan Kaliurang,6.1,34,5,23500,0,Tunai,Cerah,5
+OK00015,2025-10-01,Rab,12,Food,Bandara YIA,11.2,53,14,39500,0,Tunai,Cerah,4
+OK00016,2025-10-01,Rab,12,Send,Kotagede,9.9,34,4,36500,0,Tunai,Cerah,4
+OK00017,2025-10-01,Rab,12,Food,Malioboro,4.4,30,11,18500,0,E-Wallet,Cerah,4
+OK00018,2025-10-01,Rab,13,Food,Malioboro,5.7,30,9,19500,2000,E-Wallet,Cerah,5
+OK00019,2025-10-01,Rab,13,Ride,Kotagede,2.4,10,5,10000,2000,Tunai,Cerah,5
+OK00020,2025-10-01,Rab,13,Food,Malioboro,1.7,23,4,10000,0,Tunai,Cerah,5
+OK00021,2025-10-01,Rab,13,Ride,Kampus UGM,9.2,30,7,27000,0,E-Wallet,Cerah,5
+OK00022,2025-10-01,Rab,13,Ride,Malioboro,7.0,26,13,21500,0,E-Wallet,Cerah,4
+OK00023,2025-10-01,Rab,14,Food,Jalan Kaliurang,2.0,23,5,10000,0,E-Wallet,Cerah,5
+OK00024,2025-10-01,Rab,14,Food,Malioboro,4.5,25,4,16000,0,E-Wallet,Cerah,5
+OK00025,2025-10-01,Rab,14,Send,Kampus UGM,19.1,59,2,57500,5000,E-Wallet,Cerah,5
+OK00026,2025-10-01,Rab,14,Food,Jalan Kaliurang,1.4,22,3,10000,0,Tunai,Cerah,5
+OK00027,2025-10-01,Rab,14,Ride,Malioboro,5.1,14,6,17000,0,E-Wallet,Cerah,4
+OK00028,2025-10-01,Rab,14,Send,Kotagede,6.2,22,5,21500,0,E-Wallet,Cerah,5
+OK00029,2025-10-01,Rab,14,Ride,Jalan Kaliurang,9.7,26,4,28000,0,Tunai,Cerah,5
+OK00030,2025-10-01,Rab,14,Ride,Jalan Kaliurang,5.1,13,7,17000,0,E-Wallet,Cerah,5
+OK00031,2025-10-01,Rab,15,Food,Kotagede,3.8,23,6,14500,0,E-Wallet,Cerah,5
+OK00032,2025-10-01,Rab,15,Food,Jalan Kaliurang,1.7,22,7,10000,0,Tunai,Cerah,5
+OK00033,2025-10-01,Rab,15,Ride,Kampus UGM,1.8,7,1,10000,0,E-Wallet,Cerah,5
+OK00034,2025-10-01,Rab,16,Ride,Kampus UGM,3.2,12,11,12000,0,E-Wallet,Cerah,5
+OK00035,2025-10-01,Rab,16,Ride,Malioboro,9.6,29,2,28000,0,Tunai,Cerah,5
+OK00036,2025-10-01,Rab,16,Ride,Kampus UGM,4.2,16,6,14500,0,E-Wallet,Cerah,5
+OK00037,2025-10-01,Rab,17,Food,Jalan Kaliurang,3.5,28,5,15500,0,E-Wallet,Cerah,5
+OK00038,2025-10-01,Rab,18,Ride,Malioboro,7.8,32,5,27000,0,E-Wallet,Cerah,5
+OK00039,2025-10-01,Rab,18,Food,Kampus UGM,4.3,31,8,18000,0,E-Wallet,Cerah,5
+OK00040,2025-10-01,Rab,19,Food,Bandara YIA,5.9,37,5,23000,5000,E-Wallet,Cerah,5
+OK00041,2025-10-01,Rab,19,Food,Kampus UGM,3.5,30,22,15500,0,E-Wallet,Cerah,2
+OK00042,2025-10-01,Rab,19,Ride,Malioboro,3.9,13,8,16000,0,E-Wallet,Cerah,4
+OK00043,2025-10-01,Rab,19,Ride,Kotagede,6.9,27,9,24500,2000,E-Wallet,Cerah,5
+OK00044,2025-10-01,Rab,19,Ride,Kampus UGM,11.6,43,9,38000,0,E-Wallet,Cerah,4
+OK00045,2025-10-01,Rab,20,Ride,Jalan Kaliurang,6.8,22,5,21000,0,Tunai,Cerah,5
+OK00046,2025-10-01,Rab,20,Ride,Malioboro,7.6,24,3,23000,0,Tunai,Cerah,5
+OK00047,2025-10-01,Rab,20,Ride,Jalan Kaliurang,4.4,17,7,15000,0,Tunai,Cerah,5
+OK00048,2025-10-01,Rab,20,Food,Malioboro,2.1,21,2,10000,0,E-Wallet,Cerah,5
+OK00049,2025-10-01,Rab,20,Food,Jalan Kaliurang,2.4,23,5,10500,0,E-Wallet,Cerah,5
+OK00050,2025-10-01,Rab,20,Ride,Kampus UGM,18.3,53,2,50000,0,Tunai,Cerah,5
+OK00051,2025-10-01,Rab,21,Ride,Jalan Kaliurang,1.3,7,9,10000,0,E-Wallet,Cerah,4
+OK00052,2025-10-01,Rab,21,Ride,Malioboro,3.1,14,4,12000,0,E-Wallet,Cerah,4
+OK00053,2025-10-01,Rab,21,Food,Kotagede,7.9,32,4,25500,2000,E-Wallet,Cerah,5
+OK00054,2025-10-01,Rab,22,Food,Kampus UGM,7.6,33,5,24500,0,E-Wallet,Cerah,5
+OK00055,2025-10-01,Rab,22,Ride,Jalan Kaliurang,2.8,7,3,11000,0,E-Wallet,Cerah,4
+OK00056,2025-10-01,Rab,23,Ride,Kampus UGM,6.3,20,2,20000,0,Tunai,Cerah,5
+OK00057,2025-10-02,Kam,7,Food,Kotagede,1.1,22,12,11500,0,E-Wallet,Cerah,4
+OK00058,2025-10-02,Kam,7,Ride,Jalan Kaliurang,4.3,18,7,17000,2000,E-Wallet,Cerah,5
+OK00059,2025-10-02,Kam,7,Ride,Malioboro,3.9,16,4,16000,0,E-Wallet,Cerah,4
+OK00060,2025-10-02,Kam,8,Ride,Kampus UGM,4.6,25,8,23000,0,E-Wallet,Hujan,3
+OK00061,2025-10-02,Kam,8,Send,Kotagede,2.4,14,10,16000,0,Tunai,Hujan,4
+OK00062,2025-10-02,Kam,9,Ride,Malioboro,4.4,15,2,15000,0,Tunai,Cerah,5
+OK00063,2025-10-02,Kam,10,Ride,Kampus UGM,6.0,26,9,24500,0,E-Wallet,Hujan,4
+OK00064,2025-10-02,Kam,10,Send,Kampus UGM,3.2,15,6,17000,0,E-Wallet,Hujan,5
+OK00065,2025-10-02,Kam,10,Food,Malioboro,1.9,17,5,10000,0,E-Wallet,Cerah,4
+OK00066,2025-10-02,Kam,11,Ride,Kotagede,2.3,11,6,10000,0,E-Wallet,Cerah,4
+OK00067,2025-10-02,Kam,12,Food,Malioboro,2.5,26,12,16000,0,E-Wallet,Hujan,4
+OK00068,2025-10-02,Kam,12,Food,Bandara YIA,8.4,46,9,30500,0,E-Wallet,Cerah,5
+OK00069,2025-10-02,Kam,12,Ride,Malioboro,2.4,15,8,11500,0,E-Wallet,Cerah,4
+OK00070,2025-10-02,Kam,13,Food,Bandara YIA,7.2,35,8,23500,0,E-Wallet,Cerah,5
+OK00071,2025-10-02,Kam,13,Ride,Jalan Kaliurang,3.4,11,5,12500,0,Tunai,Cerah,5
+OK00072,2025-10-02,Kam,13,Ride,Bandara YIA,38.7,102,7,101000,0,E-Wallet,Cerah,5
+OK00073,2025-10-02,Kam,13,Food,Kampus UGM,2.3,19,4,10000,0,Tunai,Cerah,5
+OK00074,2025-10-02,Kam,14,Ride,Malioboro,6.0,20,14,24500,0,E-Wallet,Hujan,3
+OK00075,2025-10-02,Kam,14,Food,Kampus UGM,2.3,25,5,13500,0,E-Wallet,Hujan,4
+OK00076,2025-10-02,Kam,14,Send,Kampus UGM,20.7,71,7,80500,0,E-Wallet,Hujan,5
+OK00077,2025-10-02,Kam,15,Send,Jalan Kaliurang,7.0,26,9,30500,0,E-Wallet,Hujan,4
+OK00078,2025-10-02,Kam,16,Food,Jalan Kaliurang,3.9,29,7,19000,0,E-Wallet,Hujan,4
+OK00079,2025-10-02,Kam,16,Send,Jalan Kaliurang,4.1,17,7,20000,0,Tunai,Hujan,5
+OK00080,2025-10-02,Kam,17,Send,Kotagede,17.3,73,18,78500,0,E-Wallet,Hujan,4
+OK00081,2025-10-02,Kam,17,Ride,Jalan Kaliurang,7.1,34,10,32500,0,Tunai,Hujan,4
+OK00082,2025-10-02,Kam,17,Ride,Malioboro,2.7,13,10,16000,0,E-Wallet,Hujan,4
+OK00083,2025-10-02,Kam,17,Ride,Kampus UGM,5.9,28,9,28000,0,E-Wallet,Hujan,4
+OK00084,2025-10-02,Kam,18,Food,Jalan Kaliurang,2.9,28,12,17500,0,Tunai,Hujan,4
+OK00085,2025-10-02,Kam,18,Ride,Malioboro,2.0,13,10,15000,0,E-Wallet,Hujan,4
+OK00086,2025-10-02,Kam,18,Ride,Jalan Kaliurang,6.4,30,13,30000,0,Tunai,Hujan,4
+OK00087,2025-10-02,Kam,18,Food,Kampus UGM,7.2,46,11,35000,0,Tunai,Hujan,4
+OK00088,2025-10-02,Kam,18,Ride,Kampus UGM,5.2,22,10,25500,0,E-Wallet,Hujan,4
+OK00089,2025-10-02,Kam,18,Ride,Malioboro,8.6,39,8,38000,5000,Tunai,Hujan,5
+OK00090,2025-10-02,Kam,19,Ride,Kampus UGM,1.1,10,10,15000,0,E-Wallet,Hujan,4
+OK00091,2025-10-02,Kam,19,Food,Malioboro,1.1,21,8,15000,0,E-Wallet,Hujan,4
+OK00092,2025-10-02,Kam,20,Ride,Jalan Kaliurang,6.2,27,10,25500,0,E-Wallet,Hujan,4
+OK00093,2025-10-02,Kam,20,Send,Malioboro,9.5,36,11,40000,0,Tunai,Hujan,5
+OK00094,2025-10-02,Kam,22,Ride,Malioboro,2.3,12,13,13000,0,E-Wallet,Hujan,3
+OK00095,2025-10-02,Kam,22,Ride,Malioboro,4.7,20,7,20500,0,E-Wallet,Hujan,5
+OK00096,2025-10-02,Kam,22,Ride,Kotagede,2.1,13,7,13000,0,Tunai,Hujan,4
+OK00097,2025-10-02,Kam,22,Ride,Jalan Kaliurang,2.3,12,10,13000,0,E-Wallet,Hujan,4
+OK00098,2025-10-02,Kam,23,Send,Malioboro,9.1,29,6,29500,0,Tunai,Cerah,4
+OK00099,2025-10-03,Jum,7,Send,Kotagede,4.4,23,8,24500,2000,E-Wallet,Hujan,5
+OK00100,2025-10-03,Jum,7,Ride,Kampus UGM,5.7,23,5,21000,0,E-Wallet,Cerah,5
+OK00101,2025-10-03,Jum,8,Ride,Kampus UGM,6.0,19,7,22000,0,E-Wallet,Cerah,5
+OK00102,2025-10-03,Jum,8,Food,Kampus UGM,1.8,20,5,11500,0,E-Wallet,Cerah,5
+OK00103,2025-10-03,Jum,8,Food,Jalan Kaliurang,5.1,39,12,26500,0,Tunai,Hujan,3
+OK00104,2025-10-03,Jum,9,Ride,Bandara YIA,35.7,98,4,93000,0,E-Wallet,Cerah,5
+OK00105,2025-10-03,Jum,9,Ride,Malioboro,4.1,12,4,14000,3000,E-Wallet,Cerah,5
+OK00106,2025-10-03,Jum,9,Ride,Kampus UGM,5.3,20,5,17000,0,Tunai,Cerah,4
+OK00107,2025-10-03,Jum,9,Ride,Kotagede,2.7,7,10,11000,2000,E-Wallet,Cerah,5
+OK00108,2025-10-03,Jum,9,Food,Jalan Kaliurang,1.9,22,4,10000,0,E-Wallet,Cerah,5
+OK00109,2025-10-03,Jum,9,Ride,Kampus UGM,9.5,26,4,28000,0,Tunai,Cerah,4
+OK00110,2025-10-03,Jum,9,Ride,Malioboro,4.9,19,8,21000,0,Tunai,Hujan,4
+OK00111,2025-10-03,Jum,9,Ride,Kampus UGM,9.9,32,7,29000,5000,E-Wallet,Cerah,5
+OK00112,2025-10-03,Jum,10,Ride,Malioboro,3.3,11,7,12000,3000,E-Wallet,Cerah,5
+OK00113,2025-10-03,Jum,10,Ride,Jalan Kaliurang,4.1,19,10,18500,0,E-Wallet,Hujan,5
+OK00114,2025-10-03,Jum,10,Send,Bandara YIA,5.3,16,4,19000,0,E-Wallet,Cerah,5
+OK00115,2025-10-03,Jum,10,Ride,Kampus UGM,7.8,30,11,30500,0,E-Wallet,Hujan,4
+OK00116,2025-10-03,Jum,10,Ride,Kampus UGM,3.6,15,7,13000,0,Tunai,Cerah,5
+OK00117,2025-10-03,Jum,10,Ride,Kampus UGM,2.1,11,10,13000,0,Tunai,Hujan,4
+OK00118,2025-10-03,Jum,11,Send,Malioboro,11.9,43,7,48500,0,Tunai,Hujan,4
+OK00119,2025-10-03,Jum,12,Food,Jalan Kaliurang,1.4,19,5,11500,0,E-Wallet,Cerah,5
+OK00120,2025-10-03,Jum,12,Food,Kotagede,5.8,34,7,22500,0,E-Wallet,Cerah,4
+OK00121,2025-10-03,Jum,12,Send,Malioboro,9.0,40,11,43500,0,E-Wallet,Hujan,3
+OK00122,2025-10-03,Jum,12,Ride,Kampus UGM,4.9,23,13,24500,0,Tunai,Hujan,4
+OK00123,2025-10-03,Jum,12,Ride,Kampus UGM,7.8,37,8,35000,0,E-Wallet,Hujan,3
+OK00124,2025-10-03,Jum,13,Ride,Kampus UGM,4.3,16,8,15000,0,E-Wallet,Cerah,4
+OK00125,2025-10-03,Jum,13,Food,Malioboro,3.5,25,6,13500,0,E-Wallet,Cerah,5
+OK00126,2025-10-03,Jum,13,Ride,Bandara YIA,36.9,100,12,96000,0,Tunai,Cerah,4
+OK00127,2025-10-03,Jum,14,Send,Kotagede,5.8,23,11,26500,0,E-Wallet,Hujan,3
+OK00128,2025-10-03,Jum,14,Food,Jalan Kaliurang,2.0,18,6,13000,0,Tunai,Hujan,4
+OK00129,2025-10-03,Jum,14,Ride,Kampus UGM,3.7,16,11,17000,0,Tunai,Hujan,4
+OK00130,2025-10-03,Jum,15,Food,Jalan Kaliurang,1.5,22,8,13000,0,E-Wallet,Hujan,5
+OK00131,2025-10-03,Jum,15,Ride,Jalan Kaliurang,5.9,21,9,24500,0,E-Wallet,Hujan,5
+OK00132,2025-10-03,Jum,15,Ride,Kampus UGM,3.4,12,7,16000,0,Tunai,Hujan,4
+OK00133,2025-10-03,Jum,16,Ride,Kampus UGM,6.5,24,11,26500,0,E-Wallet,Hujan,5
+OK00134,2025-10-03,Jum,18,Ride,Malioboro,16.6,73,10,68000,0,Tunai,Hujan,5
+OK00135,2025-10-03,Jum,18,Ride,Jalan Kaliurang,3.1,13,8,17500,0,E-Wallet,Hujan,5
+OK00136,2025-10-03,Jum,18,Ride,Jalan Kaliurang,4.9,25,10,24500,0,Tunai,Hujan,4
+OK00137,2025-10-03,Jum,18,Food,Kotagede,5.0,36,10,26000,0,E-Wallet,Hujan,4
+OK00138,2025-10-03,Jum,18,Ride,Malioboro,4.1,22,12,21500,0,E-Wallet,Hujan,4
+OK00139,2025-10-03,Jum,19,Ride,Jalan Kaliurang,9.3,40,11,40500,0,E-Wallet,Hujan,4
+OK00140,2025-10-03,Jum,19,Ride,Kampus UGM,2.0,12,22,15000,0,Tunai,Hujan,2
+OK00141,2025-10-03,Jum,19,Food,Kampus UGM,4.0,32,7,22000,0,Tunai,Hujan,4
+OK00142,2025-10-03,Jum,19,Ride,Kampus UGM,8.2,41,13,36500,0,Tunai,Hujan,4
+OK00143,2025-10-03,Jum,19,Food,Jalan Kaliurang,3.2,28,26,19000,0,E-Wallet,Hujan,2
+OK00144,2025-10-03,Jum,19,Ride,Malioboro,1.3,7,14,15000,0,E-Wallet,Hujan,3
+OK00145,2025-10-03,Jum,19,Ride,Kampus UGM,2.0,14,13,15000,0,E-Wallet,Hujan,4
+OK00146,2025-10-03,Jum,19,Ride,Malioboro,2.5,16,9,15500,0,E-Wallet,Hujan,4
+OK00147,2025-10-03,Jum,20,Send,Jalan Kaliurang,4.4,16,8,21000,0,Tunai,Hujan,3
+OK00148,2025-10-03,Jum,20,Ride,Kampus UGM,4.2,19,6,19000,0,E-Wallet,Hujan,5
+OK00149,2025-10-03,Jum,20,Ride,Jalan Kaliurang,3.5,18,8,16500,0,E-Wallet,Hujan,4
+OK00150,2025-10-03,Jum,20,Ride,Kampus UGM,7.0,27,8,28000,0,E-Wallet,Hujan,4
+OK00151,2025-10-03,Jum,20,Food,Jalan Kaliurang,2.1,23,11,13000,0,E-Wallet,Hujan,3
+OK00152,2025-10-03,Jum,21,Food,Malioboro,8.8,43,10,36000,0,E-Wallet,Hujan,3
+OK00153,2025-10-03,Jum,21,Food,Kampus UGM,6.8,34,6,22500,0,Tunai,Cerah,5
+OK00154,2025-10-03,Jum,21,Food,Jalan Kaliurang,4.3,27,5,15500,0,E-Wallet,Cerah,4
+OK00155,2025-10-03,Jum,21,Ride,Kotagede,7.7,28,9,30000,10000,E-Wallet,Hujan,5
+OK00156,2025-10-03,Jum,22,Ride,Kotagede,3.3,10,5,12000,0,E-Wallet,Cerah,5
+OK00157,2025-10-03,Jum,22,Food,Malioboro,4.2,25,19,15500,0,E-Wallet,Cerah,3
+OK00158,2025-10-04,Sab,7,Send,Jalan Kaliurang,5.6,26,6,22500,0,E-Wallet,Cerah,5
+OK00159,2025-10-04,Sab,7,Ride,Malioboro,11.9,43,5,39000,2000,E-Wallet,Cerah,5
+OK00160,2025-10-04,Sab,8,Ride,Malioboro,4.9,18,6,18500,0,E-Wallet,Cerah,5
+OK00161,2025-10-04,Sab,8,Ride,Kampus UGM,6.8,27,4,24000,0,Tunai,Cerah,5
+OK00162,2025-10-04,Sab,8,Food,Jalan Kaliurang,6.2,34,6,24000,0,E-Wallet,Cerah,5
+OK00163,2025-10-04,Sab,8,Ride,Jalan Kaliurang,4.9,22,5,18500,0,Tunai,Cerah,5
+OK00164,2025-10-04,Sab,8,Ride,Bandara YIA,39.3,132,5,117500,0,Tunai,Cerah,5
+OK00165,2025-10-04,Sab,8,Ride,Kampus UGM,8.2,29,6,28000,5000,Tunai,Cerah,5
+OK00166,2025-10-04,Sab,9,Send,Malioboro,8.6,26,5,28000,0,Tunai,Cerah,4
+OK00167,2025-10-04,Sab,9,Ride,Kampus UGM,2.6,7,3,10500,0,E-Wallet,Cerah,5
+OK00168,2025-10-04,Sab,9,Ride,Kampus UGM,4.2,17,4,14500,0,Tunai,Cerah,5
+OK00169,2025-10-04,Sab,9,Send,Kampus UGM,8.1,25,6,26500,0,E-Wallet,Cerah,5
+OK00170,2025-10-04,Sab,9,Send,Bandara YIA,6.4,22,4,22000,0,Tunai,Cerah,5
+OK00171,2025-10-04,Sab,9,Ride,Malioboro,3.1,9,7,12000,0,Tunai,Cerah,4
+OK00172,2025-10-04,Sab,9,Send,Kotagede,5.0,17,12,18000,0,E-Wallet,Cerah,4
+OK00173,2025-10-04,Sab,9,Food,Malioboro,7.3,35,7,23500,3000,E-Wallet,Cerah,5
+OK00174,2025-10-04,Sab,10,Ride,Kampus UGM,3.5,14,8,13000,0,Tunai,Cerah,4
+OK00175,2025-10-04,Sab,10,Ride,Jalan Kaliurang,7.3,23,2,22000,0,Tunai,Cerah,5
+OK00176,2025-10-04,Sab,11,Send,Jalan Kaliurang,5.2,16,5,18500,0,E-Wallet,Cerah,5
+OK00177,2025-10-04,Sab,11,Food,Jalan Kaliurang,13.7,53,5,41000,0,E-Wallet,Cerah,5
+OK00178,2025-10-04,Sab,12,Food,Kampus UGM,4.3,29,8,18000,0,E-Wallet,Cerah,4
+OK00179,2025-10-04,Sab,12,Food,Malioboro,5.7,35,14,22500,0,E-Wallet,Cerah,4
+OK00180,2025-10-04,Sab,12,Send,Jalan Kaliurang,5.7,25,4,23000,3000,E-Wallet,Cerah,5
+OK00181,2025-10-04,Sab,12,Food,Kotagede,2.2,24,6,11500,0,Tunai,Cerah,4
+OK00182,2025-10-04,Sab,12,Food,Jalan Kaliurang,3.8,26,12,16500,0,Tunai,Cerah,4
+OK00183,2025-10-04,Sab,13,Food,Malioboro,3.1,24,7,12500,0,Tunai,Cerah,4
+OK00184,2025-10-04,Sab,13,Send,Jalan Kaliurang,4.9,16,8,17500,0,Tunai,Cerah,4
+OK00185,2025-10-04,Sab,13,Food,Kotagede,3.2,21,17,12500,0,Tunai,Cerah,3
+OK00186,2025-10-04,Sab,13,Send,Kampus UGM,3.0,13,5,12500,0,E-Wallet,Cerah,4
+OK00187,2025-10-04,Sab,13,Food,Kotagede,2.3,21,5,10000,0,Tunai,Cerah,5
+OK00188,2025-10-04,Sab,14,Food,Jalan Kaliurang,2.3,20,6,10000,0,E-Wallet,Cerah,5
+OK00189,2025-10-04,Sab,14,Send,Kampus UGM,3.4,14,4,13500,0,E-Wallet,Cerah,5
+OK00190,2025-10-04,Sab,14,Ride,Kampus UGM,8.6,27,6,25500,3000,E-Wallet,Cerah,5
+OK00191,2025-10-04,Sab,14,Ride,Jalan Kaliurang,5.0,13,13,16500,0,E-Wallet,Cerah,5
+OK00192,2025-10-04,Sab,15,Ride,Kotagede,6.6,23,6,20500,0,E-Wallet,Cerah,4
+OK00193,2025-10-04,Sab,15,Send,Malioboro,13.4,34,3,41500,0,Tunai,Cerah,5
+OK00194,2025-10-04,Sab,15,Ride,Kampus UGM,8.0,29,3,24000,0,Tunai,Cerah,4
+OK00195,2025-10-04,Sab,15,Food,Kampus UGM,1.8,20,5,10000,0,Tunai,Cerah,5
+OK00196,2025-10-04,Sab,15,Send,Bandara YIA,11.3,32,6,35500,2000,E-Wallet,Cerah,5
+OK00197,2025-10-04,Sab,16,Ride,Jalan Kaliurang,8.6,27,11,25500,0,Tunai,Cerah,4
+OK00198,2025-10-04,Sab,17,Ride,Kampus UGM,9.7,37,20,32500,0,E-Wallet,Cerah,3
+OK00199,2025-10-04,Sab,17,Ride,Kampus UGM,7.1,26,5,25000,0,Tunai,Cerah,4
+OK00200,2025-10-04,Sab,18,Food,Kampus UGM,1.1,18,4,11500,0,E-Wallet,Cerah,5
+OK00201,2025-10-04,Sab,18,Food,Kotagede,5.2,35,8,20500,0,E-Wallet,Cerah,5
+OK00202,2025-10-04,Sab,18,Send,Kotagede,5.8,20,5,23500,0,Tunai,Cerah,5
+OK00203,2025-10-04,Sab,18,Ride,Kampus UGM,8.9,31,9,30000,0,E-Wallet,Cerah,5
+OK00204,2025-10-04,Sab,19,Ride,Bandara YIA,38.8,128,9,116000,0,Tunai,Cerah,5
+OK00205,2025-10-04,Sab,19,Ride,Malioboro,5.7,22,8,21000,0,E-Wallet,Cerah,5
+OK00206,2025-10-04,Sab,19,Food,Malioboro,1.2,21,6,11500,0,E-Wallet,Cerah,4
+OK00207,2025-10-04,Sab,19,Food,Kampus UGM,3.9,28,13,16500,0,E-Wallet,Cerah,3
+OK00208,2025-10-04,Sab,19,Ride,Bandara YIA,42.7,140,6,127500,0,Tunai,Cerah,5
+OK00209,2025-10-04,Sab,19,Food,Jalan Kaliurang,1.6,20,9,11500,0,E-Wallet,Cerah,4
+OK00210,2025-10-04,Sab,19,Food,Kampus UGM,1.7,23,3,11500,0,E-Wallet,Cerah,5
+OK00211,2025-10-04,Sab,19,Ride,Kotagede,14.1,49,8,45000,0,Tunai,Cerah,5
+OK00212,2025-10-04,Sab,20,Ride,Kotagede,3.6,17,6,13000,5000,E-Wallet,Cerah,5
+OK00213,2025-10-04,Sab,20,Ride,Jalan Kaliurang,5.4,24,3,17500,3000,E-Wallet,Cerah,5
+OK00214,2025-10-04,Sab,20,Ride,Kotagede,6.1,16,5,19000,3000,E-Wallet,Cerah,5
+OK00215,2025-10-04,Sab,20,Ride,Bandara YIA,43.1,115,7,112000,0,E-Wallet,Cerah,5
+OK00216,2025-10-04,Sab,20,Food,Malioboro,4.0,23,8,15000,0,Tunai,Cerah,5
+OK00217,2025-10-04,Sab,21,Food,Malioboro,2.0,25,7,10000,0,E-Wallet,Cerah,5
+OK00218,2025-10-04,Sab,21,Food,Kampus UGM,5.2,30,2,18000,0,E-Wallet,Cerah,5
+OK00219,2025-10-04,Sab,23,Food,Malioboro,4.5,28,2,16000,2000,E-Wallet,Cerah,5
+OK00220,2025-10-04,Sab,23,Ride,Malioboro,3.5,14,9,13000,0,Tunai,Cerah,4
+OK00221,2025-10-05,Min,8,Ride,Kampus UGM,5.7,22,7,21000,2000,E-Wallet,Cerah,5
+OK00222,2025-10-05,Min,8,Send,Malioboro,7.6,28,7,29000,5000,E-Wallet,Cerah,5
+OK00223,2025-10-05,Min,8,Food,Kotagede,3.0,25,8,14000,0,E-Wallet,Cerah,5
+OK00224,2025-10-05,Min,8,Send,Bandara YIA,10.6,37,10,38500,0,Tunai,Cerah,4
+OK00225,2025-10-05,Min,8,Ride,Malioboro,3.1,15,7,13500,0,Tunai,Cerah,5
+OK00226,2025-10-05,Min,8,Send,Jalan Kaliurang,2.6,14,5,13000,0,Tunai,Cerah,5
+OK00227,2025-10-05,Min,9,Ride,Kotagede,7.5,23,6,23000,0,E-Wallet,Cerah,4
+OK00228,2025-10-05,Min,9,Ride,Kampus UGM,5.8,20,3,18500,0,E-Wallet,Cerah,5
+OK00229,2025-10-05,Min,9,Ride,Kotagede,8.8,25,10,26000,0,E-Wallet,Cerah,4
+OK00230,2025-10-05,Min,10,Food,Kampus UGM,4.0,28,9,15000,0,E-Wallet,Cerah,5
+OK00231,2025-10-05,Min,10,Send,Kampus UGM,5.5,17,2,19500,0,E-Wallet,Cerah,5
+OK00232,2025-10-05,Min,11,Ride,Malioboro,1.2,7,4,10000,0,E-Wallet,Cerah,4
+OK00233,2025-10-05,Min,11,Send,Jalan Kaliurang,4.5,21,10,16500,0,Tunai,Cerah,5
+OK00234,2025-10-05,Min,11,Ride,Bandara YIA,39.4,106,7,102500,0,E-Wallet,Cerah,5
+OK00235,2025-10-05,Min,11,Ride,Malioboro,6.2,23,10,19500,0,E-Wallet,Cerah,4
+OK00236,2025-10-05,Min,12,Ride,Kampus UGM,4.0,17,8,16000,0,Tunai,Cerah,4
+OK00237,2025-10-05,Min,12,Send,Jalan Kaliurang,25.5,89,8,86500,0,Tunai,Cerah,4
+OK00238,2025-10-05,Min,12,Send,Kotagede,6.1,26,6,24000,5000,E-Wallet,Cerah,5
+OK00239,2025-10-05,Min,13,Ride,Kampus UGM,2.1,10,2,10000,0,Tunai,Cerah,5
+OK00240,2025-10-05,Min,13,Food,Kampus UGM,4.8,29,3,17000,3000,E-Wallet,Cerah,5
+OK00241,2025-10-05,Min,13,Food,Jalan Kaliurang,10.2,45,7,31500,0,E-Wallet,Cerah,5
+OK00242,2025-10-05,Min,13,Food,Malioboro,3.0,23,5,12000,0,E-Wallet,Cerah,5
+OK00243,2025-10-05,Min,13,Food,Malioboro,1.7,24,3,10000,0,Tunai,Cerah,5
+OK00244,2025-10-05,Min,13,Send,Kampus UGM,7.9,23,2,26000,0,Tunai,Cerah,5
+OK00245,2025-10-05,Min,13,Send,Jalan Kaliurang,18.0,54,2,54500,0,Tunai,Cerah,5
+OK00246,2025-10-05,Min,14,Food,Kampus UGM,4.7,29,14,16500,0,Tunai,Cerah,4
+OK00247,2025-10-05,Min,14,Ride,Kampus UGM,2.5,10,2,10000,2000,E-Wallet,Cerah,5
+OK00248,2025-10-05,Min,14,Food,Kotagede,3.7,28,9,14000,0,E-Wallet,Cerah,4
+OK00249,2025-10-05,Min,14,Food,Bandara YIA,9.4,40,1,29500,0,E-Wallet,Cerah,5
+OK00250,2025-10-05,Min,14,Ride,Malioboro,2.9,10,3,11000,2000,Tunai,Cerah,5
+OK00251,2025-10-05,Min,15,Send,Malioboro,10.5,33,6,33500,0,E-Wallet,Cerah,4
+OK00252,2025-10-05,Min,15,Ride,Malioboro,6.6,21,7,20500,0,E-Wallet,Cerah,5
+OK00253,2025-10-05,Min,15,Food,Kampus UGM,3.1,22,5,12500,0,Tunai,Cerah,5
+OK00254,2025-10-05,Min,16,Food,Malioboro,2.9,22,6,12000,0,E-Wallet,Cerah,5
+OK00255,2025-10-05,Min,16,Ride,Bandara YIA,38.1,102,3,99000,0,E-Wallet,Cerah,5
+OK00256,2025-10-05,Min,16,Ride,Kotagede,9.0,25,4,26500,0,Tunai,Cerah,5
+OK00257,2025-10-05,Min,17,Food,Kampus UGM,3.0,26,5,14000,5000,E-Wallet,Cerah,5
+OK00258,2025-10-05,Min,17,Ride,Malioboro,8.9,34,9,30000,0,Tunai,Cerah,4
+OK00259,2025-10-05,Min,17,Send,Jalan Kaliurang,6.2,24,16,24500,0,E-Wallet,Cerah,3
+OK00260,2025-10-05,Min,17,Ride,Malioboro,7.1,26,6,25000,0,E-Wallet,Cerah,5
+OK00261,2025-10-05,Min,17,Ride,Kampus UGM,6.9,26,8,24500,0,E-Wallet,Cerah,5
+OK00262,2025-10-05,Min,17,Ride,Bandara YIA,44.2,147,14,131500,0,E-Wallet,Cerah,3
+OK00263,2025-10-05,Min,17,Food,Malioboro,2.3,23,5,11500,0,E-Wallet,Cerah,5
+OK00264,2025-10-05,Min,18,Food,Kampus UGM,2.1,19,5,11500,0,Tunai,Cerah,5
+OK00265,2025-10-05,Min,18,Send,Jalan Kaliurang,5.4,21,16,22000,0,E-Wallet,Cerah,4
+OK00266,2025-10-05,Min,18,Ride,Malioboro,7.8,31,4,27000,0,E-Wallet,Cerah,5
+OK00267,2025-10-05,Min,18,Ride,Jalan Kaliurang,3.7,16,12,15000,0,Tunai,Cerah,3
+OK00268,2025-10-05,Min,18,Ride,Malioboro,6.4,23,8,23000,3000,E-Wallet,Cerah,5
+OK00269,2025-10-05,Min,18,Food,Malioboro,1.5,22,8,11500,0,E-Wallet,Cerah,4
+OK00270,2025-10-05,Min,19,Food,Kotagede,6.5,36,8,25000,0,Tunai,Cerah,5
+OK00271,2025-10-05,Min,19,Food,Kotagede,8.6,43,3,31500,0,Tunai,Cerah,5
+OK00272,2025-10-05,Min,20,Food,Kampus UGM,1.7,22,4,10000,0,Tunai,Cerah,5
+OK00273,2025-10-05,Min,20,Ride,Kampus UGM,3.5,14,11,13000,0,E-Wallet,Cerah,4
+OK00274,2025-10-05,Min,20,Food,Kampus UGM,2.2,22,6,10000,0,Tunai,Cerah,5
+OK00275,2025-10-05,Min,20,Ride,Bandara YIA,40.6,106,3,105500,0,Tunai,Cerah,5
+OK00276,2025-10-05,Min,20,Food,Kampus UGM,3.6,26,3,13500,0,E-Wallet,Cerah,5
+OK00277,2025-10-05,Min,20,Food,Kampus UGM,3.8,28,7,14500,0,Tunai,Cerah,5
+OK00278,2025-10-05,Min,20,Food,Jalan Kaliurang,2.5,23,3,11000,5000,E-Wallet,Cerah,5
+OK00279,2025-10-05,Min,21,Ride,Bandara YIA,42.3,109,3,110000,0,E-Wallet,Cerah,5
+OK00280,2025-10-05,Min,21,Food,Malioboro,4.6,25,10,16500,0,E-Wallet,Cerah,5
+OK00281,2025-10-05,Min,21,Food,Jalan Kaliurang,3.5,27,10,13500,0,Tunai,Cerah,4
+OK00282,2025-10-05,Min,21,Ride,Malioboro,4.0,18,2,14000,0,Tunai,Cerah,5
+OK00283,2025-10-05,Min,21,Food,Malioboro,1.7,20,3,10000,0,E-Wallet,Cerah,5
+OK00284,2025-10-05,Min,21,Food,Jalan Kaliurang,3.3,27,3,13000,0,Tunai,Cerah,5
+OK00285,2025-10-05,Min,21,Ride,Kampus UGM,4.7,19,3,16000,0,Tunai,Cerah,5
+OK00286,2025-10-05,Min,21,Food,Jalan Kaliurang,1.3,17,5,10000,0,E-Wallet,Cerah,4
+OK00287,2025-10-05,Min,21,Ride,Malioboro,15.2,40,3,42000,0,E-Wallet,Cerah,5
+OK00288,2025-10-05,Min,22,Food,Kampus UGM,1.9,23,4,10000,0,Tunai,Cerah,5
+OK00289,2025-10-05,Min,22,Ride,Jalan Kaliurang,4.0,13,6,14000,0,E-Wallet,Cerah,5
+OK00290,2025-10-05,Min,23,Ride,Malioboro,6.9,22,3,21000,0,E-Wallet,Cerah,5
+OK00291,2025-10-06,Sen,6,Ride,Malioboro,4.8,19,10,21000,0,Tunai,Hujan,5
+OK00292,2025-10-06,Sen,7,Ride,Kotagede,6.9,26,9,24500,0,E-Wallet,Cerah,4
+OK00293,2025-10-06,Sen,8,Food,Malioboro,3.5,30,8,20000,0,Tunai,Hujan,4
+OK00294,2025-10-06,Sen,8,Food,Jalan Kaliurang,5.7,38,5,22500,2000,E-Wallet,Cerah,5
+OK00295,2025-10-06,Sen,8,Ride,Kampus UGM,11.5,41,4,37500,0,E-Wallet,Cerah,5
+OK00296,2025-10-06,Sen,8,Ride,Jalan Kaliurang,10.5,35,9,35000,0,Tunai,Cerah,4
+OK00297,2025-10-06,Sen,8,Ride,Kotagede,5.5,17,5,20500,0,E-Wallet,Cerah,4
+OK00298,2025-10-06,Sen,8,Ride,Malioboro,10.7,37,9,35500,0,E-Wallet,Cerah,4
+OK00299,2025-10-06,Sen,8,Ride,Kotagede,3.5,14,7,14500,0,E-Wallet,Cerah,4
+OK00300,2025-10-06,Sen,9,Ride,Kampus UGM,5.7,19,22,18000,0,E-Wallet,Cerah,3
+OK00301,2025-10-06,Sen,9,Send,Kampus UGM,1.5,6,6,10000,0,E-Wallet,Cerah,4
+OK00302,2025-10-06,Sen,9,Ride,Kampus UGM,3.1,9,5,12000,0,Tunai,Cerah,4
+OK00303,2025-10-06,Sen,9,Ride,Malioboro,6.1,22,9,25000,0,Tunai,Hujan,4
+OK00304,2025-10-06,Sen,10,Ride,Kampus UGM,10.2,31,6,29500,0,Tunai,Cerah,5
+OK00305,2025-10-06,Sen,10,Food,Bandara YIA,7.2,39,9,30500,0,E-Wallet,Hujan,4
+OK00306,2025-10-06,Sen,11,Send,Malioboro,7.7,29,8,33000,0,E-Wallet,Hujan,5
+OK00307,2025-10-06,Sen,11,Food,Jalan Kaliurang,6.0,38,8,26500,0,Tunai,Hujan,4
+OK00308,2025-10-06,Sen,11,Food,Kotagede,2.7,24,5,11500,0,E-Wallet,Cerah,5
+OK00309,2025-10-06,Sen,11,Send,Kampus UGM,1.0,5,11,13000,0,E-Wallet,Hujan,4
+OK00310,2025-10-06,Sen,11,Ride,Kampus UGM,3.3,10,9,16000,0,Tunai,Hujan,4
+OK00311,2025-10-06,Sen,12,Send,Jalan Kaliurang,8.1,32,5,30500,0,Tunai,Cerah,5
+OK00312,2025-10-06,Sen,12,Food,Kampus UGM,8.7,48,12,41000,0,E-Wallet,Hujan,4
+OK00313,2025-10-06,Sen,12,Food,Jalan Kaliurang,2.1,22,11,11500,0,Tunai,Cerah,5
+OK00314,2025-10-06,Sen,12,Ride,Jalan Kaliurang,9.7,46,11,42000,0,E-Wallet,Hujan,4
+OK00315,2025-10-06,Sen,13,Ride,Kotagede,2.9,12,11,11000,0,Tunai,Cerah,4
+OK00316,2025-10-06,Sen,15,Food,Kotagede,3.9,29,6,19000,0,E-Wallet,Hujan,4
+OK00317,2025-10-06,Sen,15,Ride,Kotagede,5.2,20,6,22000,0,E-Wallet,Hujan,5
+OK00318,2025-10-06,Sen,15,Food,Bandara YIA,6.9,38,8,29500,0,E-Wallet,Hujan,4
+OK00319,2025-10-06,Sen,17,Ride,Malioboro,2.9,16,12,17000,0,Tunai,Hujan,4
+OK00320,2025-10-06,Sen,17,Ride,Kampus UGM,4.7,23,8,23500,0,E-Wallet,Hujan,4
+OK00321,2025-10-06,Sen,18,Ride,Jalan Kaliurang,9.1,41,23,40000,0,Tunai,Hujan,3
+OK00322,2025-10-06,Sen,18,Ride,Kotagede,2.5,13,10,15500,0,E-Wallet,Hujan,4
+OK00323,2025-10-06,Sen,19,Ride,Jalan Kaliurang,2.2,12,8,15000,5000,E-Wallet,Hujan,5
+OK00324,2025-10-06,Sen,19,Ride,Kampus UGM,2.1,9,12,15000,0,E-Wallet,Hujan,4
+OK00325,2025-10-06,Sen,19,Ride,Malioboro,4.6,23,10,23000,0,E-Wallet,Hujan,4
+OK00326,2025-10-06,Sen,20,Ride,Kampus UGM,3.9,19,7,18000,0,Tunai,Hujan,4
+OK00327,2025-10-06,Sen,20,Food,Malioboro,1.7,20,7,13000,0,Tunai,Hujan,4
+OK00328,2025-10-06,Sen,20,Ride,Malioboro,3.2,11,8,15500,0,Tunai,Hujan,3
+OK00329,2025-10-06,Sen,21,Ride,Malioboro,2.6,12,8,10500,3000,E-Wallet,Cerah,5
+OK00330,2025-10-06,Sen,21,Ride,Kampus UGM,5.4,16,5,17500,0,E-Wallet,Cerah,5
+OK00331,2025-10-06,Sen,22,Ride,Kampus UGM,2.6,13,3,10500,0,Tunai,Cerah,5
+OK00332,2025-10-06,Sen,22,Food,Kampus UGM,8.1,39,6,26000,0,Tunai,Cerah,5
+OK00333,2025-10-06,Sen,23,Food,Kampus UGM,4.3,29,7,15500,0,E-Wallet,Cerah,5
+OK00334,2025-10-07,Sel,7,Ride,Malioboro,7.4,25,8,26000,2000,E-Wallet,Cerah,5
+OK00335,2025-10-07,Sel,8,Ride,Bandara YIA,37.7,125,15,113000,0,E-Wallet,Cerah,4
+OK00336,2025-10-07,Sel,8,Food,Kampus UGM,2.1,23,4,11500,5000,E-Wallet,Cerah,5
+OK00337,2025-10-07,Sel,8,Ride,Kampus UGM,6.2,26,5,22500,0,E-Wallet,Cerah,5
+OK00338,2025-10-07,Sel,9,Send,Malioboro,3.3,14,8,13000,0,E-Wallet,Cerah,4
+OK00339,2025-10-07,Sel,9,Ride,Malioboro,3.1,14,5,12000,0,Tunai,Cerah,5
+OK00340,2025-10-07,Sel,9,Food,Kotagede,3.1,25,10,12500,0,Tunai,Cerah,4
+OK00341,2025-10-07,Sel,9,Send,Kampus UGM,4.6,17,5,17000,3000,E-Wallet,Cerah,5
+OK00342,2025-10-07,Sel,11,Food,Malioboro,1.7,20,7,10000,0,E-Wallet,Cerah,5
+OK00343,2025-10-07,Sel,11,Food,Malioboro,4.0,24,6,15000,0,E-Wallet,Cerah,4
+OK00344,2025-10-07,Sel,11,Food,Jalan Kaliurang,2.3,20,7,10000,0,E-Wallet,Cerah,5
+OK00345,2025-10-07,Sel,11,Send,Malioboro,4.0,14,2,15000,0,Tunai,Cerah,5
+OK00346,2025-10-07,Sel,11,Ride,Malioboro,5.1,14,3,17000,0,Tunai,Cerah,4
+OK00347,2025-10-07,Sel,12,Food,Malioboro,4.3,28,7,18000,0,E-Wallet,Cerah,5
+OK00348,2025-10-07,Sel,13,Food,Kampus UGM,2.5,21,7,11000,0,Tunai,Cerah,4
+OK00349,2025-10-07,Sel,13,Food,Bandara YIA,5.6,28,6,19000,0,E-Wallet,Cerah,4
+OK00350,2025-10-07,Sel,13,Send,Jalan Kaliurang,17.4,50,9,52500,3000,E-Wallet,Cerah,5
+OK00351,2025-10-07,Sel,13,Send,Kampus UGM,10.5,30,3,33500,3000,E-Wallet,Cerah,5
+OK00352,2025-10-07,Sel,13,Food,Malioboro,4.1,28,8,15000,0,Tunai,Cerah,5
+OK00353,2025-10-07,Sel,13,Food,Malioboro,2.1,25,6,10000,0,Tunai,Cerah,4
+OK00354,2025-10-07,Sel,14,Ride,Kampus UGM,1.5,9,3,10000,0,E-Wallet,Cerah,5
+OK00355,2025-10-07,Sel,14,Food,Kampus UGM,3.5,27,1,13500,0,Tunai,Cerah,5
+OK00356,2025-10-07,Sel,15,Ride,Jalan Kaliurang,5.9,18,7,19000,0,E-Wallet,Cerah,4
+OK00357,2025-10-07,Sel,15,Ride,Kotagede,4.8,20,9,16000,0,Tunai,Cerah,4
+OK00358,2025-10-07,Sel,16,Ride,Jalan Kaliurang,9.7,30,4,28000,0,E-Wallet,Cerah,4
+OK00359,2025-10-07,Sel,16,Food,Kampus UGM,1.8,22,1,10000,0,E-Wallet,Cerah,5
+OK00360,2025-10-07,Sel,17,Ride,Malioboro,2.8,12,10,12500,0,E-Wallet,Cerah,4
+OK00361,2025-10-07,Sel,17,Send,Bandara YIA,6.9,28,9,27000,0,E-Wallet,Cerah,5
+OK00362,2025-10-07,Sel,17,Ride,Bandara YIA,30.4,97,7,92000,0,Tunai,Cerah,4
+OK00363,2025-10-07,Sel,18,Food,Malioboro,5.5,33,7,21500,0,E-Wallet,Cerah,4
+OK00364,2025-10-07,Sel,18,Ride,Kampus UGM,8.8,36,16,30000,0,E-Wallet,Cerah,3
+OK00365,2025-10-07,Sel,18,Food,Malioboro,2.9,29,4,13500,2000,Tunai,Cerah,5
+OK00366,2025-10-07,Sel,18,Ride,Kotagede,10.7,41,5,35500,0,E-Wallet,Cerah,4
+OK00367,2025-10-07,Sel,19,Food,Jalan Kaliurang,2.2,24,15,11500,0,E-Wallet,Cerah,4
+OK00368,2025-10-07,Sel,19,Ride,Bandara YIA,34.5,111,3,104000,0,E-Wallet,Cerah,5
+OK00369,2025-10-07,Sel,19,Food,Kampus UGM,7.8,41,4,29000,0,E-Wallet,Cerah,5
+OK00370,2025-10-07,Sel,19,Ride,Malioboro,9.3,37,5,31500,0,Tunai,Cerah,5
+OK00371,2025-10-07,Sel,20,Ride,Malioboro,11.2,34,4,32000,2000,E-Wallet,Cerah,5
+OK00372,2025-10-07,Sel,20,Ride,Kampus UGM,5.8,20,3,18500,0,Tunai,Cerah,5
+OK00373,2025-10-08,Rab,6,Food,Jalan Kaliurang,2.4,20,3,10500,0,Tunai,Cerah,5
+OK00374,2025-10-08,Rab,7,Ride,Malioboro,6.2,18,3,22500,0,Tunai,Cerah,5
+OK00375,2025-10-08,Rab,7,Ride,Kampus UGM,8.7,34,9,29500,0,Tunai,Cerah,5
+OK00376,2025-10-08,Rab,7,Ride,Malioboro,3.3,18,6,14000,0,E-Wallet,Cerah,5
+OK00377,2025-10-08,Rab,8,Food,Jalan Kaliurang,3.5,25,15,15500,0,E-Wallet,Cerah,4
+OK00378,2025-10-08,Rab,8,Ride,Jalan Kaliurang,6.5,30,16,23500,0,E-Wallet,Cerah,4
+OK00379,2025-10-08,Rab,9,Food,Malioboro,1.8,19,7,10000,0,Tunai,Cerah,5
+OK00380,2025-10-08,Rab,9,Food,Kotagede,4.9,29,8,17000,5000,Tunai,Cerah,5
+OK00381,2025-10-08,Rab,10,Send,Jalan Kaliurang,8.5,26,2,28000,0,Tunai,Cerah,5
+OK00382,2025-10-08,Rab,10,Ride,Malioboro,2.9,10,4,11000,0,Tunai,Cerah,5
+OK00383,2025-10-08,Rab,10,Ride,Malioboro,8.1,27,6,24000,0,E-Wallet,Cerah,5
+OK00384,2025-10-08,Rab,11,Send,Kampus UGM,15.7,45,7,48000,0,Tunai,Cerah,5
+OK00385,2025-10-08,Rab,11,Food,Malioboro,1.2,19,3,10000,0,Tunai,Cerah,4
+OK00386,2025-10-08,Rab,12,Food,Kotagede,7.4,36,8,27500,0,E-Wallet,Cerah,5
+OK00387,2025-10-08,Rab,12,Ride,Kampus UGM,5.0,20,7,19000,3000,E-Wallet,Cerah,5
+OK00388,2025-10-08,Rab,13,Food,Malioboro,3.1,27,3,12500,0,E-Wallet,Cerah,5
+OK00389,2025-10-08,Rab,13,Send,Malioboro,7.1,22,3,24000,0,E-Wallet,Cerah,4
+OK00390,2025-10-08,Rab,14,Food,Kampus UGM,1.7,21,3,10000,2000,Tunai,Cerah,5
+OK00391,2025-10-08,Rab,15,Send,Malioboro,5.1,18,4,18500,0,E-Wallet,Cerah,5
+OK00392,2025-10-08,Rab,16,Ride,Kotagede,12.0,36,5,34000,0,E-Wallet,Cerah,5
+OK00393,2025-10-08,Rab,17,Ride,Kampus UGM,1.7,6,9,11500,0,Tunai,Cerah,4
+OK00394,2025-10-08,Rab,17,Ride,Kampus UGM,6.3,23,5,22500,0,Tunai,Cerah,5
+OK00395,2025-10-08,Rab,17,Send,Malioboro,7.0,27,7,27000,0,Tunai,Cerah,4
+OK00396,2025-10-08,Rab,17,Food,Malioboro,3.2,28,8,14500,0,E-Wallet,Cerah,4
+OK00397,2025-10-08,Rab,18,Ride,Jalan Kaliurang,6.0,28,8,22000,0,Tunai,Cerah,4
+OK00398,2025-10-08,Rab,19,Food,Kampus UGM,9.0,46,4,32500,3000,Tunai,Cerah,5
+OK00399,2025-10-08,Rab,19,Ride,Jalan Kaliurang,3.5,16,4,14500,0,E-Wallet,Cerah,5
+OK00400,2025-10-08,Rab,19,Ride,Kotagede,1.6,12,6,11500,0,E-Wallet,Cerah,5
+OK00401,2025-10-08,Rab,19,Ride,Malioboro,17.3,59,5,54500,0,Tunai,Cerah,5
+OK00402,2025-10-08,Rab,20,Ride,Jalan Kaliurang,5.7,18,7,18000,0,E-Wallet,Cerah,5
+OK00403,2025-10-08,Rab,20,Food,Jalan Kaliurang,1.7,24,2,10000,0,Tunai,Cerah,5
+OK00404,2025-10-08,Rab,20,Ride,Malioboro,2.2,10,7,10000,0,E-Wallet,Cerah,4
+OK00405,2025-10-08,Rab,20,Ride,Jalan Kaliurang,4.4,16,5,15000,0,E-Wallet,Cerah,5
+OK00406,2025-10-08,Rab,20,Ride,Kotagede,5.0,15,4,16500,0,E-Wallet,Cerah,5
+OK00407,2025-10-08,Rab,20,Food,Kampus UGM,2.2,23,4,10000,0,Tunai,Cerah,5
+OK00408,2025-10-08,Rab,21,Food,Kampus UGM,4.3,28,6,15500,0,E-Wallet,Cerah,4
+OK00409,2025-10-08,Rab,22,Ride,Malioboro,5.9,18,2,19000,3000,E-Wallet,Cerah,5
+OK00410,2025-10-09,Kam,6,Ride,Bandara YIA,43.0,119,5,111500,0,E-Wallet,Cerah,4
+OK00411,2025-10-09,Kam,7,Ride,Malioboro,6.0,26,4,22000,0,E-Wallet,Cerah,5
+OK00412,2025-10-09,Kam,7,Ride,Jalan Kaliurang,3.3,16,10,14000,0,E-Wallet,Cerah,5
+OK00413,2025-10-09,Kam,8,Ride,Kampus UGM,2.0,12,4,11500,0,Tunai,Cerah,5
+OK00414,2025-10-09,Kam,9,Send,Jalan Kaliurang,4.0,11,5,15000,0,E-Wallet,Cerah,5
+OK00415,2025-10-09,Kam,10,Ride,Jalan Kaliurang,3.6,10,4,13000,0,E-Wallet,Cerah,5
+OK00416,2025-10-09,Kam,10,Food,Malioboro,3.2,26,14,12500,0,E-Wallet,Cerah,3
+OK00417,2025-10-09,Kam,10,Ride,Malioboro,2.8,9,7,11000,0,E-Wallet,Cerah,4
+OK00418,2025-10-09,Kam,10,Food,Kampus UGM,2.0,18,2,10000,0,E-Wallet,Cerah,5
+OK00419,2025-10-09,Kam,10,Send,Malioboro,5.9,17,4,20500,3000,E-Wallet,Cerah,5
+OK00420,2025-10-09,Kam,11,Food,Kampus UGM,1.8,21,4,10000,0,E-Wallet,Cerah,5
+OK00421,2025-10-09,Kam,11,Food,Kotagede,1.2,19,2,10000,0,Tunai,Cerah,5
+OK00422,2025-10-09,Kam,11,Send,Kampus UGM,14.6,44,5,45000,2000,Tunai,Cerah,5
+OK00423,2025-10-09,Kam,11,Food,Jalan Kaliurang,3.6,27,18,13500,0,E-Wallet,Cerah,3
+OK00424,2025-10-09,Kam,11,Food,Kampus UGM,2.5,24,4,11000,0,E-Wallet,Cerah,5
+OK00425,2025-10-09,Kam,12,Food,Malioboro,2.3,25,6,11500,0,Tunai,Cerah,5
+OK00426,2025-10-09,Kam,12,Food,Jalan Kaliurang,1.2,23,7,11500,0,E-Wallet,Cerah,5
+OK00427,2025-10-09,Kam,12,Food,Kampus UGM,7.8,40,8,29000,0,E-Wallet,Cerah,5
+OK00428,2025-10-09,Kam,12,Food,Jalan Kaliurang,1.7,23,4,11500,0,Tunai,Cerah,5
+OK00429,2025-10-09,Kam,12,Ride,Kampus UGM,3.3,14,9,14000,0,E-Wallet,Cerah,4
+OK00430,2025-10-09,Kam,13,Food,Jalan Kaliurang,1.3,20,2,10000,0,E-Wallet,Cerah,5
+OK00431,2025-10-09,Kam,13,Food,Kampus UGM,2.4,22,7,10500,0,Tunai,Cerah,4
+OK00432,2025-10-09,Kam,13,Send,Kampus UGM,2.2,8,3,10000,10000,Tunai,Cerah,5
+OK00433,2025-10-09,Kam,13,Ride,Kampus UGM,23.1,62,18,62000,0,E-Wallet,Cerah,3
+OK00434,2025-10-09,Kam,14,Send,Bandara YIA,7.4,22,6,24500,0,E-Wallet,Cerah,5
+OK00435,2025-10-09,Kam,14,Food,Jalan Kaliurang,3.0,25,3,12000,0,Tunai,Cerah,4
+OK00436,2025-10-09,Kam,15,Send,Bandara YIA,11.0,33,5,35000,0,Tunai,Cerah,5
+OK00437,2025-10-09,Kam,15,Ride,Kampus UGM,3.4,9,6,12500,0,Tunai,Cerah,4
+OK00438,2025-10-09,Kam,16,Ride,Jalan Kaliurang,5.3,20,4,17000,10000,E-Wallet,Cerah,5
+OK00439,2025-10-09,Kam,17,Ride,Malioboro,1.9,16,5,11500,0,E-Wallet,Cerah,5
+OK00440,2025-10-09,Kam,17,Send,Kampus UGM,5.6,23,6,22500,0,E-Wallet,Cerah,4
+OK00441,2025-10-09,Kam,17,Ride,Jalan Kaliurang,6.1,27,16,22000,0,E-Wallet,Cerah,4
+OK00442,2025-10-09,Kam,18,Food,Jalan Kaliurang,1.9,24,4,11500,0,E-Wallet,Cerah,5
+OK00443,2025-10-09,Kam,18,Food,Malioboro,4.5,30,10,18500,0,E-Wallet,Cerah,4
+OK00444,2025-10-09,Kam,18,Ride,Jalan Kaliurang,6.3,22,9,22500,0,E-Wallet,Cerah,4
+OK00445,2025-10-09,Kam,18,Ride,Kampus UGM,1.4,7,10,11500,0,Tunai,Cerah,4
+OK00446,2025-10-09,Kam,18,Ride,Malioboro,17.4,59,4,54500,0,E-Wallet,Cerah,5
+OK00447,2025-10-09,Kam,19,Ride,Kampus UGM,4.8,22,4,18500,0,E-Wallet,Cerah,5
+OK00448,2025-10-09,Kam,19,Ride,Kampus UGM,11.0,39,10,36000,0,E-Wallet,Cerah,4
+OK00449,2025-10-09,Kam,19,Ride,Bandara YIA,33.1,110,5,100000,0,Tunai,Cerah,5
+OK00450,2025-10-09,Kam,19,Ride,Jalan Kaliurang,2.8,13,4,12500,0,Tunai,Cerah,5
+OK00451,2025-10-09,Kam,19,Ride,Kotagede,1.5,10,9,11500,0,Tunai,Cerah,5
+OK00452,2025-10-09,Kam,20,Food,Kampus UGM,1.8,24,5,10000,3000,E-Wallet,Cerah,5
+OK00453,2025-10-09,Kam,20,Food,Jalan Kaliurang,1.8,20,5,10000,0,E-Wallet,Cerah,5
+OK00454,2025-10-09,Kam,20,Food,Jalan Kaliurang,6.7,36,3,22000,2000,E-Wallet,Cerah,5
+OK00455,2025-10-09,Kam,20,Food,Kampus UGM,2.3,23,3,10000,0,E-Wallet,Cerah,5
+OK00456,2025-10-09,Kam,21,Ride,Bandara YIA,39.8,106,17,103500,0,Tunai,Cerah,3
+OK00457,2025-10-09,Kam,21,Food,Kotagede,6.0,30,1,20000,0,Tunai,Cerah,4
+OK00458,2025-10-09,Kam,21,Food,Jalan Kaliurang,1.7,17,2,10000,3000,E-Wallet,Cerah,5
+OK00459,2025-10-09,Kam,21,Ride,Jalan Kaliurang,5.5,18,2,18000,2000,E-Wallet,Cerah,5
+OK00460,2025-10-09,Kam,22,Food,Kotagede,3.4,29,8,13000,0,E-Wallet,Cerah,5
+OK00461,2025-10-09,Kam,22,Ride,Kotagede,9.0,30,8,26500,0,E-Wallet,Cerah,4
+OK00462,2025-10-10,Jum,8,Ride,Malioboro,6.4,24,10,23000,0,E-Wallet,Cerah,5
+OK00463,2025-10-10,Jum,8,Ride,Malioboro,1.9,8,4,11500,0,E-Wallet,Cerah,5
+OK00464,2025-10-10,Jum,8,Food,Kampus UGM,1.5,19,12,11500,0,Tunai,Cerah,4
+OK00465,2025-10-10,Jum,8,Ride,Bandara YIA,43.8,143,5,130500,0,Tunai,Cerah,4
+OK00466,2025-10-10,Jum,8,Ride,Bandara YIA,36.4,121,9,109000,0,Tunai,Cerah,4
+OK00467,2025-10-10,Jum,9,Send,Jalan Kaliurang,3.3,12,8,13000,0,E-Wallet,Cerah,5
+OK00468,2025-10-10,Jum,9,Ride,Jalan Kaliurang,4.8,16,8,16000,0,Tunai,Cerah,5
+OK00469,2025-10-10,Jum,9,Ride,Malioboro,4.0,14,7,14000,0,Tunai,Cerah,4
+OK00470,2025-10-10,Jum,10,Ride,Kampus UGM,2.2,10,7,10000,0,Tunai,Cerah,5
+OK00471,2025-10-10,Jum,11,Ride,Jalan Kaliurang,11.3,34,2,32000,0,E-Wallet,Cerah,5
+OK00472,2025-10-10,Jum,11,Ride,Kampus UGM,1.7,8,10,10000,0,E-Wallet,Cerah,4
+OK00473,2025-10-10,Jum,11,Ride,Malioboro,12.8,37,3,36000,0,E-Wallet,Cerah,5
+OK00474,2025-10-10,Jum,12,Food,Jalan Kaliurang,1.9,25,7,11500,0,Tunai,Cerah,5
+OK00475,2025-10-10,Jum,12,Send,Kampus UGM,15.1,51,10,53000,0,E-Wallet,Cerah,5
+OK00476,2025-10-10,Jum,13,Food,Jalan Kaliurang,2.9,20,6,12000,0,Tunai,Cerah,5
+OK00477,2025-10-10,Jum,13,Ride,Kampus UGM,1.9,7,11,10000,0,E-Wallet,Cerah,4
+OK00478,2025-10-10,Jum,14,Food,Jalan Kaliurang,2.3,23,4,10000,0,Tunai,Cerah,5
+OK00479,2025-10-10,Jum,15,Send,Malioboro,4.2,13,8,16000,0,E-Wallet,Cerah,5
+OK00480,2025-10-10,Jum,15,Food,Kampus UGM,2.1,21,3,10000,0,Tunai,Cerah,4
+OK00481,2025-10-10,Jum,17,Ride,Jalan Kaliurang,3.9,14,8,16000,0,E-Wallet,Cerah,5
+OK00482,2025-10-10,Jum,17,Ride,Kampus UGM,6.1,23,4,22000,0,E-Wallet,Cerah,5
+OK00483,2025-10-10,Jum,17,Food,Kotagede,1.6,21,16,11500,0,Tunai,Cerah,4
+OK00484,2025-10-10,Jum,17,Ride,Malioboro,9.5,36,6,32000,0,Tunai,Cerah,4
+OK00485,2025-10-10,Jum,18,Food,Jalan Kaliurang,9.5,46,8,34000,0,Tunai,Cerah,4
+OK00486,2025-10-10,Jum,18,Ride,Malioboro,4.0,20,6,16000,0,Tunai,Cerah,5
+OK00487,2025-10-10,Jum,18,Ride,Kampus UGM,5.7,24,8,21000,0,E-Wallet,Cerah,5
+OK00488,2025-10-10,Jum,19,Food,Kotagede,6.6,34,6,25000,0,Tunai,Cerah,4
+OK00489,2025-10-10,Jum,19,Ride,Malioboro,3.4,18,12,14500,0,Tunai,Cerah,4
+OK00490,2025-10-10,Jum,19,Food,Kampus UGM,7.9,45,8,29000,0,E-Wallet,Cerah,4
+OK00491,2025-10-10,Jum,19,Ride,Kotagede,8.4,33,6,28500,3000,E-Wallet,Cerah,5
+OK00492,2025-10-10,Jum,20,Food,Bandara YIA,6.3,31,2,21000,0,Tunai,Cerah,5
+OK00493,2025-10-10,Jum,20,Ride,Jalan Kaliurang,3.0,12,2,11500,5000,E-Wallet,Cerah,5
+OK00494,2025-10-10,Jum,20,Ride,Kotagede,9.0,25,5,26500,0,E-Wallet,Cerah,5
+OK00495,2025-10-10,Jum,20,Food,Kampus UGM,2.2,21,4,10000,5000,E-Wallet,Cerah,5
+OK00496,2025-10-10,Jum,20,Ride,Jalan Kaliurang,5.0,16,2,16500,0,E-Wallet,Cerah,5
+OK00497,2025-10-10,Jum,21,Ride,Malioboro,7.1,26,8,22000,3000,E-Wallet,Cerah,5
+OK00498,2025-10-10,Jum,21,Food,Kotagede,2.0,20,8,10000,0,Tunai,Cerah,4
+OK00499,2025-10-10,Jum,23,Ride,Malioboro,12.9,31,4,36000,3000,E-Wallet,Cerah,5
+OK00500,2025-10-11,Sab,7,Send,Kampus UGM,6.5,28,17,33000,0,E-Wallet,Hujan,3
+OK00501,2025-10-11,Sab,7,Ride,Kotagede,6.7,21,11,24000,0,Tunai,Cerah,5
+OK00502,2025-10-11,Sab,7,Ride,Malioboro,3.0,14,11,17000,0,Tunai,Hujan,4
+OK00503,2025-10-11,Sab,7,Ride,Kotagede,3.1,13,7,13500,0,E-Wallet,Cerah,4
+OK00504,2025-10-11,Sab,8,Ride,Kotagede,3.7,18,8,20000,0,Tunai,Hujan,4
+OK00505,2025-10-11,Sab,8,Ride,Malioboro,4.0,17,6,16000,5000,E-Wallet,Cerah,5
+OK00506,2025-10-11,Sab,9,Ride,Malioboro,3.8,9,6,13500,0,E-Wallet,Cerah,5
+OK00507,2025-10-11,Sab,9,Ride,Bandara YIA,32.1,107,8,109500,0,E-Wallet,Hujan,5
+OK00508,2025-10-11,Sab,9,Food,Jalan Kaliurang,3.1,27,19,16000,0,E-Wallet,Hujan,3
+OK00509,2025-10-11,Sab,9,Ride,Jalan Kaliurang,2.5,11,14,10000,0,Tunai,Cerah,4
+OK00510,2025-10-11,Sab,9,Ride,Malioboro,8.0,20,2,24000,0,Tunai,Cerah,5
+OK00511,2025-10-11,Sab,9,Send,Kotagede,4.9,15,2,17500,0,E-Wallet,Cerah,4
+OK00512,2025-10-11,Sab,9,Ride,Bandara YIA,36.9,99,5,96000,2000,Tunai,Cerah,5
+OK00513,2025-10-11,Sab,10,Food,Bandara YIA,6.5,38,8,28000,0,E-Wallet,Hujan,4
+OK00514,2025-10-11,Sab,10,Food,Kampus UGM,1.9,21,8,10000,0,Tunai,Cerah,4
+OK00515,2025-10-11,Sab,10,Ride,Jalan Kaliurang,7.2,25,8,28500,0,Tunai,Hujan,4
+OK00516,2025-10-11,Sab,10,Send,Kampus UGM,5.0,17,2,18000,10000,Tunai,Cerah,5
+OK00517,2025-10-11,Sab,11,Food,Kampus UGM,2.0,22,6,10000,0,E-Wallet,Cerah,5
+OK00518,2025-10-11,Sab,11,Food,Malioboro,3.6,29,8,18000,0,Tunai,Hujan,4
+OK00519,2025-10-11,Sab,11,Food,Malioboro,4.2,26,4,15500,0,E-Wallet,Cerah,5
+OK00520,2025-10-11,Sab,11,Ride,Bandara YIA,36.4,101,9,95000,0,E-Wallet,Cerah,4
+OK00521,2025-10-11,Sab,11,Food,Kotagede,8.0,37,8,25500,0,Tunai,Cerah,4
+OK00522,2025-10-11,Sab,12,Send,Kampus UGM,1.9,11,13,11500,0,Tunai,Cerah,3
+OK00523,2025-10-11,Sab,12,Food,Kampus UGM,1.8,21,5,11500,0,Tunai,Cerah,5
+OK00524,2025-10-11,Sab,12,Ride,Kampus UGM,1.3,8,5,11500,0,E-Wallet,Cerah,5
+OK00525,2025-10-11,Sab,13,Food,Malioboro,2.2,19,3,10000,0,E-Wallet,Cerah,5
+OK00526,2025-10-11,Sab,13,Food,Malioboro,4.3,28,11,15500,0,E-Wallet,Cerah,5
+OK00527,2025-10-11,Sab,13,Send,Kampus UGM,6.4,28,8,28500,0,E-Wallet,Hujan,4
+OK00528,2025-10-11,Sab,13,Send,Kotagede,7.3,24,6,24500,0,Tunai,Cerah,5
+OK00529,2025-10-11,Sab,13,Food,Kampus UGM,5.2,34,7,23500,0,E-Wallet,Hujan,5
+OK00530,2025-10-11,Sab,13,Ride,Jalan Kaliurang,3.5,14,12,16500,0,Tunai,Hujan,3
+OK00531,2025-10-11,Sab,14,Ride,Kampus UGM,4.7,16,11,20500,0,E-Wallet,Hujan,3
+OK00532,2025-10-11,Sab,14,Ride,Malioboro,6.8,27,8,27500,0,E-Wallet,Hujan,4
+OK00533,2025-10-11,Sab,14,Send,Kotagede,1.6,7,10,13000,0,Tunai,Hujan,4
+OK00534,2025-10-11,Sab,14,Send,Bandara YIA,11.4,42,14,46500,0,E-Wallet,Hujan,4
+OK00535,2025-10-11,Sab,14,Food,Jalan Kaliurang,4.8,32,6,22000,0,E-Wallet,Hujan,5
+OK00536,2025-10-11,Sab,15,Send,Kampus UGM,3.0,15,8,16000,0,E-Wallet,Hujan,4
+OK00537,2025-10-11,Sab,15,Send,Jalan Kaliurang,2.8,15,6,15500,0,E-Wallet,Hujan,4
+OK00538,2025-10-11,Sab,16,Food,Malioboro,3.6,30,15,18000,0,E-Wallet,Hujan,3
+OK00539,2025-10-11,Sab,16,Ride,Kampus UGM,5.8,23,7,24000,0,E-Wallet,Hujan,4
+OK00540,2025-10-11,Sab,16,Ride,Kampus UGM,7.3,26,8,29000,0,E-Wallet,Hujan,4
+OK00541,2025-10-11,Sab,16,Ride,Jalan Kaliurang,5.4,24,10,23000,0,E-Wallet,Hujan,3
+OK00542,2025-10-11,Sab,17,Food,Kampus UGM,3.5,31,14,20000,0,E-Wallet,Hujan,3
+OK00543,2025-10-11,Sab,17,Food,Jalan Kaliurang,4.9,35,9,26000,0,Tunai,Hujan,4
+OK00544,2025-10-11,Sab,17,Ride,Malioboro,4.5,22,8,23000,0,E-Wallet,Hujan,4
+OK00545,2025-10-11,Sab,18,Food,Kampus UGM,9.5,52,8,44500,0,Tunai,Hujan,5
+OK00546,2025-10-11,Sab,18,Ride,Jalan Kaliurang,13.3,60,8,55500,0,Tunai,Hujan,4
+OK00547,2025-10-11,Sab,18,Ride,Bandara YIA,39.9,166,9,155000,0,Tunai,Hujan,4
+OK00548,2025-10-11,Sab,19,Food,Malioboro,8.6,53,11,40500,0,E-Wallet,Hujan,4
+OK00549,2025-10-11,Sab,19,Ride,Kampus UGM,5.8,26,10,27500,0,Tunai,Hujan,4
+OK00550,2025-10-11,Sab,19,Ride,Kampus UGM,9.1,38,13,40000,0,Tunai,Hujan,3
+OK00551,2025-10-11,Sab,19,Food,Kampus UGM,3.4,31,11,19500,0,E-Wallet,Hujan,4
+OK00552,2025-10-11,Sab,19,Food,Malioboro,5.8,40,9,29500,0,Tunai,Hujan,4
+OK00553,2025-10-11,Sab,19,Food,Bandara YIA,4.8,34,10,25500,0,E-Wallet,Hujan,4
+OK00554,2025-10-11,Sab,20,Food,Jalan Kaliurang,2.0,20,7,13000,0,Tunai,Hujan,4
+OK00555,2025-10-11,Sab,20,Food,Kampus UGM,2.3,23,7,13500,0,E-Wallet,Hujan,4
+OK00556,2025-10-11,Sab,20,Ride,Malioboro,15.3,52,6,55000,0,E-Wallet,Hujan,4
+OK00557,2025-10-11,Sab,20,Send,Jalan Kaliurang,3.6,18,7,18500,0,E-Wallet,Hujan,4
+OK00558,2025-10-11,Sab,21,Ride,Jalan Kaliurang,6.6,19,10,20500,0,Tunai,Cerah,5
+OK00559,2025-10-11,Sab,21,Ride,Jalan Kaliurang,3.3,12,5,12000,0,E-Wallet,Cerah,5
+OK00560,2025-10-11,Sab,21,Food,Jalan Kaliurang,2.2,21,12,13000,0,E-Wallet,Hujan,4
+OK00561,2025-10-11,Sab,21,Food,Malioboro,6.3,32,5,21000,0,E-Wallet,Cerah,5
+OK00562,2025-10-11,Sab,21,Ride,Jalan Kaliurang,6.1,25,5,19000,0,Tunai,Cerah,5
+OK00563,2025-10-11,Sab,22,Ride,Jalan Kaliurang,3.1,10,3,12000,0,E-Wallet,Cerah,5
+OK00564,2025-10-11,Sab,22,Food,Jalan Kaliurang,5.1,29,5,18000,3000,E-Wallet,Cerah,5
+OK00565,2025-10-11,Sab,22,Ride,Malioboro,6.0,20,8,24500,0,Tunai,Hujan,4
+OK00566,2025-10-11,Sab,22,Ride,Kotagede,5.3,19,3,17000,0,Tunai,Cerah,5
+OK00567,2025-10-11,Sab,22,Food,Jalan Kaliurang,2.7,22,8,14500,0,Tunai,Hujan,4
+OK00568,2025-10-11,Sab,22,Food,Jalan Kaliurang,1.5,20,4,10000,0,Tunai,Cerah,5
+OK00569,2025-10-11,Sab,23,Ride,Kampus UGM,11.9,41,8,44000,0,Tunai,Hujan,4
+OK00570,2025-10-12,Min,6,Food,Kotagede,7.7,37,5,25000,0,E-Wallet,Cerah,5
+OK00571,2025-10-12,Min,7,Ride,Malioboro,5.7,25,7,21000,0,E-Wallet,Cerah,5
+OK00572,2025-10-12,Min,7,Food,Jalan Kaliurang,4.5,34,9,18500,0,E-Wallet,Cerah,4
+OK00573,2025-10-12,Min,8,Food,Malioboro,5.2,32,6,20500,5000,E-Wallet,Cerah,5
+OK00574,2025-10-12,Min,8,Ride,Jalan Kaliurang,6.2,21,7,22500,2000,E-Wallet,Cerah,5
+OK00575,2025-10-12,Min,8,Ride,Malioboro,2.3,7,4,11500,0,E-Wallet,Cerah,5
+OK00576,2025-10-12,Min,8,Ride,Kampus UGM,3.6,14,6,15000,0,Tunai,Cerah,4
+OK00577,2025-10-12,Min,8,Food,Kampus UGM,1.1,19,8,11500,0,Tunai,Cerah,5
+OK00578,2025-10-12,Min,8,Ride,Jalan Kaliurang,1.7,10,6,11500,0,Tunai,Cerah,5
+OK00579,2025-10-12,Min,9,Ride,Malioboro,4.6,18,3,15500,0,E-Wallet,Cerah,5
+OK00580,2025-10-12,Min,9,Ride,Kampus UGM,3.9,17,3,14000,0,E-Wallet,Cerah,4
+OK00581,2025-10-12,Min,9,Send,Jalan Kaliurang,4.1,17,7,15500,2000,E-Wallet,Cerah,5
+OK00582,2025-10-12,Min,9,Food,Malioboro,2.2,19,2,10000,0,Tunai,Cerah,5
+OK00583,2025-10-12,Min,10,Ride,Kampus UGM,2.5,13,5,10000,0,E-Wallet,Cerah,5
+OK00584,2025-10-12,Min,11,Send,Jalan Kaliurang,8.8,29,6,28500,0,E-Wallet,Cerah,4
+OK00585,2025-10-12,Min,11,Food,Jalan Kaliurang,2.1,17,5,10000,0,Tunai,Cerah,5
+OK00586,2025-10-12,Min,11,Send,Kampus UGM,5.9,18,2,20500,0,Tunai,Cerah,5
+OK00587,2025-10-12,Min,11,Send,Bandara YIA,9.3,26,5,30000,0,E-Wallet,Cerah,5
+OK00588,2025-10-12,Min,11,Food,Jalan Kaliurang,3.0,23,2,12000,0,Tunai,Cerah,5
+OK00589,2025-10-12,Min,12,Ride,Jalan Kaliurang,10.4,41,9,34500,0,E-Wallet,Cerah,4
+OK00590,2025-10-12,Min,12,Food,Kampus UGM,3.9,29,16,16500,0,Tunai,Cerah,3
+OK00591,2025-10-12,Min,12,Food,Bandara YIA,3.3,27,7,15000,0,E-Wallet,Cerah,3
+OK00592,2025-10-12,Min,12,Food,Kampus UGM,6.9,45,6,26000,0,E-Wallet,Cerah,4
+OK00593,2025-10-12,Min,13,Food,Kampus UGM,4.6,28,9,16500,0,E-Wallet,Cerah,5
+OK00594,2025-10-12,Min,13,Food,Kampus UGM,2.5,22,5,11000,0,E-Wallet,Cerah,5
+OK00595,2025-10-12,Min,13,Food,Malioboro,1.5,19,2,10000,0,E-Wallet,Cerah,5
+OK00596,2025-10-12,Min,13,Food,Bandara YIA,5.2,27,4,18000,0,E-Wallet,Cerah,4
+OK00597,2025-10-12,Min,13,Food,Kotagede,1.1,19,6,10000,0,E-Wallet,Cerah,5
+OK00598,2025-10-12,Min,13,Ride,Kampus UGM,10.2,30,1,29500,0,Tunai,Cerah,5
+OK00599,2025-10-12,Min,13,Food,Kotagede,2.7,19,6,11500,2000,Tunai,Cerah,5
+OK00600,2025-10-12,Min,14,Food,Kampus UGM,2.3,21,6,10000,0,E-Wallet,Cerah,5
+OK00601,2025-10-12,Min,14,Food,Kampus UGM,1.0,17,3,10000,0,Tunai,Cerah,5
+OK00602,2025-10-12,Min,14,Food,Malioboro,1.5,19,5,10000,3000,Tunai,Cerah,5
+OK00603,2025-10-12,Min,14,Food,Kampus UGM,4.7,27,7,16500,0,Tunai,Cerah,5
+OK00604,2025-10-12,Min,15,Food,Malioboro,3.4,27,10,13000,0,Tunai,Cerah,5
+OK00605,2025-10-12,Min,15,Food,Malioboro,3.6,25,2,13500,0,Tunai,Cerah,5
+OK00606,2025-10-12,Min,16,Food,Jalan Kaliurang,11.0,46,5,33500,0,E-Wallet,Cerah,4
+OK00607,2025-10-12,Min,16,Food,Malioboro,6.3,32,7,21000,0,E-Wallet,Cerah,4
+OK00608,2025-10-12,Min,17,Ride,Malioboro,6.7,24,7,24000,3000,E-Wallet,Cerah,5
+OK00609,2025-10-12,Min,17,Send,Kotagede,3.5,14,5,16000,0,E-Wallet,Cerah,5
+OK00610,2025-10-12,Min,17,Ride,Jalan Kaliurang,4.2,14,7,16500,3000,E-Wallet,Cerah,5
+OK00611,2025-10-12,Min,17,Ride,Malioboro,9.1,36,6,31000,0,E-Wallet,Cerah,4
+OK00612,2025-10-12,Min,18,Ride,Kampus UGM,3.6,16,5,15000,0,Tunai,Cerah,5
+OK00613,2025-10-12,Min,18,Ride,Jalan Kaliurang,6.7,25,11,24000,0,E-Wallet,Cerah,4
+OK00614,2025-10-12,Min,18,Ride,Jalan Kaliurang,5.4,21,4,20000,5000,E-Wallet,Cerah,5
+OK00615,2025-10-12,Min,18,Food,Kampus UGM,4.8,32,5,19500,0,E-Wallet,Cerah,5
+OK00616,2025-10-12,Min,18,Food,Malioboro,3.5,30,5,15500,0,Tunai,Cerah,5
+OK00617,2025-10-12,Min,18,Food,Kampus UGM,1.8,21,7,11500,0,Tunai,Cerah,4
+OK00618,2025-10-12,Min,18,Ride,Jalan Kaliurang,4.8,20,4,18500,0,E-Wallet,Cerah,5
+OK00619,2025-10-12,Min,18,Ride,Kampus UGM,2.9,11,4,13000,5000,E-Wallet,Cerah,5
+OK00620,2025-10-12,Min,18,Food,Malioboro,2.3,23,4,11500,0,Tunai,Cerah,5
+OK00621,2025-10-12,Min,18,Ride,Jalan Kaliurang,3.3,12,6,14000,5000,E-Wallet,Cerah,5
+OK00622,2025-10-12,Min,19,Food,Kotagede,2.5,27,5,12500,0,E-Wallet,Cerah,5
+OK00623,2025-10-12,Min,19,Ride,Jalan Kaliurang,1.2,9,6,11500,5000,Tunai,Cerah,5
+OK00624,2025-10-12,Min,19,Ride,Malioboro,5.6,18,14,20500,0,E-Wallet,Cerah,4
+OK00625,2025-10-12,Min,19,Ride,Kotagede,2.8,10,7,12500,0,E-Wallet,Cerah,4
+OK00626,2025-10-12,Min,19,Food,Kotagede,8.6,47,8,31500,0,Tunai,Cerah,5
+OK00627,2025-10-12,Min,19,Food,Kotagede,5.3,33,9,21000,0,E-Wallet,Cerah,4
+OK00628,2025-10-12,Min,19,Ride,Kampus UGM,8.2,32,6,28000,0,E-Wallet,Cerah,4
+OK00629,2025-10-12,Min,19,Ride,Malioboro,1.7,8,11,11500,0,E-Wallet,Cerah,3
+OK00630,2025-10-12,Min,19,Send,Bandara YIA,7.3,28,10,28000,0,Tunai,Cerah,4
+OK00631,2025-10-12,Min,20,Ride,Kampus UGM,4.1,14,4,14000,0,E-Wallet,Cerah,5
+OK00632,2025-10-12,Min,20,Food,Malioboro,2.2,22,13,10000,0,E-Wallet,Cerah,4
+OK00633,2025-10-12,Min,20,Ride,Kampus UGM,6.7,21,5,21000,2000,E-Wallet,Cerah,5
+OK00634,2025-10-12,Min,20,Ride,Kampus UGM,1.4,11,5,10000,0,E-Wallet,Cerah,5
+OK00635,2025-10-12,Min,20,Food,Malioboro,1.2,17,2,10000,0,Tunai,Cerah,5
+OK00636,2025-10-12,Min,20,Ride,Malioboro,10.8,32,4,31000,0,Tunai,Cerah,4
+OK00637,2025-10-12,Min,20,Ride,Jalan Kaliurang,8.2,23,2,24500,0,Tunai,Cerah,5
+OK00638,2025-10-12,Min,21,Food,Jalan Kaliurang,4.0,24,5,15000,2000,Tunai,Cerah,5
+OK00639,2025-10-12,Min,21,Ride,Kampus UGM,4.4,14,4,15000,0,E-Wallet,Cerah,5
+OK00640,2025-10-12,Min,21,Food,Kotagede,3.1,24,3,12500,0,E-Wallet,Cerah,5
+OK00641,2025-10-12,Min,21,Food,Kotagede,8.0,39,10,25500,0,Tunai,Cerah,4
+OK00642,2025-10-12,Min,21,Food,Jalan Kaliurang,7.8,33,3,25000,0,E-Wallet,Cerah,5
+OK00643,2025-10-12,Min,22,Ride,Kampus UGM,4.5,17,5,15000,10000,Tunai,Cerah,5
+OK00644,2025-10-12,Min,22,Food,Kampus UGM,4.3,28,10,15500,2000,E-Wallet,Cerah,5
+OK00645,2025-10-12,Min,22,Food,Kampus UGM,1.6,20,8,10000,0,Tunai,Cerah,5
+OK00646,2025-10-12,Min,22,Food,Kampus UGM,5.5,27,7,19000,0,E-Wallet,Cerah,4
+OK00647,2025-10-12,Min,23,Send,Kampus UGM,3.1,10,2,12500,0,Tunai,Cerah,5
+OK00648,2025-10-12,Min,23,Ride,Kampus UGM,11.6,33,4,33000,0,Tunai,Cerah,5
+OK00649,2025-10-12,Min,23,Ride,Malioboro,12.2,36,2,34500,3000,Tunai,Cerah,5
+OK00650,2025-10-13,Sen,6,Ride,Kampus UGM,20.6,54,1,55500,2000,E-Wallet,Cerah,5
+OK00651,2025-10-13,Sen,7,Ride,Jalan Kaliurang,3.9,19,9,16000,0,E-Wallet,Cerah,4
+OK00652,2025-10-13,Sen,7,Ride,Malioboro,9.8,33,8,33000,2000,E-Wallet,Cerah,5
+OK00653,2025-10-13,Sen,8,Ride,Kampus UGM,3.0,15,5,13000,0,E-Wallet,Cerah,4
+OK00654,2025-10-13,Sen,8,Food,Jalan Kaliurang,2.7,24,7,13000,0,E-Wallet,Cerah,4
+OK00655,2025-10-13,Sen,8,Ride,Kampus UGM,5.1,21,5,19500,0,E-Wallet,Cerah,5
+OK00656,2025-10-13,Sen,9,Food,Kampus UGM,2.6,24,3,11000,0,E-Wallet,Cerah,5
+OK00657,2025-10-13,Sen,9,Send,Jalan Kaliurang,8.3,25,2,27000,0,Tunai,Cerah,5
+OK00658,2025-10-13,Sen,9,Food,Malioboro,3.6,24,6,13500,0,Tunai,Cerah,5
+OK00659,2025-10-13,Sen,10,Send,Kampus UGM,10.9,35,12,34500,0,E-Wallet,Cerah,4
+OK00660,2025-10-13,Sen,10,Ride,Kampus UGM,4.3,17,4,15000,0,E-Wallet,Cerah,5
+OK00661,2025-10-13,Sen,11,Food,Jalan Kaliurang,1.9,22,3,10000,0,E-Wallet,Cerah,4
+OK00662,2025-10-13,Sen,11,Ride,Kampus UGM,6.9,23,5,21000,0,Tunai,Cerah,5
+OK00663,2025-10-13,Sen,12,Ride,Jalan Kaliurang,2.2,12,7,11500,2000,E-Wallet,Cerah,5
+OK00664,2025-10-13,Sen,13,Food,Kampus UGM,8.5,42,12,27000,0,E-Wallet,Cerah,3
+OK00665,2025-10-13,Sen,14,Food,Malioboro,2.5,20,7,11000,0,Tunai,Cerah,5
+OK00666,2025-10-13,Sen,14,Send,Jalan Kaliurang,18.3,51,8,55000,2000,E-Wallet,Cerah,5
+OK00667,2025-10-13,Sen,15,Ride,Jalan Kaliurang,9.3,25,2,27000,2000,Tunai,Cerah,5
+OK00668,2025-10-13,Sen,15,Send,Malioboro,3.8,11,4,14500,0,Tunai,Cerah,4
+OK00669,2025-10-13,Sen,15,Ride,Kampus UGM,4.3,11,6,15000,2000,E-Wallet,Cerah,5
+OK00670,2025-10-13,Sen,16,Send,Jalan Kaliurang,6.4,22,5,22000,0,E-Wallet,Cerah,5
+OK00671,2025-10-13,Sen,16,Ride,Jalan Kaliurang,10.0,32,7,29000,2000,E-Wallet,Cerah,5
+OK00672,2025-10-13,Sen,16,Ride,Kotagede,7.5,27,7,23000,3000,E-Wallet,Cerah,5
+OK00673,2025-10-13,Sen,16,Food,Kotagede,7.4,32,9,24000,0,E-Wallet,Cerah,4
+OK00674,2025-10-13,Sen,16,Food,Jalan Kaliurang,1.4,17,2,10000,0,E-Wallet,Cerah,5
+OK00675,2025-10-13,Sen,17,Ride,Kotagede,5.6,26,7,20500,0,Tunai,Cerah,5
+OK00676,2025-10-13,Sen,17,Send,Kampus UGM,7.4,25,6,28500,2000,E-Wallet,Cerah,5
+OK00677,2025-10-13,Sen,17,Ride,Kampus UGM,0.9,8,7,11500,0,Tunai,Cerah,5
+OK00678,2025-10-13,Sen,18,Food,Kampus UGM,2.4,24,6,12000,0,Tunai,Cerah,5
+OK00679,2025-10-13,Sen,18,Ride,Kampus UGM,1.3,7,8,11500,0,E-Wallet,Cerah,4
+OK00680,2025-10-13,Sen,19,Ride,Malioboro,2.5,14,6,12000,5000,E-Wallet,Cerah,5
+OK00681,2025-10-13,Sen,19,Food,Kampus UGM,6.4,35,5,24500,0,E-Wallet,Cerah,4
+OK00682,2025-10-13,Sen,20,Food,Malioboro,2.2,19,5,10000,0,E-Wallet,Cerah,4
+OK00683,2025-10-13,Sen,20,Ride,Kotagede,6.8,17,7,21000,0,Tunai,Cerah,5
+OK00684,2025-10-13,Sen,22,Send,Bandara YIA,10.8,30,3,34000,3000,E-Wallet,Cerah,5
+OK00685,2025-10-13,Sen,22,Ride,Malioboro,6.5,21,3,20000,0,E-Wallet,Cerah,5
+OK00686,2025-10-13,Sen,23,Ride,Kotagede,1.3,6,2,10000,0,E-Wallet,Cerah,4
+OK00687,2025-10-14,Sel,6,Food,Malioboro,4.1,28,2,15000,0,E-Wallet,Cerah,5
+OK00688,2025-10-14,Sel,6,Food,Jalan Kaliurang,2.7,21,3,11500,5000,E-Wallet,Cerah,5
+OK00689,2025-10-14,Sel,7,Ride,Kampus UGM,12.1,42,8,39500,0,Tunai,Cerah,4
+OK00690,2025-10-14,Sel,7,Food,Jalan Kaliurang,3.4,27,4,15000,3000,Tunai,Cerah,5
+OK00691,2025-10-14,Sel,7,Food,Kampus UGM,2.4,23,12,12000,0,Tunai,Cerah,4
+OK00692,2025-10-14,Sel,7,Food,Jalan Kaliurang,2.6,24,8,12500,0,E-Wallet,Cerah,4
+OK00693,2025-10-14,Sel,7,Food,Malioboro,3.6,29,6,16000,0,Tunai,Cerah,5
+OK00694,2025-10-14,Sel,8,Food,Kampus UGM,2.1,22,4,11500,0,E-Wallet,Cerah,5
+OK00695,2025-10-14,Sel,8,Ride,Jalan Kaliurang,11.5,42,4,37500,0,Tunai,Cerah,5
+OK00696,2025-10-14,Sel,8,Ride,Kampus UGM,4.1,18,10,16500,0,E-Wallet,Cerah,4
+OK00697,2025-10-14,Sel,9,Ride,Kotagede,9.7,25,5,28000,0,Tunai,Cerah,5
+OK00698,2025-10-14,Sel,9,Food,Malioboro,2.4,22,3,10500,0,E-Wallet,Cerah,5
+OK00699,2025-10-14,Sel,9,Ride,Kotagede,9.1,27,8,27000,5000,E-Wallet,Cerah,5
+OK00700,2025-10-14,Sel,9,Ride,Kotagede,4.5,17,3,15000,0,Tunai,Cerah,5
+OK00701,2025-10-14,Sel,9,Ride,Kotagede,3.0,8,8,11500,0,Tunai,Cerah,4
+OK00702,2025-10-14,Sel,10,Ride,Jalan Kaliurang,2.9,9,1,11000,0,E-Wallet,Cerah,5
+OK00703,2025-10-14,Sel,10,Send,Malioboro,3.4,15,5,13500,0,E-Wallet,Cerah,5
+OK00704,2025-10-14,Sel,10,Ride,Jalan Kaliurang,1.9,8,7,10000,0,E-Wallet,Cerah,5
+OK00705,2025-10-14,Sel,11,Send,Jalan Kaliurang,7.1,27,4,24000,0,Tunai,Cerah,5
+OK00706,2025-10-14,Sel,11,Send,Kampus UGM,3.1,11,7,12500,0,E-Wallet,Cerah,5
+OK00707,2025-10-14,Sel,12,Food,Kampus UGM,1.9,25,10,11500,0,E-Wallet,Cerah,4
+OK00708,2025-10-14,Sel,12,Food,Jalan Kaliurang,4.5,32,9,18500,0,E-Wallet,Cerah,5
+OK00709,2025-10-14,Sel,12,Send,Kotagede,5.8,20,9,23500,0,Tunai,Cerah,4
+OK00710,2025-10-14,Sel,12,Food,Malioboro,2.6,26,7,12500,0,Tunai,Cerah,5
+OK00711,2025-10-14,Sel,12,Send,Jalan Kaliurang,13.9,47,6,49500,0,Tunai,Cerah,4
+OK00712,2025-10-14,Sel,12,Send,Malioboro,2.5,10,10,12500,0,Tunai,Cerah,4
+OK00713,2025-10-14,Sel,14,Ride,Malioboro,4.3,14,11,15000,0,Tunai,Cerah,4
+OK00714,2025-10-14,Sel,15,Food,Malioboro,4.3,24,6,15500,0,E-Wallet,Cerah,5
+OK00715,2025-10-14,Sel,15,Ride,Kampus UGM,8.0,28,3,24000,0,E-Wallet,Cerah,5
+OK00716,2025-10-14,Sel,17,Ride,Malioboro,4.7,19,5,18000,0,E-Wallet,Cerah,5
+OK00717,2025-10-14,Sel,17,Send,Malioboro,3.4,15,10,15500,0,Tunai,Cerah,4
+OK00718,2025-10-14,Sel,18,Ride,Malioboro,5.7,23,8,21000,0,E-Wallet,Cerah,5
+OK00719,2025-10-14,Sel,18,Food,Bandara YIA,11.7,52,10,41000,0,E-Wallet,Cerah,4
+OK00720,2025-10-14,Sel,19,Food,Kampus UGM,4.4,27,9,18500,0,Tunai,Cerah,5
+OK00721,2025-10-14,Sel,19,Ride,Jalan Kaliurang,5.5,19,9,20500,0,E-Wallet,Cerah,4
+OK00722,2025-10-14,Sel,19,Ride,Jalan Kaliurang,7.5,29,3,26000,0,E-Wallet,Cerah,4
+OK00723,2025-10-14,Sel,19,Food,Kampus UGM,2.1,23,9,11500,0,Tunai,Cerah,5
+OK00724,2025-10-14,Sel,19,Ride,Jalan Kaliurang,5.1,20,5,19500,0,E-Wallet,Cerah,5
+OK00725,2025-10-14,Sel,19,Food,Kampus UGM,1.6,23,7,11500,5000,E-Wallet,Cerah,5
+OK00726,2025-10-14,Sel,20,Food,Kotagede,5.5,30,2,19000,0,Tunai,Cerah,5
+OK00727,2025-10-14,Sel,20,Ride,Jalan Kaliurang,5.9,21,2,19000,0,E-Wallet,Cerah,4
+OK00728,2025-10-14,Sel,21,Food,Malioboro,5.6,31,3,19000,0,E-Wallet,Cerah,5
+OK00729,2025-10-14,Sel,21,Food,Malioboro,3.1,27,2,12500,3000,E-Wallet,Cerah,5
+OK00730,2025-10-14,Sel,21,Ride,Kampus UGM,1.8,12,3,10000,0,Tunai,Cerah,5
+OK00731,2025-10-14,Sel,21,Food,Kampus UGM,6.0,34,4,20000,5000,E-Wallet,Cerah,5
+OK00732,2025-10-14,Sel,22,Food,Malioboro,4.7,25,14,16500,0,E-Wallet,Cerah,3
+OK00733,2025-10-14,Sel,22,Ride,Kampus UGM,1.3,8,4,10000,0,E-Wallet,Cerah,5
+OK00734,2025-10-14,Sel,22,Food,Malioboro,5.3,31,6,18500,0,E-Wallet,Cerah,4
+OK00735,2025-10-15,Rab,7,Ride,Kotagede,4.9,22,9,18500,0,E-Wallet,Cerah,4
+OK00736,2025-10-15,Rab,7,Send,Malioboro,11.9,44,14,43000,0,E-Wallet,Cerah,4
+OK00737,2025-10-15,Rab,7,Ride,Malioboro,1.8,9,13,11500,0,E-Wallet,Cerah,4
+OK00738,2025-10-15,Rab,8,Ride,Kampus UGM,5.3,23,7,20000,0,E-Wallet,Cerah,4
+OK00739,2025-10-15,Rab,8,Send,Kampus UGM,9.7,32,4,36000,2000,E-Wallet,Cerah,5
+OK00740,2025-10-15,Rab,8,Ride,Malioboro,5.9,21,14,21500,0,E-Wallet,Cerah,4
+OK00741,2025-10-15,Rab,9,Ride,Malioboro,13.4,38,5,37500,2000,E-Wallet,Cerah,5
+OK00742,2025-10-15,Rab,9,Ride,Malioboro,2.7,15,2,11000,2000,E-Wallet,Cerah,5
+OK00743,2025-10-15,Rab,9,Ride,Malioboro,3.4,11,4,12500,0,Tunai,Cerah,5
+OK00744,2025-10-15,Rab,9,Ride,Jalan Kaliurang,6.0,20,3,19000,5000,E-Wallet,Cerah,5
+OK00745,2025-10-15,Rab,9,Ride,Kampus UGM,3.8,15,10,13500,5000,E-Wallet,Cerah,5
+OK00746,2025-10-15,Rab,9,Food,Kotagede,1.3,19,6,10000,5000,E-Wallet,Cerah,5
+OK00747,2025-10-15,Rab,9,Send,Kampus UGM,11.7,33,7,37000,0,E-Wallet,Cerah,4
+OK00748,2025-10-15,Rab,10,Food,Jalan Kaliurang,6.1,31,5,20500,2000,E-Wallet,Cerah,5
+OK00749,2025-10-15,Rab,10,Ride,Malioboro,9.2,31,10,27000,0,Tunai,Cerah,4
+OK00750,2025-10-15,Rab,10,Send,Kotagede,6.3,21,3,21500,0,E-Wallet,Cerah,4
+OK00751,2025-10-15,Rab,10,Ride,Kampus UGM,2.8,12,3,11000,0,E-Wallet,Cerah,5
+OK00752,2025-10-15,Rab,11,Send,Kotagede,2.5,10,2,11000,5000,Tunai,Cerah,5
+OK00753,2025-10-15,Rab,11,Ride,Kotagede,5.7,21,3,18000,5000,E-Wallet,Cerah,5
+OK00754,2025-10-15,Rab,11,Ride,Kampus UGM,2.7,11,10,11000,0,E-Wallet,Cerah,5
+OK00755,2025-10-15,Rab,12,Ride,Bandara YIA,35.5,121,7,106500,0,Tunai,Cerah,4
+OK00756,2025-10-15,Rab,12,Ride,Malioboro,1.5,12,6,11500,0,Tunai,Cerah,4
+OK00757,2025-10-15,Rab,12,Send,Kampus UGM,15.2,51,10,53500,10000,Tunai,Cerah,5
+OK00758,2025-10-15,Rab,12,Food,Malioboro,2.6,23,8,12500,2000,E-Wallet,Cerah,5
+OK00759,2025-10-15,Rab,12,Food,Kampus UGM,1.2,19,7,11500,0,E-Wallet,Cerah,5
+OK00760,2025-10-15,Rab,14,Send,Bandara YIA,7.3,22,4,24500,0,Tunai,Cerah,5
+OK00761,2025-10-15,Rab,14,Ride,Jalan Kaliurang,5.4,16,1,17500,0,E-Wallet,Cerah,5
+OK00762,2025-10-15,Rab,15,Send,Malioboro,2.9,14,3,12000,0,E-Wallet,Cerah,5
+OK00763,2025-10-15,Rab,15,Ride,Kotagede,5.9,19,9,19000,2000,E-Wallet,Cerah,5
+OK00764,2025-10-15,Rab,15,Ride,Malioboro,9.1,26,10,27000,0,Tunai,Cerah,4
+OK00765,2025-10-15,Rab,16,Ride,Kampus UGM,7.2,22,12,22000,0,E-Wallet,Cerah,4
+OK00766,2025-10-15,Rab,17,Ride,Kampus UGM,3.1,16,4,13500,0,Tunai,Cerah,5
+OK00767,2025-10-15,Rab,17,Send,Malioboro,8.4,26,5,31500,0,E-Wallet,Cerah,5
+OK00768,2025-10-15,Rab,18,Ride,Kampus UGM,7.8,27,7,27000,0,E-Wallet,Cerah,4
+OK00769,2025-10-15,Rab,18,Ride,Malioboro,6.4,23,6,23000,0,E-Wallet,Cerah,4
+OK00770,2025-10-15,Rab,19,Ride,Kampus UGM,6.8,29,9,24000,0,E-Wallet,Cerah,5
+OK00771,2025-10-15,Rab,19,Food,Malioboro,7.3,34,5,27500,0,Tunai,Cerah,5
+OK00772,2025-10-15,Rab,19,Ride,Malioboro,4.2,20,8,16500,0,E-Wallet,Cerah,5
+OK00773,2025-10-15,Rab,19,Ride,Kampus UGM,10.5,39,5,35000,0,Tunai,Cerah,5
+OK00774,2025-10-15,Rab,20,Food,Kotagede,4.6,32,1,16500,0,Tunai,Cerah,5
+OK00775,2025-10-15,Rab,20,Food,Malioboro,6.5,34,3,21500,0,E-Wallet,Cerah,5
+OK00776,2025-10-15,Rab,20,Ride,Jalan Kaliurang,8.9,25,4,26000,0,E-Wallet,Cerah,5
+OK00777,2025-10-15,Rab,20,Ride,Jalan Kaliurang,12.2,39,4,34500,0,E-Wallet,Cerah,5
+OK00778,2025-10-15,Rab,20,Food,Malioboro,3.6,22,6,13500,0,E-Wallet,Cerah,5
+OK00779,2025-10-15,Rab,20,Ride,Jalan Kaliurang,2.4,9,2,10000,3000,E-Wallet,Cerah,5
+OK00780,2025-10-15,Rab,23,Ride,Malioboro,3.5,14,3,13000,0,E-Wallet,Cerah,5
+OK00781,2025-10-16,Kam,6,Food,Kampus UGM,3.3,26,17,17000,0,E-Wallet,Hujan,3
+OK00782,2025-10-16,Kam,6,Food,Kampus UGM,2.4,20,7,10500,5000,E-Wallet,Cerah,5
+OK00783,2025-10-16,Kam,8,Ride,Malioboro,3.2,14,5,14000,0,E-Wallet,Cerah,5
+OK00784,2025-10-16,Kam,8,Send,Jalan Kaliurang,6.1,27,15,31500,0,E-Wallet,Hujan,3
+OK00785,2025-10-16,Kam,8,Ride,Jalan Kaliurang,6.3,23,4,22500,0,E-Wallet,Cerah,5
+OK00786,2025-10-16,Kam,9,Ride,Kotagede,7.4,26,9,22500,0,E-Wallet,Cerah,4
+OK00787,2025-10-16,Kam,9,Ride,Malioboro,5.0,21,8,21500,0,E-Wallet,Hujan,4
+OK00788,2025-10-16,Kam,9,Ride,Jalan Kaliurang,3.0,10,3,11500,0,E-Wallet,Cerah,4
+OK00789,2025-10-16,Kam,9,Ride,Kampus UGM,5.1,19,7,17000,2000,E-Wallet,Cerah,5
+OK00790,2025-10-16,Kam,9,Ride,Kampus UGM,3.4,14,3,12500,0,Tunai,Cerah,5
+OK00791,2025-10-16,Kam,9,Send,Malioboro,7.4,27,6,24500,0,E-Wallet,Cerah,5
+OK00792,2025-10-16,Kam,9,Ride,Malioboro,5.2,21,7,22000,0,E-Wallet,Hujan,5
+OK00793,2025-10-16,Kam,9,Ride,Kampus UGM,4.9,20,10,21000,0,E-Wallet,Hujan,3
+OK00794,2025-10-16,Kam,11,Food,Kampus UGM,6.2,34,9,20500,0,Tunai,Cerah,4
+OK00795,2025-10-16,Kam,11,Ride,Kampus UGM,5.2,19,17,22000,0,Tunai,Hujan,4
+OK00796,2025-10-16,Kam,11,Food,Kampus UGM,3.9,25,7,14500,0,Tunai,Cerah,5
+OK00797,2025-10-16,Kam,12,Send,Bandara YIA,10.6,46,10,50500,0,Tunai,Hujan,4
+OK00798,2025-10-16,Kam,12,Send,Kampus UGM,3.6,13,6,16000,0,E-Wallet,Cerah,5
+OK00799,2025-10-16,Kam,12,Send,Malioboro,4.8,20,4,20000,0,Tunai,Cerah,5
+OK00800,2025-10-16,Kam,13,Food,Jalan Kaliurang,3.0,24,6,12000,0,Tunai,Cerah,5
+OK00801,2025-10-16,Kam,14,Ride,Jalan Kaliurang,1.2,7,7,13000,0,Tunai,Hujan,4
+OK00802,2025-10-16,Kam,14,Send,Kampus UGM,8.9,31,9,37500,0,Tunai,Hujan,3
+OK00803,2025-10-16,Kam,14,Send,Kotagede,2.7,15,9,15000,0,E-Wallet,Hujan,4
+OK00804,2025-10-16,Kam,15,Food,Malioboro,3.3,29,7,17000,0,E-Wallet,Hujan,3
+OK00805,2025-10-16,Kam,15,Ride,Malioboro,3.7,14,13,17000,0,E-Wallet,Hujan,4
+OK00806,2025-10-16,Kam,16,Send,Kampus UGM,3.6,15,6,18500,2000,E-Wallet,Hujan,5
+OK00807,2025-10-16,Kam,17,Food,Kampus UGM,7.6,43,15,36500,0,E-Wallet,Hujan,3
+OK00808,2025-10-16,Kam,17,Ride,Bandara YIA,36.4,149,16,142000,0,Tunai,Hujan,3
+OK00809,2025-10-16,Kam,18,Food,Jalan Kaliurang,4.2,32,12,23000,0,E-Wallet,Hujan,4
+OK00810,2025-10-16,Kam,18,Food,Kotagede,3.8,31,8,21500,0,Tunai,Hujan,5
+OK00811,2025-10-16,Kam,19,Food,Jalan Kaliurang,2.0,26,11,15000,0,Tunai,Hujan,4
+OK00812,2025-10-16,Kam,19,Food,Jalan Kaliurang,1.5,20,10,15000,0,E-Wallet,Hujan,4
+OK00813,2025-10-16,Kam,19,Ride,Kotagede,5.7,27,24,27500,0,E-Wallet,Hujan,2
+OK00814,2025-10-16,Kam,20,Ride,Kampus UGM,3.1,14,9,15500,0,E-Wallet,Hujan,4
+OK00815,2025-10-16,Kam,20,Ride,Malioboro,2.6,14,6,13500,0,E-Wallet,Hujan,5
+OK00816,2025-10-16,Kam,21,Ride,Kampus UGM,6.8,21,11,21000,0,Tunai,Cerah,4
+OK00817,2025-10-16,Kam,21,Ride,Kampus UGM,9.2,27,4,27000,2000,E-Wallet,Cerah,5
+OK00818,2025-10-16,Kam,22,Ride,Kampus UGM,6.1,23,3,19000,0,Tunai,Cerah,5
+OK00819,2025-10-16,Kam,22,Ride,Kotagede,3.4,15,15,16000,0,Tunai,Hujan,3
+OK00820,2025-10-16,Kam,23,Ride,Jalan Kaliurang,4.3,17,9,19000,0,E-Wallet,Hujan,5
+OK00821,2025-10-17,Jum,6,Ride,Kampus UGM,1.5,8,7,13000,0,E-Wallet,Hujan,4
+OK00822,2025-10-17,Jum,8,Ride,Kampus UGM,4.7,22,12,23500,0,E-Wallet,Hujan,4
+OK00823,2025-10-17,Jum,8,Send,Malioboro,4.3,17,4,18500,5000,E-Wallet,Cerah,5
+OK00824,2025-10-17,Jum,8,Food,Kampus UGM,3.6,27,6,16000,0,E-Wallet,Cerah,4
+OK00825,2025-10-17,Jum,8,Ride,Kampus UGM,5.0,20,5,19000,0,E-Wallet,Cerah,5
+OK00826,2025-10-17,Jum,8,Ride,Kotagede,5.7,25,6,21000,5000,E-Wallet,Cerah,5
+OK00827,2025-10-17,Jum,8,Ride,Kampus UGM,15.2,48,4,48500,0,Tunai,Cerah,5
+OK00828,2025-10-17,Jum,8,Ride,Jalan Kaliurang,7.0,22,5,24500,0,Tunai,Cerah,5
+OK00829,2025-10-17,Jum,8,Ride,Kampus UGM,4.3,19,12,17000,0,Tunai,Cerah,5
+OK00830,2025-10-17,Jum,9,Ride,Kampus UGM,4.4,19,5,15000,5000,E-Wallet,Cerah,5
+OK00831,2025-10-17,Jum,9,Ride,Malioboro,10.1,32,2,29000,0,Tunai,Cerah,5
+OK00832,2025-10-17,Jum,10,Food,Kampus UGM,1.8,17,10,10000,3000,E-Wallet,Cerah,5
+OK00833,2025-10-17,Jum,10,Ride,Malioboro,8.2,29,7,24500,0,Tunai,Cerah,5
+OK00834,2025-10-17,Jum,11,Send,Kampus UGM,7.8,30,16,33500,0,E-Wallet,Hujan,2
+OK00835,2025-10-17,Jum,11,Send,Jalan Kaliurang,3.8,16,13,14500,0,Tunai,Cerah,4
+OK00836,2025-10-17,Jum,11,Send,Malioboro,5.1,17,13,24000,0,E-Wallet,Hujan,4
+OK00837,2025-10-17,Jum,12,Food,Kampus UGM,2.2,20,7,11500,2000,E-Wallet,Cerah,5
+OK00838,2025-10-17,Jum,13,Food,Malioboro,6.8,37,6,29000,0,E-Wallet,Hujan,4
+OK00839,2025-10-17,Jum,13,Ride,Bandara YIA,33.6,93,3,88000,2000,E-Wallet,Cerah,5
+OK00840,2025-10-17,Jum,13,Food,Kampus UGM,5.9,32,3,20000,0,E-Wallet,Cerah,5
+OK00841,2025-10-17,Jum,13,Ride,Jalan Kaliurang,1.1,5,6,13000,0,E-Wallet,Hujan,5
+OK00842,2025-10-17,Jum,14,Ride,Malioboro,7.8,30,12,30500,0,Tunai,Hujan,5
+OK00843,2025-10-17,Jum,14,Ride,Malioboro,7.5,30,7,29500,3000,E-Wallet,Hujan,5
+OK00844,2025-10-17,Jum,15,Send,Malioboro,2.0,11,15,13000,0,E-Wallet,Hujan,3
+OK00845,2025-10-17,Jum,15,Ride,Malioboro,3.1,13,7,15500,0,Tunai,Hujan,4
+OK00846,2025-10-17,Jum,15,Food,Kampus UGM,3.6,29,6,18000,0,E-Wallet,Hujan,4
+OK00847,2025-10-17,Jum,16,Ride,Kotagede,2.0,11,11,13000,0,E-Wallet,Hujan,4
+OK00848,2025-10-17,Jum,16,Send,Malioboro,9.7,36,7,40500,0,E-Wallet,Hujan,5
+OK00849,2025-10-17,Jum,16,Send,Kampus UGM,7.5,29,13,32500,0,Tunai,Hujan,4
+OK00850,2025-10-17,Jum,16,Ride,Malioboro,5.5,20,8,23000,0,E-Wallet,Hujan,4
+OK00851,2025-10-17,Jum,17,Food,Bandara YIA,8.3,48,11,39500,0,Tunai,Hujan,4
+OK00852,2025-10-17,Jum,17,Ride,Kampus UGM,8.0,38,8,36000,0,Tunai,Hujan,4
+OK00853,2025-10-17,Jum,18,Ride,Malioboro,2.0,13,15,15000,0,Tunai,Hujan,2
+OK00854,2025-10-17,Jum,18,Food,Jalan Kaliurang,7.2,46,21,35000,0,E-Wallet,Hujan,3
+OK00855,2025-10-17,Jum,18,Ride,Jalan Kaliurang,2.2,11,15,15000,0,Tunai,Hujan,3
+OK00856,2025-10-17,Jum,18,Ride,Kampus UGM,3.2,16,10,18000,0,Tunai,Hujan,3
+OK00857,2025-10-17,Jum,18,Ride,Kampus UGM,6.6,32,8,30500,0,Tunai,Hujan,5
+OK00858,2025-10-17,Jum,19,Ride,Kampus UGM,7.6,35,15,34500,0,E-Wallet,Hujan,4
+OK00859,2025-10-17,Jum,19,Food,Jalan Kaliurang,3.1,25,10,18500,5000,E-Wallet,Hujan,5
+OK00860,2025-10-17,Jum,20,Ride,Malioboro,4.1,19,10,18500,0,Tunai,Hujan,3
+OK00861,2025-10-17,Jum,20,Ride,Jalan Kaliurang,3.2,16,10,15500,0,Tunai,Hujan,3
+OK00862,2025-10-17,Jum,20,Ride,Malioboro,14.5,53,7,52500,0,E-Wallet,Hujan,4
+OK00863,2025-10-17,Jum,20,Food,Kampus UGM,4.8,30,10,22000,0,E-Wallet,Hujan,4
+OK00864,2025-10-17,Jum,21,Food,Jalan Kaliurang,3.6,25,5,13500,0,E-Wallet,Cerah,5
+OK00865,2025-10-17,Jum,21,Food,Malioboro,3.1,26,6,16000,0,E-Wallet,Hujan,4
+OK00866,2025-10-17,Jum,21,Food,Malioboro,8.8,38,4,28000,3000,E-Wallet,Cerah,5
+OK00867,2025-10-17,Jum,22,Food,Malioboro,4.6,29,4,16500,2000,E-Wallet,Cerah,5
+OK00868,2025-10-17,Jum,22,Ride,Malioboro,11.3,33,3,32000,0,E-Wallet,Cerah,5
+OK00869,2025-10-17,Jum,23,Send,Kampus UGM,6.2,19,5,21500,0,Tunai,Cerah,5
+OK00870,2025-10-18,Sab,6,Ride,Malioboro,4.0,14,9,18000,0,E-Wallet,Hujan,4
+OK00871,2025-10-18,Sab,7,Ride,Kampus UGM,4.0,15,7,16000,0,E-Wallet,Cerah,5
+OK00872,2025-10-18,Sab,7,Ride,Kampus UGM,10.1,40,6,33500,0,E-Wallet,Cerah,4
+OK00873,2025-10-18,Sab,8,Food,Malioboro,1.3,21,11,15000,0,Tunai,Hujan,3
+OK00874,2025-10-18,Sab,9,Ride,Kotagede,3.2,15,6,15500,0,E-Wallet,Hujan,5
+OK00875,2025-10-18,Sab,9,Send,Bandara YIA,11.7,41,6,48000,0,Tunai,Hujan,4
+OK00876,2025-10-18,Sab,9,Ride,Malioboro,1.9,11,3,10000,0,E-Wallet,Cerah,5
+OK00877,2025-10-18,Sab,9,Food,Malioboro,6.3,31,4,21000,0,Tunai,Cerah,5
+OK00878,2025-10-18,Sab,9,Send,Malioboro,2.5,8,5,11000,0,E-Wallet,Cerah,5
+OK00879,2025-10-18,Sab,9,Food,Jalan Kaliurang,5.7,31,9,19500,0,Tunai,Cerah,4
+OK00880,2025-10-18,Sab,9,Ride,Malioboro,9.8,30,5,28500,0,E-Wallet,Cerah,5
+OK00881,2025-10-18,Sab,9,Ride,Bandara YIA,35.8,96,6,93500,0,E-Wallet,Cerah,4
+OK00882,2025-10-18,Sab,9,Send,Kotagede,2.1,12,9,13000,0,Tunai,Hujan,4
+OK00883,2025-10-18,Sab,10,Ride,Malioboro,14.2,44,5,39500,0,Tunai,Cerah,4
+OK00884,2025-10-18,Sab,10,Send,Jalan Kaliurang,6.6,24,7,29000,0,E-Wallet,Hujan,4
+OK00885,2025-10-18,Sab,10,Ride,Jalan Kaliurang,5.6,18,3,18000,0,Tunai,Cerah,5
+OK00886,2025-10-18,Sab,10,Send,Malioboro,5.7,24,10,26000,0,Tunai,Hujan,4
+OK00887,2025-10-18,Sab,10,Ride,Bandara YIA,31.4,86,3,82500,0,E-Wallet,Cerah,5
+OK00888,2025-10-18,Sab,11,Food,Kampus UGM,1.7,22,2,10000,10000,E-Wallet,Cerah,5
+OK00889,2025-10-18,Sab,11,Ride,Jalan Kaliurang,7.4,23,2,22500,3000,E-Wallet,Cerah,5
+OK00890,2025-10-18,Sab,11,Ride,Bandara YIA,35.9,97,6,94000,0,E-Wallet,Cerah,4
+OK00891,2025-10-18,Sab,11,Food,Kampus UGM,3.7,26,11,14000,0,E-Wallet,Cerah,4
+OK00892,2025-10-18,Sab,12,Ride,Kampus UGM,7.3,24,5,25500,0,E-Wallet,Cerah,4
+OK00893,2025-10-18,Sab,12,Send,Jalan Kaliurang,13.7,59,10,63500,0,E-Wallet,Hujan,4
+OK00894,2025-10-18,Sab,12,Food,Kampus UGM,6.6,39,6,25000,0,Tunai,Cerah,5
+OK00895,2025-10-18,Sab,12,Send,Jalan Kaliurang,8.2,31,6,31000,0,Tunai,Cerah,5
+OK00896,2025-10-18,Sab,12,Food,Malioboro,2.4,25,5,12000,0,E-Wallet,Cerah,5
+OK00897,2025-10-18,Sab,12,Food,Bandara YIA,11.2,53,6,39500,0,Tunai,Cerah,5
+OK00898,2025-10-18,Sab,12,Food,Jalan Kaliurang,10.0,51,8,35500,0,Tunai,Cerah,5
+OK00899,2025-10-18,Sab,13,Food,Jalan Kaliurang,13.2,50,4,39500,2000,E-Wallet,Cerah,5
+OK00900,2025-10-18,Sab,13,Food,Kotagede,3.5,23,10,13500,0,E-Wallet,Cerah,5
+OK00901,2025-10-18,Sab,13,Food,Kampus UGM,2.3,23,7,10000,0,E-Wallet,Cerah,5
+OK00902,2025-10-18,Sab,13,Food,Bandara YIA,7.7,37,3,25000,0,E-Wallet,Cerah,5
+OK00903,2025-10-18,Sab,13,Food,Kampus UGM,2.2,23,9,13000,0,Tunai,Hujan,4
+OK00904,2025-10-18,Sab,13,Food,Jalan Kaliurang,1.6,18,3,10000,2000,E-Wallet,Cerah,5
+OK00905,2025-10-18,Sab,13,Ride,Malioboro,6.4,22,12,26000,0,Tunai,Hujan,4
+OK00906,2025-10-18,Sab,13,Food,Jalan Kaliurang,3.6,27,2,13500,0,E-Wallet,Cerah,5
+OK00907,2025-10-18,Sab,15,Food,Kotagede,7.2,39,7,30500,0,Tunai,Hujan,4
+OK00908,2025-10-18,Sab,15,Ride,Kotagede,3.5,16,6,16500,0,Tunai,Hujan,4
+OK00909,2025-10-18,Sab,15,Send,Malioboro,7.7,29,9,33000,0,E-Wallet,Hujan,3
+OK00910,2025-10-18,Sab,16,Send,Kampus UGM,4.6,19,7,22000,0,E-Wallet,Hujan,5
+OK00911,2025-10-18,Sab,16,Send,Malioboro,6.1,23,8,27500,0,E-Wallet,Hujan,4
+OK00912,2025-10-18,Sab,16,Food,Malioboro,2.6,23,11,14500,0,E-Wallet,Hujan,3
+OK00913,2025-10-18,Sab,16,Food,Bandara YIA,6.7,35,8,28500,0,Tunai,Hujan,4
+OK00914,2025-10-18,Sab,16,Ride,Malioboro,2.6,13,6,13500,0,Tunai,Hujan,5
+OK00915,2025-10-18,Sab,17,Ride,Kampus UGM,5.8,29,9,27500,0,Tunai,Hujan,5
+OK00916,2025-10-18,Sab,18,Ride,Kotagede,9.5,41,15,41500,0,E-Wallet,Hujan,3
+OK00917,2025-10-18,Sab,18,Food,Kampus UGM,3.9,31,15,21500,0,Tunai,Hujan,4
+OK00918,2025-10-18,Sab,18,Ride,Kampus UGM,5.3,24,10,26000,0,E-Wallet,Hujan,4
+OK00919,2025-10-18,Sab,18,Food,Kampus UGM,2.5,22,8,16000,0,E-Wallet,Hujan,4
+OK00920,2025-10-18,Sab,19,Send,Malioboro,1.9,11,10,15000,0,E-Wallet,Hujan,5
+OK00921,2025-10-18,Sab,19,Food,Malioboro,2.8,31,14,17500,0,E-Wallet,Hujan,3
+OK00922,2025-10-18,Sab,19,Food,Malioboro,3.4,31,10,19500,0,E-Wallet,Hujan,4
+OK00923,2025-10-18,Sab,19,Food,Kampus UGM,8.2,47,8,39000,0,Tunai,Hujan,4
+OK00924,2025-10-18,Sab,20,Ride,Kampus UGM,4.6,18,8,20000,0,E-Wallet,Hujan,5
+OK00925,2025-10-18,Sab,20,Food,Kampus UGM,2.2,25,6,13000,0,E-Wallet,Hujan,5
+OK00926,2025-10-18,Sab,20,Send,Kotagede,5.7,23,10,26000,0,Tunai,Hujan,4
+OK00927,2025-10-18,Sab,20,Food,Bandara YIA,4.9,30,12,22500,0,E-Wallet,Hujan,3
+OK00928,2025-10-18,Sab,20,Food,Bandara YIA,6.8,37,13,29000,0,Tunai,Hujan,4
+OK00929,2025-10-18,Sab,21,Food,Jalan Kaliurang,2.3,24,4,10000,0,Tunai,Cerah,5
+OK00930,2025-10-18,Sab,21,Food,Malioboro,3.6,27,4,13500,0,Tunai,Cerah,5
+OK00931,2025-10-18,Sab,21,Food,Kampus UGM,3.0,23,3,12000,0,E-Wallet,Cerah,5
+OK00932,2025-10-18,Sab,22,Ride,Kotagede,2.7,10,5,11000,0,E-Wallet,Cerah,5
+OK00933,2025-10-18,Sab,22,Ride,Kotagede,6.4,21,4,20000,0,Tunai,Cerah,5
+OK00934,2025-10-18,Sab,23,Food,Jalan Kaliurang,2.2,21,5,10000,10000,Tunai,Cerah,5
+OK00935,2025-10-18,Sab,23,Ride,Jalan Kaliurang,1.4,9,11,13000,0,E-Wallet,Hujan,4
+OK00936,2025-10-19,Min,7,Ride,Bandara YIA,42.6,140,6,127000,0,E-Wallet,Cerah,5
+OK00937,2025-10-19,Min,7,Ride,Kampus UGM,4.8,15,7,18500,0,Tunai,Cerah,5
+OK00938,2025-10-19,Min,8,Ride,Kampus UGM,9.7,36,7,32500,2000,Tunai,Cerah,5
+OK00939,2025-10-19,Min,8,Food,Malioboro,2.3,21,9,11500,0,E-Wallet,Cerah,4
+OK00940,2025-10-19,Min,9,Send,Jalan Kaliurang,4.2,16,7,16000,0,E-Wallet,Cerah,4
+OK00941,2025-10-19,Min,10,Ride,Kampus UGM,1.4,11,6,10000,0,Tunai,Cerah,4
+OK00942,2025-10-19,Min,10,Ride,Malioboro,6.6,19,6,20500,0,E-Wallet,Cerah,5
+OK00943,2025-10-19,Min,10,Send,Jalan Kaliurang,8.8,31,2,28500,0,E-Wallet,Cerah,5
+OK00944,2025-10-19,Min,11,Ride,Kotagede,3.3,10,7,12000,0,E-Wallet,Cerah,5
+OK00945,2025-10-19,Min,11,Food,Malioboro,4.3,27,6,15500,0,Tunai,Cerah,5
+OK00946,2025-10-19,Min,11,Food,Jalan Kaliurang,7.5,33,7,24000,0,E-Wallet,Cerah,5
+OK00947,2025-10-19,Min,11,Send,Kampus UGM,13.0,36,4,40500,0,E-Wallet,Cerah,5
+OK00948,2025-10-19,Min,11,Food,Malioboro,2.5,23,2,11000,0,Tunai,Cerah,5
+OK00949,2025-10-19,Min,12,Food,Kampus UGM,4.1,33,13,17500,0,Tunai,Cerah,4
+OK00950,2025-10-19,Min,12,Food,Jalan Kaliurang,1.8,20,8,11500,0,E-Wallet,Cerah,4
+OK00951,2025-10-19,Min,12,Ride,Jalan Kaliurang,6.9,26,22,24500,0,E-Wallet,Cerah,2
+OK00952,2025-10-19,Min,12,Food,Kotagede,3.5,27,11,15500,5000,E-Wallet,Cerah,5
+OK00953,2025-10-19,Min,12,Food,Kotagede,3.4,27,5,15000,0,Tunai,Cerah,5
+OK00954,2025-10-19,Min,13,Food,Kampus UGM,3.4,28,2,13000,0,Tunai,Cerah,5
+OK00955,2025-10-19,Min,13,Ride,Kotagede,10.1,30,6,29000,0,Tunai,Cerah,5
+OK00956,2025-10-19,Min,13,Food,Bandara YIA,11.6,49,4,35500,3000,E-Wallet,Cerah,5
+OK00957,2025-10-19,Min,13,Send,Kampus UGM,15.9,48,13,48500,0,Tunai,Cerah,4
+OK00958,2025-10-19,Min,14,Food,Jalan Kaliurang,4.6,28,3,16500,0,E-Wallet,Cerah,5
+OK00959,2025-10-19,Min,14,Send,Kampus UGM,10.6,28,2,33500,2000,Tunai,Cerah,5
+OK00960,2025-10-19,Min,14,Ride,Kotagede,3.5,15,3,13000,0,Tunai,Cerah,4
+OK00961,2025-10-19,Min,14,Food,Jalan Kaliurang,2.5,23,2,11000,0,Tunai,Cerah,5
+OK00962,2025-10-19,Min,15,Ride,Kampus UGM,4.0,16,6,14000,0,Tunai,Cerah,5
+OK00963,2025-10-19,Min,16,Food,Kampus UGM,2.5,23,6,11000,0,Tunai,Cerah,5
+OK00964,2025-10-19,Min,17,Ride,Kotagede,8.8,33,5,30000,0,Tunai,Cerah,5
+OK00965,2025-10-19,Min,17,Ride,Jalan Kaliurang,2.9,13,13,13000,3000,Tunai,Cerah,5
+OK00966,2025-10-19,Min,17,Food,Kampus UGM,9.7,45,7,34500,0,Tunai,Cerah,4
+OK00967,2025-10-19,Min,17,Send,Kampus UGM,6.5,21,8,25500,0,Tunai,Cerah,5
+OK00968,2025-10-19,Min,17,Send,Kampus UGM,3.8,16,6,17000,0,Tunai,Cerah,5
+OK00969,2025-10-19,Min,18,Ride,Kampus UGM,6.0,22,4,22000,0,E-Wallet,Cerah,5
+OK00970,2025-10-19,Min,18,Ride,Jalan Kaliurang,4.6,17,15,18000,0,E-Wallet,Cerah,4
+OK00971,2025-10-19,Min,19,Food,Jalan Kaliurang,5.1,33,6,20500,0,E-Wallet,Cerah,5
+OK00972,2025-10-19,Min,19,Ride,Jalan Kaliurang,3.2,15,5,14000,0,Tunai,Cerah,5
+OK00973,2025-10-19,Min,19,Ride,Kampus UGM,6.0,23,5,22000,0,E-Wallet,Cerah,5
+OK00974,2025-10-19,Min,19,Ride,Malioboro,9.7,32,8,32500,0,Tunai,Cerah,4
+OK00975,2025-10-19,Min,19,Food,Kotagede,1.9,25,6,11500,0,Tunai,Cerah,5
+OK00976,2025-10-19,Min,19,Ride,Jalan Kaliurang,4.6,18,6,18000,0,Tunai,Cerah,5
+OK00977,2025-10-19,Min,19,Send,Bandara YIA,8.8,34,6,33000,3000,E-Wallet,Cerah,5
+OK00978,2025-10-19,Min,19,Ride,Kampus UGM,5.2,19,6,19500,0,E-Wallet,Cerah,5
+OK00979,2025-10-19,Min,19,Food,Jalan Kaliurang,3.7,31,11,16000,0,Tunai,Cerah,4
+OK00980,2025-10-19,Min,20,Food,Kampus UGM,6.7,33,7,22000,0,Tunai,Cerah,4
+OK00981,2025-10-19,Min,20,Food,Kampus UGM,1.2,17,2,10000,0,E-Wallet,Cerah,4
+OK00982,2025-10-19,Min,20,Food,Bandara YIA,11.4,48,6,35000,0,Tunai,Cerah,5
+OK00983,2025-10-19,Min,20,Food,Jalan Kaliurang,1.5,22,3,10000,0,E-Wallet,Cerah,5
+OK00984,2025-10-19,Min,20,Food,Bandara YIA,3.8,26,8,14500,0,Tunai,Cerah,4
+OK00985,2025-10-19,Min,20,Food,Jalan Kaliurang,4.9,32,3,17000,0,Tunai,Cerah,4
+OK00986,2025-10-19,Min,21,Food,Kampus UGM,4.5,26,9,16000,0,E-Wallet,Cerah,5
+OK00987,2025-10-19,Min,21,Ride,Malioboro,4.1,13,5,14000,2000,E-Wallet,Cerah,5
+OK00988,2025-10-19,Min,21,Ride,Jalan Kaliurang,4.0,12,4,14000,0,Tunai,Cerah,5
+OK00989,2025-10-19,Min,21,Food,Bandara YIA,10.0,41,2,31000,0,E-Wallet,Cerah,5
+OK00990,2025-10-19,Min,21,Ride,Kampus UGM,1.7,6,2,10000,0,Tunai,Cerah,5
+OK00991,2025-10-19,Min,22,Ride,Bandara YIA,43.6,116,10,113000,0,Tunai,Cerah,4
+OK00992,2025-10-19,Min,22,Send,Kotagede,4.4,14,1,16500,0,Tunai,Cerah,5
+OK00993,2025-10-19,Min,22,Ride,Kampus UGM,19.2,56,1,52000,0,Tunai,Cerah,4
+OK00994,2025-10-19,Min,23,Ride,Kampus UGM,13.2,36,3,37000,0,Tunai,Cerah,5
+OK00995,2025-10-20,Sen,6,Food,Malioboro,5.6,32,9,19000,2000,E-Wallet,Cerah,5
+OK00996,2025-10-20,Sen,7,Ride,Kampus UGM,8.7,31,5,29500,0,E-Wallet,Cerah,5
+OK00997,2025-10-20,Sen,8,Ride,Jalan Kaliurang,8.6,28,4,29500,0,Tunai,Cerah,5
+OK00998,2025-10-20,Sen,8,Ride,Malioboro,3.0,13,5,13000,0,E-Wallet,Cerah,4
+OK00999,2025-10-20,Sen,8,Send,Kotagede,8.5,31,8,32000,0,Tunai,Cerah,5
+OK01000,2025-10-20,Sen,8,Food,Kampus UGM,1.4,23,8,11500,0,E-Wallet,Cerah,4
+OK01001,2025-10-20,Sen,8,Ride,Malioboro,7.2,27,5,25500,0,E-Wallet,Cerah,5
+OK01002,2025-10-20,Sen,9,Ride,Kampus UGM,3.1,10,7,12000,0,Tunai,Cerah,5
+OK01003,2025-10-20,Sen,9,Ride,Malioboro,6.0,20,6,19000,0,E-Wallet,Cerah,5
+OK01004,2025-10-20,Sen,9,Ride,Kampus UGM,3.4,13,8,16000,0,E-Wallet,Hujan,5
+OK01005,2025-10-20,Sen,10,Food,Kampus UGM,3.6,29,6,18000,0,Tunai,Hujan,4
+OK01006,2025-10-20,Sen,10,Food,Kotagede,4.2,30,2,15500,2000,E-Wallet,Cerah,5
+OK01007,2025-10-20,Sen,10,Food,Kampus UGM,5.3,29,6,18500,0,E-Wallet,Cerah,5
+OK01008,2025-10-20,Sen,11,Food,Kampus UGM,4.6,31,6,21500,0,E-Wallet,Hujan,5
+OK01009,2025-10-20,Sen,12,Send,Malioboro,5.7,18,15,23000,0,Tunai,Cerah,4
+OK01010,2025-10-20,Sen,12,Ride,Malioboro,2.5,13,10,15500,0,Tunai,Hujan,3
+OK01011,2025-10-20,Sen,12,Food,Kampus UGM,2.4,20,3,12000,0,E-Wallet,Cerah,5
+OK01012,2025-10-20,Sen,12,Send,Malioboro,11.8,40,13,42500,0,E-Wallet,Cerah,3
+OK01013,2025-10-20,Sen,13,Food,Jalan Kaliurang,1.7,18,3,10000,0,E-Wallet,Cerah,5
+OK01014,2025-10-20,Sen,13,Food,Kampus UGM,4.4,27,5,16000,0,E-Wallet,Cerah,4
+OK01015,2025-10-20,Sen,14,Send,Malioboro,4.4,22,5,21000,0,Tunai,Hujan,5
+OK01016,2025-10-20,Sen,14,Ride,Kampus UGM,3.2,14,15,15500,0,E-Wallet,Hujan,4
+OK01017,2025-10-20,Sen,14,Send,Jalan Kaliurang,2.5,11,10,14500,0,E-Wallet,Hujan,4
+OK01018,2025-10-20,Sen,15,Ride,Kotagede,8.0,28,6,31000,0,Tunai,Hujan,5
+OK01019,2025-10-20,Sen,15,Send,Malioboro,4.4,18,17,21000,0,Tunai,Hujan,3
+OK01020,2025-10-20,Sen,15,Send,Malioboro,9.4,35,9,39500,0,Tunai,Hujan,5
+OK01021,2025-10-20,Sen,15,Send,Kampus UGM,11.2,40,15,46000,0,E-Wallet,Hujan,3
+OK01022,2025-10-20,Sen,16,Ride,Bandara YIA,36.4,122,10,123500,0,E-Wallet,Hujan,4
+OK01023,2025-10-20,Sen,16,Food,Kampus UGM,1.7,22,12,13000,2000,E-Wallet,Hujan,5
+OK01024,2025-10-20,Sen,16,Send,Malioboro,1.5,10,9,13000,0,E-Wallet,Hujan,4
+OK01025,2025-10-20,Sen,17,Ride,Kotagede,12.9,58,8,54000,0,E-Wallet,Hujan,4
+OK01026,2025-10-20,Sen,18,Food,Kotagede,1.2,19,9,15000,0,Tunai,Hujan,4
+OK01027,2025-10-20,Sen,18,Ride,Jalan Kaliurang,4.9,24,10,24500,0,E-Wallet,Hujan,4
+OK01028,2025-10-20,Sen,18,Ride,Kotagede,4.2,18,17,21500,0,E-Wallet,Hujan,3
+OK01029,2025-10-20,Sen,19,Ride,Kotagede,7.0,36,12,32000,0,E-Wallet,Hujan,4
+OK01030,2025-10-20,Sen,19,Ride,Kampus UGM,8.1,37,10,36500,0,E-Wallet,Hujan,5
+OK01031,2025-10-20,Sen,19,Ride,Malioboro,7.9,41,9,35500,0,E-Wallet,Hujan,4
+OK01032,2025-10-20,Sen,19,Food,Kampus UGM,1.5,22,15,15000,0,E-Wallet,Hujan,3
+OK01033,2025-10-20,Sen,20,Food,Kampus UGM,5.5,34,8,24500,0,E-Wallet,Hujan,5
+OK01034,2025-10-20,Sen,20,Food,Malioboro,3.8,26,14,18500,0,E-Wallet,Hujan,4
+OK01035,2025-10-20,Sen,20,Food,Malioboro,1.0,20,6,13000,0,Tunai,Hujan,4
+OK01036,2025-10-20,Sen,20,Food,Kampus UGM,1.3,20,7,13000,0,E-Wallet,Hujan,4
+OK01037,2025-10-20,Sen,20,Ride,Jalan Kaliurang,4.8,17,8,21000,0,Tunai,Hujan,4
+OK01038,2025-10-20,Sen,21,Ride,Jalan Kaliurang,10.4,30,8,30000,0,E-Wallet,Cerah,4
+OK01039,2025-10-20,Sen,23,Ride,Malioboro,3.7,16,9,13000,0,E-Wallet,Cerah,4
+OK01040,2025-10-21,Sel,7,Ride,Kampus UGM,4.5,18,5,17500,0,E-Wallet,Cerah,5
+OK01041,2025-10-21,Sel,8,Send,Jalan Kaliurang,4.5,19,7,19000,0,E-Wallet,Cerah,5
+OK01042,2025-10-21,Sel,8,Ride,Bandara YIA,37.4,126,10,112000,0,Tunai,Cerah,4
+OK01043,2025-10-21,Sel,9,Food,Jalan Kaliurang,3.5,24,2,13500,0,E-Wallet,Cerah,5
+OK01044,2025-10-21,Sel,9,Food,Jalan Kaliurang,3.6,27,11,13500,10000,E-Wallet,Cerah,5
+OK01045,2025-10-21,Sel,9,Food,Jalan Kaliurang,5.7,28,4,19500,5000,Tunai,Cerah,5
+OK01046,2025-10-21,Sel,9,Ride,Jalan Kaliurang,6.6,20,9,20500,0,E-Wallet,Cerah,4
+OK01047,2025-10-21,Sel,9,Food,Kampus UGM,1.9,18,3,10000,2000,E-Wallet,Cerah,5
+OK01048,2025-10-21,Sel,10,Ride,Jalan Kaliurang,6.8,22,5,21000,0,Tunai,Cerah,5
+OK01049,2025-10-21,Sel,10,Ride,Bandara YIA,34.5,97,4,90000,0,E-Wallet,Cerah,5
+OK01050,2025-10-21,Sel,11,Ride,Kotagede,3.8,16,4,13500,5000,Tunai,Cerah,5
+OK01051,2025-10-21,Sel,11,Ride,Bandara YIA,32.5,87,8,85000,0,E-Wallet,Cerah,4
+OK01052,2025-10-21,Sel,11,Ride,Jalan Kaliurang,2.6,15,5,10500,0,Tunai,Cerah,5
+OK01053,2025-10-21,Sel,11,Send,Kampus UGM,9.3,32,11,30000,0,E-Wallet,Cerah,4
+OK01054,2025-10-21,Sel,12,Food,Kampus UGM,2.5,25,6,12500,0,E-Wallet,Cerah,5
+OK01055,2025-10-21,Sel,12,Ride,Kampus UGM,4.7,21,9,18000,0,Tunai,Cerah,5
+OK01056,2025-10-21,Sel,12,Food,Malioboro,2.5,24,7,12500,0,E-Wallet,Cerah,4
+OK01057,2025-10-21,Sel,12,Food,Kampus UGM,5.1,34,7,20500,0,Tunai,Cerah,5
+OK01058,2025-10-21,Sel,12,Ride,Jalan Kaliurang,5.1,18,8,19500,0,E-Wallet,Cerah,4
+OK01059,2025-10-21,Sel,12,Food,Kotagede,4.3,24,5,18000,0,Tunai,Cerah,5
+OK01060,2025-10-21,Sel,12,Food,Malioboro,2.9,23,5,13500,0,Tunai,Cerah,5
+OK01061,2025-10-21,Sel,13,Food,Malioboro,5.3,28,7,18500,3000,Tunai,Cerah,5
+OK01062,2025-10-21,Sel,13,Food,Jalan Kaliurang,3.4,23,4,13000,5000,E-Wallet,Cerah,5
+OK01063,2025-10-21,Sel,13,Food,Bandara YIA,4.1,26,2,15000,2000,Tunai,Cerah,5
+OK01064,2025-10-21,Sel,13,Food,Malioboro,7.4,34,9,24000,0,Tunai,Cerah,5
+OK01065,2025-10-21,Sel,13,Ride,Jalan Kaliurang,2.9,15,4,11000,2000,Tunai,Cerah,5
+OK01066,2025-10-21,Sel,13,Food,Malioboro,1.6,23,10,10000,0,E-Wallet,Cerah,5
+OK01067,2025-10-21,Sel,15,Send,Bandara YIA,3.2,12,2,13000,0,Tunai,Cerah,5
+OK01068,2025-10-21,Sel,15,Food,Jalan Kaliurang,2.4,20,3,10500,0,E-Wallet,Cerah,5
+OK01069,2025-10-21,Sel,16,Ride,Kampus UGM,4.2,13,4,14500,0,E-Wallet,Cerah,5
+OK01070,2025-10-21,Sel,16,Ride,Malioboro,2.9,14,5,11000,0,E-Wallet,Cerah,5
+OK01071,2025-10-21,Sel,17,Ride,Bandara YIA,35.5,117,7,106500,0,Tunai,Cerah,4
+OK01072,2025-10-21,Sel,17,Ride,Malioboro,7.0,23,7,24500,0,Tunai,Cerah,5
+OK01073,2025-10-21,Sel,17,Ride,Bandara YIA,35.1,115,6,105500,0,E-Wallet,Cerah,5
+OK01074,2025-10-21,Sel,18,Ride,Jalan Kaliurang,2.1,10,6,11500,0,E-Wallet,Cerah,5
+OK01075,2025-10-21,Sel,18,Ride,Kampus UGM,4.7,22,4,18000,0,E-Wallet,Cerah,5
+OK01076,2025-10-21,Sel,18,Ride,Bandara YIA,39.8,131,8,119000,0,Tunai,Cerah,5
+OK01077,2025-10-21,Sel,18,Ride,Bandara YIA,30.9,102,12,93500,0,Tunai,Cerah,4
+OK01078,2025-10-21,Sel,18,Ride,Kampus UGM,4.9,22,7,18500,0,Tunai,Cerah,4
+OK01079,2025-10-21,Sel,19,Food,Kampus UGM,5.3,32,9,21000,0,Tunai,Cerah,4
+OK01080,2025-10-21,Sel,19,Food,Malioboro,3.5,24,6,15500,0,Tunai,Cerah,4
+OK01081,2025-10-21,Sel,20,Food,Kampus UGM,4.9,28,4,17000,0,Tunai,Cerah,5
+OK01082,2025-10-21,Sel,20,Food,Malioboro,2.0,21,6,10000,0,Tunai,Cerah,4
+OK01083,2025-10-21,Sel,20,Ride,Jalan Kaliurang,8.7,26,4,26000,0,Tunai,Cerah,5
+OK01084,2025-10-21,Sel,20,Food,Bandara YIA,4.6,24,3,16500,0,Tunai,Cerah,5
+OK01085,2025-10-21,Sel,21,Food,Jalan Kaliurang,3.0,24,11,12000,0,E-Wallet,Cerah,4
+OK01086,2025-10-21,Sel,21,Food,Jalan Kaliurang,3.5,25,2,13500,0,Tunai,Cerah,5
+OK01087,2025-10-21,Sel,21,Ride,Jalan Kaliurang,8.3,26,7,25000,3000,E-Wallet,Cerah,5
+OK01088,2025-10-21,Sel,23,Ride,Bandara YIA,42.0,114,5,109000,0,E-Wallet,Cerah,5
+OK01089,2025-10-22,Rab,6,Send,Malioboro,9.3,29,5,30000,0,E-Wallet,Cerah,5
+OK01090,2025-10-22,Rab,7,Food,Jalan Kaliurang,2.6,25,17,12500,0,E-Wallet,Cerah,4
+OK01091,2025-10-22,Rab,8,Ride,Malioboro,2.5,10,5,12000,3000,E-Wallet,Cerah,5
+OK01092,2025-10-22,Rab,8,Ride,Kampus UGM,9.1,34,5,31000,5000,E-Wallet,Cerah,5
+OK01093,2025-10-22,Rab,8,Ride,Kampus UGM,4.5,22,10,17500,0,Tunai,Cerah,4
+OK01094,2025-10-22,Rab,8,Send,Jalan Kaliurang,11.4,40,9,41500,5000,Tunai,Cerah,5
+OK01095,2025-10-22,Rab,8,Send,Jalan Kaliurang,2.3,7,8,12000,0,E-Wallet,Cerah,5
+OK01096,2025-10-22,Rab,8,Ride,Malioboro,5.1,18,8,19500,0,E-Wallet,Cerah,4
+OK01097,2025-10-22,Rab,9,Ride,Kampus UGM,5.8,20,10,18500,5000,E-Wallet,Cerah,5
+OK01098,2025-10-22,Rab,9,Food,Kotagede,6.2,28,7,20500,0,Tunai,Cerah,5
+OK01099,2025-10-22,Rab,9,Ride,Kampus UGM,4.2,12,4,14500,0,Tunai,Cerah,5
+OK01100,2025-10-22,Rab,9,Ride,Jalan Kaliurang,5.2,21,5,17000,0,E-Wallet,Cerah,5
+OK01101,2025-10-22,Rab,9,Send,Jalan Kaliurang,10.0,29,8,32000,3000,E-Wallet,Cerah,5
+OK01102,2025-10-22,Rab,9,Ride,Jalan Kaliurang,3.9,14,11,14000,0,E-Wallet,Cerah,4
+OK01103,2025-10-22,Rab,10,Ride,Kampus UGM,4.5,18,4,15000,0,E-Wallet,Cerah,5
+OK01104,2025-10-22,Rab,10,Food,Kampus UGM,3.1,26,4,12500,0,E-Wallet,Cerah,5
+OK01105,2025-10-22,Rab,10,Send,Jalan Kaliurang,4.6,14,3,17000,2000,Tunai,Cerah,5
+OK01106,2025-10-22,Rab,11,Food,Kampus UGM,2.3,22,6,10000,5000,Tunai,Cerah,5
+OK01107,2025-10-22,Rab,12,Ride,Jalan Kaliurang,4.6,16,6,18000,3000,E-Wallet,Cerah,5
+OK01108,2025-10-22,Rab,12,Food,Malioboro,3.5,30,6,15500,0,E-Wallet,Cerah,5
+OK01109,2025-10-22,Rab,13,Food,Jalan Kaliurang,3.0,24,2,12000,0,E-Wallet,Cerah,5
+OK01110,2025-10-22,Rab,13,Food,Malioboro,8.4,38,6,26500,5000,E-Wallet,Cerah,5
+OK01111,2025-10-22,Rab,13,Food,Jalan Kaliurang,2.5,22,15,11000,0,E-Wallet,Cerah,4
+OK01112,2025-10-22,Rab,13,Food,Malioboro,3.1,25,4,12500,3000,Tunai,Cerah,5
+OK01113,2025-10-22,Rab,13,Ride,Kampus UGM,10.1,31,5,29000,0,E-Wallet,Cerah,5
+OK01114,2025-10-22,Rab,13,Food,Kampus UGM,5.5,31,7,19000,0,Tunai,Cerah,4
+OK01115,2025-10-22,Rab,13,Ride,Kampus UGM,4.2,16,4,14500,0,E-Wallet,Cerah,5
+OK01116,2025-10-22,Rab,14,Food,Kampus UGM,3.5,26,3,13500,0,Tunai,Cerah,4
+OK01117,2025-10-22,Rab,14,Ride,Malioboro,10.5,35,3,30000,0,E-Wallet,Cerah,5
+OK01118,2025-10-22,Rab,15,Food,Kampus UGM,5.6,29,4,19000,0,Tunai,Cerah,5
+OK01119,2025-10-22,Rab,16,Send,Malioboro,6.2,18,6,21500,0,Tunai,Cerah,5
+OK01120,2025-10-22,Rab,18,Send,Kotagede,9.6,34,6,35500,0,E-Wallet,Cerah,4
+OK01121,2025-10-22,Rab,19,Ride,Jalan Kaliurang,5.5,20,7,20500,0,E-Wallet,Cerah,5
+OK01122,2025-10-22,Rab,19,Ride,Jalan Kaliurang,2.3,12,7,11500,2000,Tunai,Cerah,5
+OK01123,2025-10-22,Rab,19,Food,Bandara YIA,6.2,35,8,24000,0,E-Wallet,Cerah,4
+OK01124,2025-10-22,Rab,20,Ride,Kotagede,10.3,33,9,30000,0,E-Wallet,Cerah,5
+OK01125,2025-10-22,Rab,20,Ride,Kampus UGM,7.5,20,4,23000,0,E-Wallet,Cerah,5
+OK01126,2025-10-22,Rab,20,Food,Malioboro,1.5,19,2,10000,0,E-Wallet,Cerah,5
+OK01127,2025-10-22,Rab,20,Ride,Jalan Kaliurang,4.7,19,4,16000,2000,E-Wallet,Cerah,5
+OK01128,2025-10-22,Rab,20,Ride,Jalan Kaliurang,3.6,15,8,13000,0,E-Wallet,Cerah,4
+OK01129,2025-10-22,Rab,21,Ride,Malioboro,2.2,12,2,10000,0,E-Wallet,Cerah,5
+OK01130,2025-10-22,Rab,21,Ride,Kotagede,5.2,18,3,17000,0,E-Wallet,Cerah,4
+OK01131,2025-10-22,Rab,21,Food,Jalan Kaliurang,6.2,34,8,20500,3000,E-Wallet,Cerah,5
+OK01132,2025-10-22,Rab,22,Ride,Jalan Kaliurang,11.6,31,9,33000,0,E-Wallet,Cerah,5
+OK01133,2025-10-23,Kam,7,Ride,Bandara YIA,31.4,104,5,95000,0,E-Wallet,Cerah,5
+OK01134,2025-10-23,Kam,7,Ride,Bandara YIA,33.7,138,12,132000,0,E-Wallet,Hujan,3
+OK01135,2025-10-23,Kam,8,Ride,Jalan Kaliurang,2.6,10,10,15500,0,E-Wallet,Hujan,4
+OK01136,2025-10-23,Kam,8,Ride,Jalan Kaliurang,12.3,52,9,52000,0,E-Wallet,Hujan,4
+OK01137,2025-10-23,Kam,8,Ride,Jalan Kaliurang,8.4,31,3,28500,0,Tunai,Cerah,5
+OK01138,2025-10-23,Kam,8,Ride,Kampus UGM,5.7,22,7,21000,2000,E-Wallet,Cerah,5
+OK01139,2025-10-23,Kam,8,Ride,Kampus UGM,6.1,28,12,29000,0,Tunai,Hujan,3
+OK01140,2025-10-23,Kam,8,Ride,Malioboro,6.4,23,4,23000,0,Tunai,Cerah,5
+OK01141,2025-10-23,Kam,8,Send,Bandara YIA,9.6,39,8,46000,0,Tunai,Hujan,4
+OK01142,2025-10-23,Kam,9,Send,Malioboro,7.0,24,2,23500,0,E-Wallet,Cerah,5
+OK01143,2025-10-23,Kam,9,Ride,Jalan Kaliurang,4.6,21,8,20000,0,E-Wallet,Hujan,5
+OK01144,2025-10-23,Kam,9,Ride,Malioboro,4.4,16,5,15000,0,E-Wallet,Cerah,5
+OK01145,2025-10-23,Kam,10,Ride,Malioboro,1.1,10,8,13000,0,Tunai,Hujan,5
+OK01146,2025-10-23,Kam,10,Send,Jalan Kaliurang,4.8,16,5,17500,0,Tunai,Cerah,5
+OK01147,2025-10-23,Kam,11,Send,Kampus UGM,17.0,58,8,67000,0,E-Wallet,Hujan,4
+OK01148,2025-10-23,Kam,13,Ride,Kampus UGM,5.2,20,11,22000,0,Tunai,Hujan,4
+OK01149,2025-10-23,Kam,13,Food,Kampus UGM,4.3,29,14,20500,0,E-Wallet,Hujan,4
+OK01150,2025-10-23,Kam,13,Ride,Kampus UGM,5.2,19,12,17000,0,Tunai,Cerah,4
+OK01151,2025-10-23,Kam,14,Food,Kotagede,2.2,26,10,13000,0,E-Wallet,Hujan,5
+OK01152,2025-10-23,Kam,15,Send,Malioboro,16.2,54,7,64000,0,Tunai,Hujan,4
+OK01153,2025-10-23,Kam,15,Ride,Malioboro,6.2,24,13,25500,0,E-Wallet,Hujan,4
+OK01154,2025-10-23,Kam,15,Send,Malioboro,4.2,13,6,20500,0,E-Wallet,Hujan,4
+OK01155,2025-10-23,Kam,15,Food,Jalan Kaliurang,3.0,24,9,15500,0,E-Wallet,Hujan,5
+OK01156,2025-10-23,Kam,15,Send,Malioboro,2.1,12,8,13000,3000,E-Wallet,Hujan,5
+OK01157,2025-10-23,Kam,16,Ride,Malioboro,7.1,27,14,28500,0,E-Wallet,Hujan,5
+OK01158,2025-10-23,Kam,17,Send,Jalan Kaliurang,8.8,39,14,43000,0,E-Wallet,Hujan,2
+OK01159,2025-10-23,Kam,17,Ride,Kotagede,6.6,26,10,30500,0,E-Wallet,Hujan,4
+OK01160,2025-10-23,Kam,17,Send,Malioboro,3.0,18,16,18500,0,E-Wallet,Hujan,3
+OK01161,2025-10-23,Kam,17,Ride,Jalan Kaliurang,1.4,11,15,15000,0,E-Wallet,Hujan,3
+OK01162,2025-10-23,Kam,17,Ride,Kotagede,4.8,24,19,24000,0,E-Wallet,Hujan,4
+OK01163,2025-10-23,Kam,18,Send,Kampus UGM,8.7,36,13,42500,0,E-Wallet,Hujan,4
+OK01164,2025-10-23,Kam,19,Ride,Kampus UGM,14.6,66,17,60500,0,E-Wallet,Hujan,3
+OK01165,2025-10-23,Kam,19,Ride,Jalan Kaliurang,4.5,23,7,23000,5000,Tunai,Hujan,5
+OK01166,2025-10-23,Kam,20,Food,Jalan Kaliurang,1.5,19,8,13000,0,E-Wallet,Hujan,5
+OK01167,2025-10-23,Kam,20,Food,Malioboro,2.8,26,16,15000,0,Tunai,Hujan,4
+OK01168,2025-10-23,Kam,20,Ride,Malioboro,13.9,52,11,50500,0,E-Wallet,Hujan,4
+OK01169,2025-10-23,Kam,21,Food,Jalan Kaliurang,4.5,29,9,16000,0,E-Wallet,Cerah,4
+OK01170,2025-10-23,Kam,21,Ride,Jalan Kaliurang,8.5,27,4,25000,2000,E-Wallet,Cerah,5
+OK01171,2025-10-23,Kam,22,Ride,Jalan Kaliurang,5.2,18,6,17000,5000,E-Wallet,Cerah,5
+OK01172,2025-10-24,Jum,6,Send,Jalan Kaliurang,14.3,43,5,44000,0,E-Wallet,Cerah,5
+OK01173,2025-10-24,Jum,6,Ride,Malioboro,3.5,11,3,13000,5000,E-Wallet,Cerah,5
+OK01174,2025-10-24,Jum,7,Food,Kampus UGM,6.5,34,9,25000,0,E-Wallet,Cerah,3
+OK01175,2025-10-24,Jum,8,Ride,Malioboro,6.2,23,8,22500,0,Tunai,Cerah,4
+OK01176,2025-10-24,Jum,8,Ride,Jalan Kaliurang,6.4,26,6,23000,0,E-Wallet,Cerah,5
+OK01177,2025-10-24,Jum,8,Ride,Bandara YIA,33.4,110,4,100500,0,E-Wallet,Cerah,5
+OK01178,2025-10-24,Jum,9,Ride,Kampus UGM,3.0,14,2,11500,0,Tunai,Cerah,5
+OK01179,2025-10-24,Jum,9,Ride,Bandara YIA,44.2,118,4,114500,0,E-Wallet,Cerah,5
+OK01180,2025-10-24,Jum,9,Ride,Bandara YIA,43.9,119,7,114000,0,Tunai,Cerah,5
+OK01181,2025-10-24,Jum,10,Ride,Malioboro,3.3,14,7,12000,0,Tunai,Cerah,4
+OK01182,2025-10-24,Jum,10,Send,Kotagede,15.1,47,2,46500,0,E-Wallet,Cerah,5
+OK01183,2025-10-24,Jum,10,Send,Kampus UGM,2.8,12,9,12000,0,Tunai,Cerah,4
+OK01184,2025-10-24,Jum,11,Food,Jalan Kaliurang,3.9,22,5,14500,0,E-Wallet,Cerah,5
+OK01185,2025-10-24,Jum,11,Food,Kampus UGM,4.3,26,4,15500,0,E-Wallet,Cerah,5
+OK01186,2025-10-24,Jum,11,Send,Kotagede,13.1,37,16,40500,0,E-Wallet,Cerah,4
+OK01187,2025-10-24,Jum,12,Food,Malioboro,7.5,40,7,28000,0,E-Wallet,Cerah,4
+OK01188,2025-10-24,Jum,12,Food,Malioboro,3.1,26,14,14000,0,Tunai,Cerah,4
+OK01189,2025-10-24,Jum,12,Food,Kotagede,5.8,35,4,22500,2000,Tunai,Cerah,5
+OK01190,2025-10-24,Jum,12,Send,Jalan Kaliurang,5.0,21,8,20500,10000,E-Wallet,Cerah,5
+OK01191,2025-10-24,Jum,12,Ride,Jalan Kaliurang,4.7,19,6,18000,3000,E-Wallet,Cerah,5
+OK01192,2025-10-24,Jum,13,Ride,Kampus UGM,3.2,12,8,12000,0,E-Wallet,Cerah,4
+OK01193,2025-10-24,Jum,14,Send,Kampus UGM,6.2,23,9,21500,0,Tunai,Cerah,5
+OK01194,2025-10-24,Jum,14,Food,Jalan Kaliurang,7.2,30,5,23500,0,Tunai,Cerah,5
+OK01195,2025-10-24,Jum,14,Ride,Kotagede,3.2,13,7,12000,0,E-Wallet,Cerah,5
+OK01196,2025-10-24,Jum,15,Food,Kotagede,2.5,17,5,11000,0,Tunai,Cerah,5
+OK01197,2025-10-24,Jum,15,Food,Bandara YIA,5.4,26,2,18500,0,E-Wallet,Cerah,5
+OK01198,2025-10-24,Jum,16,Send,Jalan Kaliurang,9.3,29,6,30000,0,E-Wallet,Cerah,4
+OK01199,2025-10-24,Jum,16,Send,Jalan Kaliurang,11.7,35,4,37000,0,Tunai,Cerah,5
+OK01200,2025-10-24,Jum,17,Ride,Kampus UGM,1.3,8,3,11500,5000,E-Wallet,Cerah,5
+OK01201,2025-10-24,Jum,18,Ride,Kampus UGM,3.9,16,11,16000,0,Tunai,Cerah,4
+OK01202,2025-10-24,Jum,18,Ride,Malioboro,3.1,15,18,13500,0,E-Wallet,Cerah,3
+OK01203,2025-10-24,Jum,18,Ride,Jalan Kaliurang,9.1,33,4,31000,0,Tunai,Cerah,5
+OK01204,2025-10-24,Jum,18,Ride,Kampus UGM,6.8,27,6,24000,5000,E-Wallet,Cerah,5
+OK01205,2025-10-24,Jum,18,Ride,Jalan Kaliurang,5.1,20,9,19500,0,E-Wallet,Cerah,3
+OK01206,2025-10-24,Jum,18,Ride,Malioboro,9.3,32,11,31500,0,E-Wallet,Cerah,4
+OK01207,2025-10-24,Jum,19,Ride,Jalan Kaliurang,2.7,10,6,12500,0,E-Wallet,Cerah,4
+OK01208,2025-10-24,Jum,19,Ride,Kampus UGM,1.1,7,6,11500,2000,E-Wallet,Cerah,5
+OK01209,2025-10-24,Jum,19,Ride,Jalan Kaliurang,1.5,10,6,11500,3000,E-Wallet,Cerah,5
+OK01210,2025-10-24,Jum,20,Ride,Malioboro,3.6,14,7,13000,2000,E-Wallet,Cerah,5
+OK01211,2025-10-24,Jum,20,Ride,Jalan Kaliurang,13.3,37,4,37000,0,Tunai,Cerah,5
+OK01212,2025-10-24,Jum,20,Food,Malioboro,4.8,30,11,17000,0,E-Wallet,Cerah,4
+OK01213,2025-10-24,Jum,21,Food,Jalan Kaliurang,7.5,38,3,24000,0,Tunai,Cerah,4
+OK01214,2025-10-24,Jum,21,Ride,Kampus UGM,4.9,17,3,16000,3000,Tunai,Cerah,5
+OK01215,2025-10-24,Jum,22,Ride,Kotagede,4.8,17,3,16000,0,Tunai,Cerah,4
+OK01216,2025-10-24,Jum,22,Food,Malioboro,3.1,23,3,12500,0,Tunai,Cerah,5
+OK01217,2025-10-25,Sab,6,Food,Kotagede,3.5,23,6,13500,2000,E-Wallet,Cerah,5
+OK01218,2025-10-25,Sab,7,Food,Kampus UGM,2.5,25,6,12500,5000,E-Wallet,Cerah,5
+OK01219,2025-10-25,Sab,8,Ride,Kampus UGM,2.1,12,8,11500,0,E-Wallet,Cerah,5
+OK01220,2025-10-25,Sab,8,Food,Kampus UGM,5.4,36,7,28000,0,Tunai,Hujan,5
+OK01221,2025-10-25,Sab,8,Ride,Malioboro,8.8,29,4,30000,2000,Tunai,Cerah,5
+OK01222,2025-10-25,Sab,8,Ride,Malioboro,2.8,11,19,12500,0,E-Wallet,Cerah,3
+OK01223,2025-10-25,Sab,9,Send,Kampus UGM,3.7,17,6,18500,0,Tunai,Hujan,5
+OK01224,2025-10-25,Sab,9,Send,Kampus UGM,2.5,13,14,14500,0,E-Wallet,Hujan,4
+OK01225,2025-10-25,Sab,10,Food,Jalan Kaliurang,4.5,32,6,21000,0,E-Wallet,Hujan,4
+OK01226,2025-10-25,Sab,10,Ride,Kampus UGM,7.2,22,4,22000,0,Tunai,Cerah,5
+OK01227,2025-10-25,Sab,11,Ride,Kampus UGM,3.4,12,7,12500,0,E-Wallet,Cerah,5
+OK01228,2025-10-25,Sab,11,Food,Kotagede,9.0,46,9,37000,0,E-Wallet,Hujan,3
+OK01229,2025-10-25,Sab,11,Ride,Jalan Kaliurang,7.3,26,1,22000,0,E-Wallet,Cerah,5
+OK01230,2025-10-25,Sab,11,Food,Malioboro,1.5,21,8,10000,0,E-Wallet,Cerah,4
+OK01231,2025-10-25,Sab,11,Ride,Kotagede,5.7,19,6,18000,10000,E-Wallet,Cerah,5
+OK01232,2025-10-25,Sab,12,Ride,Kampus UGM,6.2,22,6,22500,0,E-Wallet,Cerah,4
+OK01233,2025-10-25,Sab,12,Send,Malioboro,5.2,19,10,21500,2000,E-Wallet,Cerah,5
+OK01234,2025-10-25,Sab,12,Send,Kotagede,5.2,19,6,21500,0,E-Wallet,Cerah,5
+OK01235,2025-10-25,Sab,12,Food,Kampus UGM,3.5,26,7,15500,0,Tunai,Cerah,4
+OK01236,2025-10-25,Sab,12,Food,Kampus UGM,6.8,37,7,25500,0,Tunai,Cerah,5
+OK01237,2025-10-25,Sab,13,Ride,Bandara YIA,31.9,108,11,109000,0,E-Wallet,Hujan,4
+OK01238,2025-10-25,Sab,13,Food,Kampus UGM,8.5,42,3,27000,0,E-Wallet,Cerah,5
+OK01239,2025-10-25,Sab,13,Ride,Malioboro,7.7,29,8,30000,0,E-Wallet,Hujan,4
+OK01240,2025-10-25,Sab,13,Food,Kotagede,4.6,27,5,16500,0,E-Wallet,Cerah,4
+OK01241,2025-10-25,Sab,13,Ride,Malioboro,5.4,18,10,17500,10000,E-Wallet,Cerah,5
+OK01242,2025-10-25,Sab,13,Ride,Kotagede,5.3,16,9,17000,0,Tunai,Cerah,4
+OK01243,2025-10-25,Sab,13,Food,Kampus UGM,2.2,23,6,10000,0,Tunai,Cerah,4
+OK01244,2025-10-25,Sab,13,Food,Bandara YIA,7.3,31,5,23500,0,E-Wallet,Cerah,5
+OK01245,2025-10-25,Sab,14,Food,Malioboro,2.3,21,12,13500,0,Tunai,Hujan,3
+OK01246,2025-10-25,Sab,14,Food,Kotagede,0.9,19,17,13000,0,E-Wallet,Hujan,3
+OK01247,2025-10-25,Sab,14,Food,Kotagede,2.3,22,18,13500,0,E-Wallet,Hujan,4
+OK01248,2025-10-25,Sab,14,Food,Kampus UGM,2.8,27,12,15000,0,Tunai,Hujan,4
+OK01249,2025-10-25,Sab,14,Food,Kampus UGM,4.7,31,8,21500,0,E-Wallet,Hujan,4
+OK01250,2025-10-25,Sab,14,Ride,Kotagede,8.3,32,6,32000,0,E-Wallet,Hujan,4
+OK01251,2025-10-25,Sab,15,Food,Kampus UGM,3.7,27,13,18000,0,E-Wallet,Hujan,3
+OK01252,2025-10-25,Sab,15,Food,Bandara YIA,5.1,34,8,23000,0,Tunai,Hujan,4
+OK01253,2025-10-25,Sab,15,Food,Malioboro,3.0,23,11,15500,0,E-Wallet,Hujan,4
+OK01254,2025-10-25,Sab,15,Food,Jalan Kaliurang,3.2,23,11,16500,0,Tunai,Hujan,4
+OK01255,2025-10-25,Sab,15,Ride,Jalan Kaliurang,7.2,27,8,28500,0,E-Wallet,Hujan,4
+OK01256,2025-10-25,Sab,15,Food,Kampus UGM,6.7,37,10,28500,0,Tunai,Hujan,4
+OK01257,2025-10-25,Sab,16,Food,Malioboro,1.9,24,12,13000,0,Tunai,Hujan,4
+OK01258,2025-10-25,Sab,16,Food,Bandara YIA,5.2,32,12,23500,0,Tunai,Hujan,4
+OK01259,2025-10-25,Sab,17,Ride,Kampus UGM,5.6,24,17,27000,0,E-Wallet,Hujan,2
+OK01260,2025-10-25,Sab,17,Send,Bandara YIA,3.9,19,9,22500,0,Tunai,Hujan,4
+OK01261,2025-10-25,Sab,18,Food,Malioboro,4.1,32,8,22500,0,E-Wallet,Hujan,4
+OK01262,2025-10-25,Sab,18,Food,Bandara YIA,3.1,29,12,18500,0,Tunai,Hujan,4
+OK01263,2025-10-25,Sab,18,Ride,Kotagede,3.5,19,11,19000,0,E-Wallet,Hujan,4
+OK01264,2025-10-25,Sab,18,Food,Malioboro,5.2,41,8,27000,0,Tunai,Hujan,5
+OK01265,2025-10-25,Sab,18,Food,Malioboro,8.3,47,9,39500,0,E-Wallet,Hujan,4
+OK01266,2025-10-25,Sab,18,Food,Malioboro,4.5,28,20,24000,0,E-Wallet,Hujan,2
+OK01267,2025-10-25,Sab,18,Ride,Kampus UGM,3.3,18,8,18500,0,Tunai,Hujan,4
+OK01268,2025-10-25,Sab,19,Ride,Malioboro,2.1,13,10,15000,0,E-Wallet,Hujan,4
+OK01269,2025-10-25,Sab,19,Ride,Malioboro,2.9,16,10,17000,2000,E-Wallet,Hujan,5
+OK01270,2025-10-25,Sab,19,Food,Kotagede,1.8,23,10,15000,0,E-Wallet,Hujan,4
+OK01271,2025-10-25,Sab,19,Food,Bandara YIA,11.4,61,9,52000,0,Tunai,Hujan,5
+OK01272,2025-10-25,Sab,19,Ride,Jalan Kaliurang,5.9,27,9,28000,0,Tunai,Hujan,4
+OK01273,2025-10-25,Sab,19,Food,Kampus UGM,1.9,24,8,15000,0,Tunai,Hujan,4
+OK01274,2025-10-25,Sab,19,Ride,Kampus UGM,7.0,30,11,32000,3000,E-Wallet,Hujan,5
+OK01275,2025-10-25,Sab,19,Food,Bandara YIA,8.3,51,11,39500,0,Tunai,Hujan,5
+OK01276,2025-10-25,Sab,19,Ride,Malioboro,12.5,54,13,52500,0,E-Wallet,Hujan,3
+OK01277,2025-10-25,Sab,20,Food,Jalan Kaliurang,4.5,29,6,21000,0,E-Wallet,Hujan,5
+OK01278,2025-10-25,Sab,20,Ride,Malioboro,8.6,33,6,33000,0,E-Wallet,Hujan,4
+OK01279,2025-10-25,Sab,20,Food,Kotagede,4.2,28,9,20000,0,E-Wallet,Hujan,5
+OK01280,2025-10-25,Sab,20,Food,Kampus UGM,4.6,30,8,21500,0,Tunai,Hujan,4
+OK01281,2025-10-25,Sab,20,Ride,Jalan Kaliurang,4.7,20,13,20500,0,E-Wallet,Hujan,3
+OK01282,2025-10-25,Sab,20,Food,Kampus UGM,6.0,35,8,26500,0,E-Wallet,Hujan,4
+OK01283,2025-10-25,Sab,20,Food,Kampus UGM,2.2,22,10,13000,0,Tunai,Hujan,5
+OK01284,2025-10-25,Sab,21,Ride,Jalan Kaliurang,4.5,16,8,20000,0,E-Wallet,Hujan,5
+OK01285,2025-10-25,Sab,21,Ride,Kotagede,5.3,19,6,17000,0,E-Wallet,Cerah,5
+OK01286,2025-10-25,Sab,22,Ride,Kampus UGM,9.7,35,6,36500,0,E-Wallet,Hujan,5
+OK01287,2025-10-25,Sab,22,Ride,Malioboro,16.6,50,11,45500,0,Tunai,Cerah,4
+OK01288,2025-10-25,Sab,22,Food,Jalan Kaliurang,4.0,26,9,19000,0,E-Wallet,Hujan,4
+OK01289,2025-10-25,Sab,23,Ride,Kampus UGM,11.4,39,6,42000,0,E-Wallet,Hujan,4
+OK01290,2025-10-26,Min,7,Ride,Kampus UGM,8.1,29,4,28000,2000,E-Wallet,Cerah,5
+OK01291,2025-10-26,Min,7,Ride,Kampus UGM,12.8,48,4,41500,0,E-Wallet,Cerah,5
+OK01292,2025-10-26,Min,8,Ride,Jalan Kaliurang,9.4,33,10,31500,0,E-Wallet,Cerah,4
+OK01293,2025-10-26,Min,8,Food,Kotagede,3.3,27,9,15000,0,E-Wallet,Cerah,3
+OK01294,2025-10-26,Min,8,Send,Jalan Kaliurang,7.6,26,5,29000,2000,E-Wallet,Cerah,5
+OK01295,2025-10-26,Min,8,Food,Bandara YIA,5.7,31,6,22500,0,E-Wallet,Cerah,5
+OK01296,2025-10-26,Min,8,Ride,Jalan Kaliurang,2.3,9,9,11500,0,Tunai,Cerah,3
+OK01297,2025-10-26,Min,9,Ride,Bandara YIA,44.9,119,3,116000,0,E-Wallet,Cerah,5
+OK01298,2025-10-26,Min,9,Ride,Malioboro,3.7,16,7,13000,0,Tunai,Cerah,4
+OK01299,2025-10-26,Min,9,Food,Malioboro,4.3,26,16,15500,0,Tunai,Cerah,4
+OK01300,2025-10-26,Min,9,Ride,Kampus UGM,6.7,19,4,21000,0,E-Wallet,Cerah,5
+OK01301,2025-10-26,Min,9,Ride,Kampus UGM,4.9,17,4,16000,3000,E-Wallet,Cerah,5
+OK01302,2025-10-26,Min,10,Food,Kotagede,10.7,43,2,33000,0,Tunai,Cerah,5
+OK01303,2025-10-26,Min,10,Food,Kampus UGM,4.1,22,6,15000,2000,E-Wallet,Cerah,5
+OK01304,2025-10-26,Min,10,Ride,Bandara YIA,44.7,124,3,116000,0,Tunai,Cerah,5
+OK01305,2025-10-26,Min,10,Food,Kampus UGM,5.9,32,3,20000,0,Tunai,Cerah,5
+OK01306,2025-10-26,Min,10,Food,Jalan Kaliurang,10.3,40,7,32000,0,Tunai,Cerah,5
+OK01307,2025-10-26,Min,11,Ride,Jalan Kaliurang,8.7,25,11,26000,0,Tunai,Cerah,4
+OK01308,2025-10-26,Min,11,Food,Malioboro,1.2,21,3,10000,0,Tunai,Cerah,5
+OK01309,2025-10-26,Min,11,Food,Kotagede,3.6,27,3,13500,0,E-Wallet,Cerah,5
+OK01310,2025-10-26,Min,12,Send,Malioboro,4.9,19,4,20500,0,E-Wallet,Cerah,4
+OK01311,2025-10-26,Min,13,Ride,Kampus UGM,8.7,26,7,26000,0,E-Wallet,Cerah,5
+OK01312,2025-10-26,Min,13,Food,Jalan Kaliurang,6.7,32,4,22000,0,Tunai,Cerah,4
+OK01313,2025-10-26,Min,13,Food,Malioboro,7.7,33,6,25000,0,Tunai,Cerah,4
+OK01314,2025-10-26,Min,13,Food,Bandara YIA,12.0,45,9,36500,0,Tunai,Cerah,4
+OK01315,2025-10-26,Min,13,Send,Malioboro,6.6,24,4,22500,5000,E-Wallet,Cerah,5
+OK01316,2025-10-26,Min,13,Ride,Kotagede,8.7,29,2,26000,0,E-Wallet,Cerah,4
+OK01317,2025-10-26,Min,13,Send,Kotagede,2.5,14,2,11000,0,Tunai,Cerah,5
+OK01318,2025-10-26,Min,14,Send,Malioboro,7.2,24,2,24000,0,Tunai,Cerah,5
+OK01319,2025-10-26,Min,14,Ride,Jalan Kaliurang,9.9,30,15,29000,0,Tunai,Cerah,4
+OK01320,2025-10-26,Min,14,Send,Malioboro,14.6,40,4,45000,0,E-Wallet,Cerah,5
+OK01321,2025-10-26,Min,14,Send,Bandara YIA,8.7,26,3,28500,0,Tunai,Cerah,5
+OK01322,2025-10-26,Min,14,Food,Malioboro,1.9,23,9,10000,0,Tunai,Cerah,5
+OK01323,2025-10-26,Min,15,Send,Jalan Kaliurang,7.9,24,3,26000,0,Tunai,Cerah,5
+OK01324,2025-10-26,Min,15,Ride,Jalan Kaliurang,4.7,18,8,16000,0,E-Wallet,Cerah,4
+OK01325,2025-10-26,Min,15,Send,Malioboro,3.7,15,5,14500,0,E-Wallet,Cerah,4
+OK01326,2025-10-26,Min,16,Food,Malioboro,2.9,26,4,12000,0,E-Wallet,Cerah,4
+OK01327,2025-10-26,Min,16,Ride,Jalan Kaliurang,8.8,27,17,26000,0,Tunai,Cerah,3
+OK01328,2025-10-26,Min,16,Food,Jalan Kaliurang,3.0,25,9,12000,0,E-Wallet,Cerah,4
+OK01329,2025-10-26,Min,16,Send,Malioboro,2.7,7,6,11500,0,Tunai,Cerah,5
+OK01330,2025-10-26,Min,17,Ride,Kotagede,4.7,23,9,18000,0,E-Wallet,Cerah,4
+OK01331,2025-10-26,Min,18,Ride,Kotagede,3.0,10,4,13000,0,Tunai,Cerah,4
+OK01332,2025-10-26,Min,18,Ride,Kampus UGM,11.6,39,11,38000,0,E-Wallet,Cerah,3
+OK01333,2025-10-26,Min,18,Food,Kampus UGM,7.6,40,7,28000,0,Tunai,Cerah,5
+OK01334,2025-10-26,Min,18,Food,Kotagede,5.4,31,5,21500,0,E-Wallet,Cerah,5
+OK01335,2025-10-26,Min,18,Food,Kampus UGM,1.8,19,5,11500,0,Tunai,Cerah,5
+OK01336,2025-10-26,Min,19,Ride,Malioboro,6.1,24,11,22000,0,E-Wallet,Cerah,3
+OK01337,2025-10-26,Min,19,Food,Bandara YIA,10.7,49,6,38000,0,E-Wallet,Cerah,5
+OK01338,2025-10-26,Min,19,Ride,Malioboro,4.1,16,9,16500,3000,E-Wallet,Cerah,5
+OK01339,2025-10-26,Min,19,Food,Jalan Kaliurang,1.4,19,7,11500,0,E-Wallet,Cerah,5
+OK01340,2025-10-26,Min,20,Ride,Kampus UGM,5.6,24,3,18000,0,E-Wallet,Cerah,5
+OK01341,2025-10-26,Min,20,Food,Malioboro,4.5,27,7,16000,2000,E-Wallet,Cerah,5
+OK01342,2025-10-26,Min,20,Food,Kampus UGM,1.9,20,3,10000,0,E-Wallet,Cerah,5
+OK01343,2025-10-26,Min,20,Ride,Malioboro,2.1,10,5,10000,0,E-Wallet,Cerah,5
+OK01344,2025-10-26,Min,20,Food,Jalan Kaliurang,2.3,19,2,10000,0,E-Wallet,Cerah,5
+OK01345,2025-10-26,Min,20,Food,Malioboro,2.5,22,10,11000,0,Tunai,Cerah,4
+OK01346,2025-10-26,Min,21,Ride,Bandara YIA,36.6,102,4,95500,2000,E-Wallet,Cerah,5
+OK01347,2025-10-26,Min,21,Food,Bandara YIA,7.4,35,4,24000,0,E-Wallet,Cerah,5
+OK01348,2025-10-26,Min,21,Ride,Jalan Kaliurang,7.7,27,1,23000,0,Tunai,Cerah,5
+OK01349,2025-10-26,Min,21,Ride,Kotagede,6.2,24,6,19500,0,Tunai,Cerah,5
+OK01350,2025-10-26,Min,21,Ride,Kampus UGM,2.3,13,2,10000,2000,E-Wallet,Cerah,5
+OK01351,2025-10-26,Min,22,Food,Malioboro,5.5,31,10,19000,0,Tunai,Cerah,4
+OK01352,2025-10-26,Min,22,Ride,Jalan Kaliurang,5.1,20,11,17000,0,E-Wallet,Cerah,3
+OK01353,2025-10-26,Min,23,Ride,Malioboro,4.1,15,7,14000,0,E-Wallet,Cerah,5
+OK01354,2025-10-27,Sen,7,Food,Bandara YIA,9.8,45,9,35000,0,Tunai,Cerah,4
+OK01355,2025-10-27,Sen,7,Send,Bandara YIA,4.1,15,8,18000,0,E-Wallet,Cerah,4
+OK01356,2025-10-27,Sen,8,Ride,Kampus UGM,2.7,10,6,12500,0,E-Wallet,Cerah,5
+OK01357,2025-10-27,Sen,8,Ride,Jalan Kaliurang,3.3,13,8,14000,0,E-Wallet,Cerah,4
+OK01358,2025-10-27,Sen,8,Ride,Kampus UGM,14.1,51,6,45000,0,E-Wallet,Cerah,4
+OK01359,2025-10-27,Sen,9,Ride,Jalan Kaliurang,4.4,14,6,15000,5000,E-Wallet,Cerah,5
+OK01360,2025-10-27,Sen,9,Ride,Kampus UGM,7.5,24,4,23000,0,E-Wallet,Cerah,5
+OK01361,2025-10-27,Sen,10,Food,Kampus UGM,11.1,42,9,34000,0,E-Wallet,Cerah,4
+OK01362,2025-10-27,Sen,10,Food,Kampus UGM,2.2,24,7,10000,0,Tunai,Cerah,5
+OK01363,2025-10-27,Sen,10,Food,Malioboro,4.7,28,3,16500,0,Tunai,Cerah,5
+OK01364,2025-10-27,Sen,11,Food,Kampus UGM,2.8,23,2,11500,2000,E-Wallet,Cerah,5
+OK01365,2025-10-27,Sen,12,Send,Kampus UGM,6.1,26,10,24000,0,E-Wallet,Cerah,4
+OK01366,2025-10-27,Sen,12,Ride,Jalan Kaliurang,4.2,17,7,16500,2000,E-Wallet,Cerah,5
+OK01367,2025-10-27,Sen,13,Food,Malioboro,7.7,35,2,25000,0,Tunai,Cerah,5
+OK01368,2025-10-27,Sen,14,Food,Bandara YIA,10.8,43,6,33000,0,E-Wallet,Cerah,5
+OK01369,2025-10-27,Sen,14,Food,Kampus UGM,2.5,25,3,11000,0,Tunai,Cerah,5
+OK01370,2025-10-27,Sen,14,Send,Kampus UGM,4.1,16,16,15500,0,Tunai,Cerah,4
+OK01371,2025-10-27,Sen,14,Food,Jalan Kaliurang,8.1,35,3,26000,0,E-Wallet,Cerah,5
+OK01372,2025-10-27,Sen,14,Ride,Malioboro,2.1,9,2,10000,0,E-Wallet,Cerah,5
+OK01373,2025-10-27,Sen,14,Ride,Kampus UGM,7.3,21,11,22000,0,Tunai,Cerah,3
+OK01374,2025-10-27,Sen,14,Send,Kotagede,17.5,52,5,53000,0,E-Wallet,Cerah,4
+OK01375,2025-10-27,Sen,15,Ride,Malioboro,11.9,41,3,34000,0,E-Wallet,Cerah,5
+OK01376,2025-10-27,Sen,15,Food,Malioboro,5.2,29,6,18000,0,Tunai,Cerah,4
+OK01377,2025-10-27,Sen,15,Food,Kampus UGM,9.2,41,7,29000,0,Tunai,Cerah,5
+OK01378,2025-10-27,Sen,16,Send,Kampus UGM,8.2,26,4,27000,0,E-Wallet,Cerah,5
+OK01379,2025-10-27,Sen,16,Ride,Kampus UGM,2.5,8,9,10000,0,E-Wallet,Cerah,5
+OK01380,2025-10-27,Sen,17,Ride,Kampus UGM,4.3,17,6,17000,0,Tunai,Cerah,4
+OK01381,2025-10-27,Sen,17,Send,Malioboro,15.8,51,8,55500,0,E-Wallet,Cerah,4
+OK01382,2025-10-27,Sen,17,Ride,Jalan Kaliurang,5.5,20,9,20500,0,Tunai,Cerah,5
+OK01383,2025-10-27,Sen,19,Ride,Kampus UGM,10.9,40,5,36000,0,Tunai,Cerah,5
+OK01384,2025-10-27,Sen,19,Food,Malioboro,1.9,23,7,11500,0,E-Wallet,Cerah,5
+OK01385,2025-10-27,Sen,20,Ride,Kotagede,6.9,23,2,21000,0,Tunai,Cerah,5
+OK01386,2025-10-27,Sen,20,Ride,Jalan Kaliurang,4.8,11,3,16000,0,Tunai,Cerah,4
+OK01387,2025-10-27,Sen,20,Ride,Kampus UGM,5.8,18,6,18500,0,Tunai,Cerah,5
+OK01388,2025-10-27,Sen,20,Ride,Kampus UGM,7.8,27,6,23500,0,Tunai,Cerah,4
+OK01389,2025-10-27,Sen,21,Ride,Jalan Kaliurang,10.9,35,6,31000,0,Tunai,Cerah,5
+OK01390,2025-10-27,Sen,21,Food,Kampus UGM,3.1,25,12,12500,0,E-Wallet,Cerah,4
+OK01391,2025-10-27,Sen,22,Ride,Kampus UGM,3.4,10,2,12500,0,Tunai,Cerah,5
+OK01392,2025-10-28,Sel,7,Ride,Kotagede,7.7,32,10,26500,0,E-Wallet,Cerah,4
+OK01393,2025-10-28,Sel,7,Ride,Kampus UGM,3.0,16,7,13000,0,Tunai,Cerah,5
+OK01394,2025-10-28,Sel,7,Ride,Bandara YIA,38.5,123,6,115500,0,Tunai,Cerah,5
+OK01395,2025-10-28,Sel,8,Ride,Jalan Kaliurang,3.3,14,3,14000,0,Tunai,Cerah,5
+OK01396,2025-10-28,Sel,8,Food,Kampus UGM,2.1,20,12,11500,0,Tunai,Cerah,4
+OK01397,2025-10-28,Sel,8,Send,Kotagede,4.3,16,11,18500,0,E-Wallet,Cerah,4
+OK01398,2025-10-28,Sel,8,Ride,Malioboro,7.2,28,4,25500,0,E-Wallet,Cerah,5
+OK01399,2025-10-28,Sel,9,Ride,Kampus UGM,1.6,6,3,10000,2000,E-Wallet,Cerah,5
+OK01400,2025-10-28,Sel,9,Ride,Jalan Kaliurang,4.8,16,2,16000,0,E-Wallet,Cerah,5
+OK01401,2025-10-28,Sel,9,Ride,Kotagede,2.9,9,3,11000,0,Tunai,Cerah,4
+OK01402,2025-10-28,Sel,9,Send,Jalan Kaliurang,5.0,18,2,18000,0,Tunai,Cerah,5
+OK01403,2025-10-28,Sel,9,Ride,Jalan Kaliurang,8.2,25,4,24500,0,Tunai,Cerah,5
+OK01404,2025-10-28,Sel,10,Ride,Kampus UGM,3.9,11,2,14000,2000,E-Wallet,Cerah,5
+OK01405,2025-10-28,Sel,10,Ride,Malioboro,4.4,16,11,15000,0,Tunai,Cerah,4
+OK01406,2025-10-28,Sel,10,Ride,Jalan Kaliurang,1.2,6,3,10000,3000,Tunai,Cerah,5
+OK01407,2025-10-28,Sel,10,Ride,Jalan Kaliurang,7.9,26,5,24000,0,E-Wallet,Cerah,5
+OK01408,2025-10-28,Sel,11,Food,Kampus UGM,3.7,27,2,14000,5000,E-Wallet,Cerah,5
+OK01409,2025-10-28,Sel,11,Food,Kampus UGM,3.5,25,2,13500,5000,E-Wallet,Cerah,5
+OK01410,2025-10-28,Sel,12,Send,Kotagede,7.1,23,9,27500,0,E-Wallet,Cerah,4
+OK01411,2025-10-28,Sel,12,Food,Kampus UGM,5.3,32,9,21000,0,Tunai,Cerah,5
+OK01412,2025-10-28,Sel,12,Food,Jalan Kaliurang,4.4,30,4,18500,0,Tunai,Cerah,5
+OK01413,2025-10-28,Sel,13,Send,Kampus UGM,6.4,20,4,22000,0,E-Wallet,Cerah,4
+OK01414,2025-10-28,Sel,13,Food,Kampus UGM,2.8,27,7,11500,0,E-Wallet,Cerah,5
+OK01415,2025-10-28,Sel,13,Food,Jalan Kaliurang,1.0,23,12,10000,0,E-Wallet,Cerah,4
+OK01416,2025-10-28,Sel,13,Ride,Jalan Kaliurang,8.3,24,5,25000,0,Tunai,Cerah,5
+OK01417,2025-10-28,Sel,13,Ride,Kotagede,1.6,11,4,10000,0,Tunai,Cerah,5
+OK01418,2025-10-28,Sel,13,Send,Kampus UGM,11.7,37,5,37000,0,Tunai,Cerah,5
+OK01419,2025-10-28,Sel,14,Send,Bandara YIA,11.7,35,4,37000,10000,Tunai,Cerah,5
+OK01420,2025-10-28,Sel,14,Send,Kotagede,11.9,39,3,37500,2000,Tunai,Cerah,5
+OK01421,2025-10-28,Sel,15,Food,Bandara YIA,4.5,29,7,16000,0,E-Wallet,Cerah,5
+OK01422,2025-10-28,Sel,15,Food,Malioboro,8.1,38,9,26000,0,E-Wallet,Cerah,4
+OK01423,2025-10-28,Sel,16,Ride,Jalan Kaliurang,6.3,21,11,20000,0,Tunai,Cerah,4
+OK01424,2025-10-28,Sel,16,Food,Malioboro,2.3,21,4,10000,0,Tunai,Cerah,5
+OK01425,2025-10-28,Sel,16,Send,Malioboro,6.3,16,2,21500,0,E-Wallet,Cerah,5
+OK01426,2025-10-28,Sel,17,Food,Kampus UGM,1.2,24,10,11500,0,Tunai,Cerah,4
+OK01427,2025-10-28,Sel,17,Food,Bandara YIA,10.8,52,7,38000,0,E-Wallet,Cerah,4
+OK01428,2025-10-28,Sel,18,Send,Jalan Kaliurang,4.6,16,5,19500,0,Tunai,Cerah,4
+OK01429,2025-10-28,Sel,18,Ride,Kampus UGM,2.1,11,5,11500,0,Tunai,Cerah,4
+OK01430,2025-10-28,Sel,18,Ride,Kotagede,2.8,11,8,12500,0,Tunai,Cerah,4
+OK01431,2025-10-28,Sel,18,Ride,Malioboro,4.9,16,14,18500,0,Tunai,Cerah,4
+OK01432,2025-10-28,Sel,19,Ride,Kampus UGM,6.6,26,11,23500,0,Tunai,Cerah,4
+OK01433,2025-10-28,Sel,19,Ride,Malioboro,2.9,13,6,13000,0,E-Wallet,Cerah,5
+OK01434,2025-10-28,Sel,19,Send,Malioboro,13.4,48,7,47500,0,E-Wallet,Cerah,5
+OK01435,2025-10-28,Sel,19,Ride,Malioboro,4.1,15,5,16500,0,E-Wallet,Cerah,4
+OK01436,2025-10-28,Sel,19,Ride,Malioboro,4.7,17,8,18000,0,E-Wallet,Cerah,4
+OK01437,2025-10-28,Sel,19,Ride,Kampus UGM,14.1,47,9,45000,0,E-Wallet,Cerah,5
+OK01438,2025-10-28,Sel,20,Food,Kampus UGM,3.0,24,17,12000,0,E-Wallet,Cerah,3
+OK01439,2025-10-28,Sel,20,Ride,Kotagede,5.3,15,3,17000,0,E-Wallet,Cerah,4
+OK01440,2025-10-28,Sel,20,Food,Kampus UGM,8.8,38,11,28000,0,Tunai,Cerah,3
+OK01441,2025-10-28,Sel,20,Ride,Jalan Kaliurang,10.8,34,5,31000,0,E-Wallet,Cerah,4
+OK01442,2025-10-28,Sel,20,Ride,Jalan Kaliurang,3.8,12,7,13500,0,E-Wallet,Cerah,5
+OK01443,2025-10-28,Sel,20,Food,Kampus UGM,5.0,30,3,17500,0,Tunai,Cerah,5
+OK01444,2025-10-28,Sel,20,Food,Kampus UGM,5.3,31,8,18500,0,E-Wallet,Cerah,5
+OK01445,2025-10-28,Sel,20,Ride,Jalan Kaliurang,1.7,8,5,10000,2000,Tunai,Cerah,5
+OK01446,2025-10-28,Sel,21,Food,Jalan Kaliurang,1.1,19,10,10000,0,Tunai,Cerah,4
+OK01447,2025-10-28,Sel,21,Ride,Jalan Kaliurang,3.5,13,3,13000,0,E-Wallet,Cerah,5
+OK01448,2025-10-28,Sel,21,Ride,Bandara YIA,33.6,93,3,88000,0,E-Wallet,Cerah,5
+OK01449,2025-10-28,Sel,21,Send,Jalan Kaliurang,3.1,9,2,12500,0,Tunai,Cerah,4
+OK01450,2025-10-28,Sel,21,Food,Kampus UGM,3.9,24,4,14500,0,Tunai,Cerah,5
+OK01451,2025-10-28,Sel,22,Ride,Malioboro,2.3,11,9,10000,0,E-Wallet,Cerah,4
+OK01452,2025-10-28,Sel,22,Ride,Kampus UGM,3.0,11,9,11500,0,Tunai,Cerah,5
+OK01453,2025-10-29,Rab,7,Ride,Kampus UGM,5.8,24,9,21500,2000,Tunai,Cerah,5
+OK01454,2025-10-29,Rab,8,Ride,Kotagede,6.0,23,10,22000,0,E-Wallet,Cerah,4
+OK01455,2025-10-29,Rab,8,Food,Kampus UGM,12.2,56,8,42500,0,Tunai,Cerah,4
+OK01456,2025-10-29,Rab,8,Send,Jalan Kaliurang,5.8,23,5,23500,0,Tunai,Cerah,5
+OK01457,2025-10-29,Rab,8,Ride,Kampus UGM,4.3,14,6,17000,0,E-Wallet,Cerah,5
+OK01458,2025-10-29,Rab,8,Food,Malioboro,1.4,17,10,11500,0,E-Wallet,Cerah,4
+OK01459,2025-10-29,Rab,10,Send,Kotagede,8.3,27,6,27000,0,E-Wallet,Cerah,5
+OK01460,2025-10-29,Rab,10,Food,Kampus UGM,3.1,24,14,12500,0,E-Wallet,Cerah,4
+OK01461,2025-10-29,Rab,10,Ride,Kotagede,3.0,11,8,11500,0,Tunai,Cerah,5
+OK01462,2025-10-29,Rab,11,Food,Bandara YIA,11.4,43,3,35000,0,Tunai,Cerah,5
+OK01463,2025-10-29,Rab,11,Food,Kampus UGM,2.1,20,6,10000,3000,Tunai,Cerah,5
+OK01464,2025-10-29,Rab,11,Food,Kampus UGM,2.2,25,8,10000,0,E-Wallet,Cerah,5
+OK01465,2025-10-29,Rab,12,Send,Kampus UGM,11.3,43,4,41000,10000,E-Wallet,Cerah,5
+OK01466,2025-10-29,Rab,13,Ride,Kotagede,1.5,9,1,10000,0,E-Wallet,Cerah,5
+OK01467,2025-10-29,Rab,13,Ride,Bandara YIA,39.9,109,10,104000,0,Tunai,Cerah,4
+OK01468,2025-10-29,Rab,14,Ride,Kampus UGM,3.4,11,9,12500,0,E-Wallet,Cerah,4
+OK01469,2025-10-29,Rab,15,Ride,Jalan Kaliurang,11.3,36,20,32000,0,Tunai,Cerah,3
+OK01470,2025-10-29,Rab,16,Send,Malioboro,3.0,13,4,12500,0,E-Wallet,Cerah,5
+OK01471,2025-10-29,Rab,18,Ride,Malioboro,2.7,11,6,12500,3000,E-Wallet,Cerah,5
+OK01472,2025-10-29,Rab,19,Ride,Jalan Kaliurang,5.2,21,6,19500,2000,E-Wallet,Cerah,5
+OK01473,2025-10-29,Rab,19,Ride,Kampus UGM,3.8,19,12,15500,0,Tunai,Cerah,5
+OK01474,2025-10-29,Rab,19,Food,Jalan Kaliurang,3.6,28,4,16000,0,E-Wallet,Cerah,5
+OK01475,2025-10-29,Rab,19,Food,Kampus UGM,2.1,22,6,11500,0,Tunai,Cerah,5
+OK01476,2025-10-29,Rab,19,Ride,Kotagede,2.2,15,6,11500,0,E-Wallet,Cerah,4
+OK01477,2025-10-29,Rab,19,Food,Jalan Kaliurang,3.8,27,7,16500,5000,E-Wallet,Cerah,5
+OK01478,2025-10-29,Rab,20,Ride,Jalan Kaliurang,2.5,8,4,10000,0,E-Wallet,Cerah,5
+OK01479,2025-10-29,Rab,20,Food,Kampus UGM,6.2,32,5,20500,0,E-Wallet,Cerah,5
+OK01480,2025-10-29,Rab,20,Food,Kotagede,2.5,20,1,11000,0,E-Wallet,Cerah,5
+OK01481,2025-10-29,Rab,22,Ride,Jalan Kaliurang,1.5,10,3,10000,0,E-Wallet,Cerah,5
+OK01482,2025-10-29,Rab,22,Ride,Kampus UGM,4.4,18,7,15000,2000,Tunai,Cerah,5
+OK01483,2025-10-29,Rab,22,Ride,Kampus UGM,3.1,13,7,12000,0,Tunai,Cerah,4
+OK01484,2025-10-29,Rab,22,Ride,Kotagede,3.0,10,10,11500,0,E-Wallet,Cerah,5
+OK01485,2025-10-29,Rab,23,Ride,Jalan Kaliurang,2.1,8,5,10000,0,E-Wallet,Cerah,5
+OK01486,2025-10-30,Kam,6,Food,Jalan Kaliurang,5.8,33,7,19500,0,Tunai,Cerah,5
+OK01487,2025-10-30,Kam,8,Ride,Malioboro,4.2,18,6,16500,0,E-Wallet,Cerah,4
+OK01488,2025-10-30,Kam,8,Send,Kampus UGM,3.6,16,8,16000,0,Tunai,Cerah,4
+OK01489,2025-10-30,Kam,8,Ride,Malioboro,7.1,27,7,25000,0,Tunai,Cerah,5
+OK01490,2025-10-30,Kam,9,Ride,Bandara YIA,31.9,109,9,109000,0,Tunai,Hujan,5
+OK01491,2025-10-30,Kam,9,Ride,Malioboro,2.6,12,4,10500,2000,E-Wallet,Cerah,5
+OK01492,2025-10-30,Kam,9,Ride,Jalan Kaliurang,3.3,14,6,12000,0,E-Wallet,Cerah,4
+OK01493,2025-10-30,Kam,10,Send,Malioboro,3.7,14,6,14500,0,E-Wallet,Cerah,5
+OK01494,2025-10-30,Kam,10,Food,Kampus UGM,4.3,28,4,15500,0,Tunai,Cerah,5
+OK01495,2025-10-30,Kam,10,Ride,Malioboro,3.0,12,8,11500,0,Tunai,Cerah,4
+OK01496,2025-10-30,Kam,10,Ride,Kotagede,4.9,16,3,16000,0,E-Wallet,Cerah,5
+OK01497,2025-10-30,Kam,12,Food,Malioboro,5.2,32,5,20500,0,E-Wallet,Cerah,4
+OK01498,2025-10-30,Kam,12,Food,Bandara YIA,5.3,32,5,21000,2000,E-Wallet,Cerah,5
+OK01499,2025-10-30,Kam,12,Ride,Jalan Kaliurang,5.8,26,6,21500,0,E-Wallet,Cerah,4
+OK01500,2025-10-30,Kam,13,Food,Jalan Kaliurang,1.5,22,8,10000,0,Tunai,Cerah,4
+OK01501,2025-10-30,Kam,13,Ride,Jalan Kaliurang,5.2,15,2,17000,0,Tunai,Cerah,4
+OK01502,2025-10-30,Kam,13,Food,Malioboro,3.1,25,9,16000,0,E-Wallet,Hujan,4
+OK01503,2025-10-30,Kam,13,Ride,Kampus UGM,9.4,27,2,27500,0,E-Wallet,Cerah,4
+OK01504,2025-10-30,Kam,13,Food,Bandara YIA,7.5,35,2,24000,0,E-Wallet,Cerah,5
+OK01505,2025-10-30,Kam,13,Send,Kampus UGM,8.8,26,4,28500,0,E-Wallet,Cerah,5
+OK01506,2025-10-30,Kam,13,Ride,Jalan Kaliurang,5.3,18,3,17000,0,E-Wallet,Cerah,5
+OK01507,2025-10-30,Kam,14,Send,Kotagede,4.8,19,6,22500,0,E-Wallet,Hujan,3
+OK01508,2025-10-30,Kam,14,Ride,Kampus UGM,3.9,18,10,18000,0,Tunai,Hujan,3
+OK01509,2025-10-30,Kam,14,Send,Jalan Kaliurang,9.5,33,6,40000,0,Tunai,Hujan,4
+OK01510,2025-10-30,Kam,15,Food,Malioboro,8.0,44,7,33500,0,Tunai,Hujan,4
+OK01511,2025-10-30,Kam,15,Send,Kotagede,6.5,23,10,29000,0,Tunai,Hujan,4
+OK01512,2025-10-30,Kam,15,Send,Kampus UGM,10.5,35,15,43500,0,E-Wallet,Hujan,3
+OK01513,2025-10-30,Kam,15,Ride,Malioboro,5.7,21,13,23500,0,E-Wallet,Hujan,2
+OK01514,2025-10-30,Kam,15,Ride,Kampus UGM,9.2,34,7,35000,0,E-Wallet,Hujan,4
+OK01515,2025-10-30,Kam,16,Food,Kotagede,5.1,32,17,23000,0,E-Wallet,Hujan,3
+OK01516,2025-10-30,Kam,16,Food,Kotagede,2.7,25,10,14500,0,Tunai,Hujan,4
+OK01517,2025-10-30,Kam,16,Ride,Jalan Kaliurang,3.2,12,6,15500,0,Tunai,Hujan,4
+OK01518,2025-10-30,Kam,16,Ride,Malioboro,7.8,30,17,30500,0,E-Wallet,Hujan,4
+OK01519,2025-10-30,Kam,17,Ride,Malioboro,7.3,31,14,33500,0,Tunai,Hujan,3
+OK01520,2025-10-30,Kam,18,Food,Kotagede,5.1,39,10,26500,0,Tunai,Hujan,4
+OK01521,2025-10-30,Kam,18,Ride,Kampus UGM,4.3,26,7,22000,0,E-Wallet,Hujan,5
+OK01522,2025-10-30,Kam,18,Ride,Bandara YIA,31.2,126,11,122500,0,Tunai,Hujan,3
+OK01523,2025-10-30,Kam,19,Food,Malioboro,3.5,30,9,20000,0,Tunai,Hujan,4
+OK01524,2025-10-30,Kam,19,Ride,Kotagede,5.9,24,10,28000,0,Tunai,Hujan,4
+OK01525,2025-10-30,Kam,19,Ride,Kampus UGM,2.5,12,9,15500,0,E-Wallet,Hujan,4
+OK01526,2025-10-30,Kam,20,Ride,Jalan Kaliurang,2.6,9,6,13500,0,E-Wallet,Hujan,4
+OK01527,2025-10-30,Kam,20,Food,Kampus UGM,4.8,33,9,22000,0,E-Wallet,Hujan,4
+OK01528,2025-10-30,Kam,20,Food,Kampus UGM,6.0,39,6,26500,2000,E-Wallet,Hujan,5
+OK01529,2025-10-30,Kam,20,Ride,Jalan Kaliurang,5.4,18,14,23000,0,E-Wallet,Hujan,4
+OK01530,2025-10-30,Kam,20,Ride,Malioboro,2.4,10,10,13000,0,E-Wallet,Hujan,4
+OK01531,2025-10-30,Kam,20,Food,Bandara YIA,7.1,43,7,30000,0,E-Wallet,Hujan,4
+OK01532,2025-10-30,Kam,21,Food,Kampus UGM,2.7,22,7,11500,0,Tunai,Cerah,4
+OK01533,2025-10-30,Kam,23,Ride,Jalan Kaliurang,5.6,20,4,18000,5000,E-Wallet,Cerah,5
+OK01534,2025-10-30,Kam,23,Ride,Malioboro,4.6,16,4,15500,0,E-Wallet,Cerah,5
+OK01535,2025-10-31,Jum,6,Ride,Kotagede,2.1,11,2,10000,0,E-Wallet,Cerah,5
+OK01536,2025-10-31,Jum,7,Ride,Kotagede,1.7,12,8,11500,0,Tunai,Cerah,5
+OK01537,2025-10-31,Jum,7,Ride,Kampus UGM,5.3,21,8,20000,0,Tunai,Cerah,5
+OK01538,2025-10-31,Jum,7,Food,Kotagede,4.5,33,10,18500,0,E-Wallet,Cerah,4
+OK01539,2025-10-31,Jum,8,Food,Kampus UGM,5.1,31,4,20500,0,Tunai,Cerah,5
+OK01540,2025-10-31,Jum,8,Ride,Malioboro,8.0,25,8,27500,0,E-Wallet,Cerah,5
+OK01541,2025-10-31,Jum,8,Ride,Malioboro,7.5,30,6,26000,0,Tunai,Cerah,5
+OK01542,2025-10-31,Jum,8,Ride,Kotagede,4.9,19,3,18500,5000,Tunai,Cerah,5
+OK01543,2025-10-31,Jum,9,Send,Kampus UGM,11.0,35,2,35000,0,Tunai,Cerah,5
+OK01544,2025-10-31,Jum,9,Food,Kampus UGM,1.9,24,2,10000,0,E-Wallet,Cerah,5
+OK01545,2025-10-31,Jum,9,Ride,Jalan Kaliurang,5.5,21,7,18000,0,Tunai,Cerah,5
+OK01546,2025-10-31,Jum,9,Ride,Kampus UGM,2.0,11,6,10000,5000,Tunai,Cerah,5
+OK01547,2025-10-31,Jum,10,Food,Malioboro,7.1,36,2,23000,0,E-Wallet,Cerah,5
+OK01548,2025-10-31,Jum,10,Ride,Bandara YIA,32.6,88,8,85500,5000,E-Wallet,Cerah,5
+OK01549,2025-10-31,Jum,11,Ride,Malioboro,9.2,27,7,27000,0,E-Wallet,Cerah,4
+OK01550,2025-10-31,Jum,12,Food,Malioboro,2.3,25,21,11500,0,E-Wallet,Cerah,3
+OK01551,2025-10-31,Jum,12,Food,Kampus UGM,2.5,21,5,12500,0,E-Wallet,Cerah,4
+OK01552,2025-10-31,Jum,12,Food,Kampus UGM,3.1,25,10,14000,0,E-Wallet,Cerah,4
+OK01553,2025-10-31,Jum,13,Ride,Kampus UGM,4.4,16,7,15000,0,Tunai,Cerah,5
+OK01554,2025-10-31,Jum,13,Ride,Kotagede,6.6,21,3,20500,0,E-Wallet,Cerah,5
+OK01555,2025-10-31,Jum,13,Send,Jalan Kaliurang,3.1,11,4,12500,3000,E-Wallet,Cerah,5
+OK01556,2025-10-31,Jum,14,Food,Bandara YIA,6.2,34,1,20500,0,E-Wallet,Cerah,5
+OK01557,2025-10-31,Jum,14,Food,Kampus UGM,2.7,22,6,11500,0,E-Wallet,Cerah,4
+OK01558,2025-10-31,Jum,15,Ride,Kampus UGM,2.7,12,5,11000,0,E-Wallet,Cerah,5
+OK01559,2025-10-31,Jum,15,Food,Kampus UGM,2.3,23,13,10000,0,E-Wallet,Cerah,5
+OK01560,2025-10-31,Jum,16,Ride,Kampus UGM,3.3,15,2,12000,0,Tunai,Cerah,5
+OK01561,2025-10-31,Jum,17,Send,Kampus UGM,7.6,26,6,29000,0,Tunai,Cerah,5
+OK01562,2025-10-31,Jum,17,Food,Kampus UGM,2.9,26,4,13500,10000,E-Wallet,Cerah,5
+OK01563,2025-10-31,Jum,17,Ride,Jalan Kaliurang,5.6,24,8,20500,0,E-Wallet,Cerah,4
+OK01564,2025-10-31,Jum,17,Ride,Kotagede,1.2,5,7,11500,0,E-Wallet,Cerah,5
+OK01565,2025-10-31,Jum,17,Food,Jalan Kaliurang,4.8,31,5,19500,5000,E-Wallet,Cerah,5
+OK01566,2025-10-31,Jum,18,Food,Kotagede,1.4,22,6,11500,0,Tunai,Cerah,4
+OK01567,2025-10-31,Jum,18,Ride,Malioboro,10.5,39,6,35000,0,E-Wallet,Cerah,4
+OK01568,2025-10-31,Jum,18,Ride,Jalan Kaliurang,4.3,19,4,17000,0,E-Wallet,Cerah,5
+OK01569,2025-10-31,Jum,19,Send,Kotagede,6.9,25,7,27000,0,Tunai,Cerah,5
+OK01570,2025-10-31,Jum,19,Ride,Jalan Kaliurang,2.4,14,7,11500,0,E-Wallet,Cerah,5
+OK01571,2025-10-31,Jum,19,Ride,Malioboro,5.4,17,7,20000,0,Tunai,Cerah,4
+OK01572,2025-10-31,Jum,20,Ride,Jalan Kaliurang,4.4,17,9,15000,0,E-Wallet,Cerah,4
+OK01573,2025-10-31,Jum,20,Food,Kotagede,1.5,19,2,10000,3000,E-Wallet,Cerah,5
+OK01574,2025-10-31,Jum,20,Ride,Kampus UGM,11.1,35,5,32000,10000,E-Wallet,Cerah,5
+OK01575,2025-10-31,Jum,20,Food,Malioboro,2.6,22,5,11000,5000,E-Wallet,Cerah,5
+OK01576,2025-10-31,Jum,20,Ride,Kampus UGM,11.9,38,4,34000,5000,E-Wallet,Cerah,5
+OK01577,2025-10-31,Jum,21,Ride,Jalan Kaliurang,5.6,18,4,18000,5000,E-Wallet,Cerah,5
+OK01578,2025-10-31,Jum,21,Food,Jalan Kaliurang,1.2,15,4,10000,0,Tunai,Cerah,5
+OK01579,2025-10-31,Jum,22,Food,Kampus UGM,6.6,36,4,22000,0,Tunai,Cerah,5
+OK01580,2025-10-31,Jum,22,Ride,Kampus UGM,2.9,12,4,11000,3000,Tunai,Cerah,5
