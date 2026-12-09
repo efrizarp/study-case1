@@ -11,6 +11,7 @@ Analisis *end-to-end* terhadap kinerja operasional, pendapatan, dan kepuasan pel
 ![OjekKita Performance Dashboard](image.png)
 
 🔗 **Interactive Dashboard:** [Buka Dashboard di Tableau Public](https://public.tableau.com/views/StudyCase1_17967209860300/Dashboard1)
+
 💻 **Python Analysis Notebook:**[Open In Colab](https://colab.research.google.com/drive/1_k7pNFesYePWb_xyPeNzZ4HKoCgt8DyN?usp=sharing)
 
 ---
